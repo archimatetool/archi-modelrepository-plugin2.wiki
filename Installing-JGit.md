@@ -102,9 +102,23 @@ But we also need this jar to stop logging to the console:
 slf4j-simple-1.7.25.jar
 ```
 
-But be careful when adding that one. When a jar is added to the `MANIFEST.MF` Runtime Classpath section it also adds it to the `.classpath` file. Then we get an error
+But be careful when adding that one. When a jar is added to the `MANIFEST.MF` Runtime Classpath section it also adds it to the `.classpath` file:
 
-Do not add slf4j-simple-1.7.25.jar to .classpath to avoid error message about logging
+`<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.25.jar"/>`
+
+Then we get an error:
+
+```
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [bundleresource://58.fwk1725112103:9/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [bundleresource://58.fwk1725112103:18/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.SimpleLoggerFactory]
+```
+
+So remove this entry from the `.classpath` file:
+
+`<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.25.jar"/>`
 
 
 ### Links
