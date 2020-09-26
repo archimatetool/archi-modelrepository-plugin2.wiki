@@ -96,7 +96,13 @@ org.eclipse.jgit_5.9.0.202009080501-r.jar                     -- JGit
 org.slf4j.api_1.7.2.v20121108-1250.jar                        -- Logging
 ```
 
-When a jar is added to the MANIFEST.MF Runtime Classpath section
+But we also need this jar to stop logging to the console:
+
+```
+slf4j-simple-1.7.25.jar
+```
+
+But be careful when adding that one. When a jar is added to the `MANIFEST.MF` Runtime Classpath section it also adds it to the `.classpath` file. Then we get an error
 
 Do not add slf4j-simple-1.7.25.jar to .classpath to avoid error message about logging
 
