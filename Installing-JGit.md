@@ -125,8 +125,8 @@ So remove this entry from the `.classpath` file:
 These jars from the JGit feature are not used in coArchi:
 
 ```
-org.apache.commons.compress_1.19.0.v20200106-2343.jar         -- Used by org.eclipse.jgit.archive
-org.eclipse.jgit.archive_5.9.0.202009080501-r.jar             -- Used for compression in JGit's `ArchiveCommand`
+org.apache.commons.compress_1.19.0.v20200106-2343.jar      -- Used by org.eclipse.jgit.archive
+org.eclipse.jgit.archive_5.9.0.202009080501-r.jar          -- Used for compression in JGit's `ArchiveCommand`
 ```
 
 Those two are not needed unless you use JGit's `ArchiveCommand` for creating archives of the git tree ([example](https://archive.eclipse.org/jgit/site/4.8.0.201706111038-r/apidocs/org/eclipse/jgit/api/ArchiveCommand.html)).
