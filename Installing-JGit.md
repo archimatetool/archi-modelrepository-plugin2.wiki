@@ -99,12 +99,12 @@ org.slf4j.api_1.7.2.v20121108-1250.jar                        -- Logging
 But we also need this jar to stop logging to the console:
 
 ```
-slf4j-simple-1.7.25.jar
+slf4j-simple-1.7.30.jar
 ```
 
 But be careful when adding that one. When a jar is added to the `MANIFEST.MF` Runtime Classpath section it also adds it to the `.classpath` file:
 
-`<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.25.jar"/>`
+`<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.30.jar"/>`
 
 Then we get an error:
 
@@ -118,7 +118,7 @@ SLF4J: Actual binding is of type [org.slf4j.impl.SimpleLoggerFactory]
 
 So remove this entry from the `.classpath` file:
 
-`<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.25.jar"/>`
+`<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.30.jar"/>`
 
 ### Other jars
 
