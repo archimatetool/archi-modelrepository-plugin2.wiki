@@ -10,7 +10,7 @@ Also get the JGit Source code from the update site:
 
 https://download.eclipse.org/egit/updates/
 
-Then in the Eclipse installation find the various "jgit" features and look for their dependent plug-ins.
+Then in the Eclipse installation find the various "jgit" features and look for their dependent plug-in jars.
 
 #### Method 2 - Download the artefacts
 
@@ -20,9 +20,9 @@ Choose "download p2 repository"
 
 Unzip. 
 
-Unpack the relevant jars in "features" to look for dependencies.
+Unpack the relevant jars in the "features" folder to look for the dependencies in the `feature.xml` files.
 
-The plug-in jars are in "plugins"
+The plug-in jars are in the "plugins" folder.
 
 ### Features
 
@@ -31,8 +31,17 @@ For JGit 5.9 the interesting Eclipse Features are:
 ```
 org.eclipse.jgit_5.9.0.202009080501-r
 org.eclipse.jgit.ssh.jsch_5.9.0.202009080501-r
+org.eclipse.jgit.source_5.9.0.202009080501-r
+```
+
+Others are:
 
 ```
+org.eclipse.jgit.gpg.bc_5.9.0.202009080501-r             -- Bouncy Castle Encryption for signed commits
+org.eclipse.jgit.http.apache_5.9.0.202009080501-r
+org.eclipse.jgit.ssh.apache_5.9.0.202009080501-r
+```
+
 This is `feature.xml` from feature `org.eclipse.jgit_5.9.0.202009080501-r`
 
 ```
@@ -72,6 +81,24 @@ This is `feature.xml` from feature `org.eclipse.jgit_5.9.0.202009080501-r`
          unpack="false"/>
 ```
 
+### coArchi requirements
+
+These are the jars we need for coArchi:
+
+```
+com.jcraft.jsch_0.1.55.v20190404-1902.jar                     -- For SSH
+com.jcraft.jzlib_1.1.1.v201205102305.jar                      -- Don't know if needed
+javaewah_1.1.7.v20200107-0831.jar                             -- For JGit's Garbage Collection
+org.eclipse.jgit.source_5.9.0.202009080501-r.jar              -- JGit Source code
+org.eclipse.jgit.ssh.jsch.source_5.9.0.202009080501-r.jar     -- JSch Source code
+org.eclipse.jgit.ssh.jsch_5.9.0.202009080501-r.jar            -- For SSH
+org.eclipse.jgit_5.9.0.202009080501-r.jar                     -- JGit
+org.slf4j.api_1.7.2.v20121108-1250.jar                        -- Logging
+```
+
+When a jar is added to the MANIFEST.MF Runtime Classpath section
+
+Do not add slf4j-simple-1.7.25.jar to .classpath to avoid error message about logging
 
 
 ### Links
