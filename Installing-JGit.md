@@ -26,7 +26,7 @@ The plug-in jars are in the "plugins" folder.
 
 ### Features
 
-For JGit 5.9 the interesting Eclipse Features are:
+For JGit 5.9 the interesting Eclipse Features for us are:
 
 ```
 org.eclipse.jgit_5.9.0.202009080501-r
@@ -38,8 +38,8 @@ Others are:
 
 ```
 org.eclipse.jgit.gpg.bc_5.9.0.202009080501-r             -- Bouncy Castle Encryption for signed commits
-org.eclipse.jgit.http.apache_5.9.0.202009080501-r
-org.eclipse.jgit.ssh.apache_5.9.0.202009080501-r
+org.eclipse.jgit.http.apache_5.9.0.202009080501-r        -- Apache HTTP implementation
+org.eclipse.jgit.ssh.apache_5.9.0.202009080501-r         -- Apache SSHD implementation
 ```
 
 This is `feature.xml` from feature `org.eclipse.jgit_5.9.0.202009080501-r`
@@ -120,6 +120,16 @@ So remove this entry from the `.classpath` file:
 
 `<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.25.jar"/>`
 
+### Other jars
+
+These jars from the JGit feature are not used in coArchi:
+
+```
+org.apache.commons.compress_1.19.0.v20200106-2343.jar             -- Used by org.eclipse.jgit.archive
+org.eclipse.jgit.archive_5.9.0.202009080501-r.jar                 -- Used for compression in JGit's `ArchiveCommand`
+```
+
+Those two are not needed unless you use JGit's `ArchiveCommand` for creating archives of the git tree ([example](https://archive.eclipse.org/jgit/site/4.8.0.201706111038-r/apidocs/org/eclipse/jgit/api/ArchiveCommand.html)).
 
 ### Links
 
