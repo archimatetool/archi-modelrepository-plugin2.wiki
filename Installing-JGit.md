@@ -96,17 +96,25 @@ org.eclipse.jgit_5.9.0.202009080501-r.jar                     -- JGit
 org.slf4j.api_1.7.2.v20121108-1250.jar                        -- Logging
 ```
 
-But we also need this jar to stop logging to the console:
+But we also need the following jar to stop `slfj` logging a message to the console:
 
 ```
 slf4j-simple-1.7.30.jar
 ```
 
-But be careful when adding that one. When a jar is added to the `MANIFEST.MF` Runtime Classpath section it also adds it to the `.classpath` file:
+This is the message that gets logged without it:
+
+```
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+```
+
+But be careful when adding this jar to the `MANIFEST.MF` file's `Runtime -> Classpath`. When a jar is added to the `Classpath` section Eclipse also adds it to the compile time `.classpath` file:
 
 `<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.30.jar"/>`
 
-Then we get an error:
+Then we get this message error:
 
 ```
 SLF4J: Class path contains multiple SLF4J bindings.
