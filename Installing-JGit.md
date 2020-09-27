@@ -96,6 +96,8 @@ org.eclipse.jgit_5.9.0.202009080501-r.jar                     -- JGit
 org.slf4j.api_1.7.2.v20121108-1250.jar                        -- Logging
 ```
 
+#### Logging Issues
+
 But we also need the following jar to stop `slfj` logging a message to the console:
 
 ```
@@ -128,7 +130,7 @@ So remove this entry from the `.classpath` file:
 
 `<classpathentry exported="true" kind="lib" path="lib/slf4j-simple-1.7.30.jar"/>`
 
-### Other jars
+### Other jars not used
 
 These jars from the JGit feature are not used in coArchi:
 
