@@ -2,6 +2,8 @@
 
 These are notes to me for updating the JGit libraries.
 
+This uses JGit 6.1
+
 ### Where to get them
 
 #### Method 1 - Install JGit in Eclipse itself
@@ -20,88 +22,39 @@ Choose "download p2 repository"
 
 Unzip. 
 
-Unpack the relevant jars in the "features" folder to look for the dependencies in the `feature.xml` files.
+You can unpack the relevant jars in the "features" folder to look for the dependencies in the `feature.xml` files.
 
 The plug-in jars are in the "plugins" folder.
 
-### Features
-
-For JGit 5.9 the interesting Eclipse Features for us are:
-
-```
-org.eclipse.jgit_5.9.0.202009080501-r
-org.eclipse.jgit.ssh.jsch_5.9.0.202009080501-r
-org.eclipse.jgit.source_5.9.0.202009080501-r
-```
-
-Others are:
-
-```
-org.eclipse.jgit.gpg.bc_5.9.0.202009080501-r             -- Bouncy Castle Encryption for signed commits
-org.eclipse.jgit.http.apache_5.9.0.202009080501-r        -- Apache HTTP implementation
-org.eclipse.jgit.ssh.apache_5.9.0.202009080501-r         -- Apache SSHD implementation
-```
-
-This is `feature.xml` from feature `org.eclipse.jgit_5.9.0.202009080501-r`
-
-```
-   <plugin
-         id="org.eclipse.jgit"
-         download-size="2778"
-         install-size="5748"
-         version="5.9.0.202009080501-r"
-         unpack="false"/>
-
-   <plugin
-         id="org.eclipse.jgit.archive"
-         download-size="24"
-         install-size="49"
-         version="5.9.0.202009080501-r"
-         unpack="false"/>
-
-   <plugin
-         id="javaewah"
-         download-size="180"
-         install-size="350"
-         version="1.1.7.v20200107-0831"
-         unpack="false"/>
-
-   <plugin
-         id="org.apache.commons.compress"
-         download-size="639"
-         install-size="1239"
-         version="1.19.0.v20200106-2343"
-         unpack="false"/>
-
-   <plugin
-         id="org.slf4j.api"
-         download-size="36"
-         install-size="64"
-         version="1.7.2.v20121108-1250"
-         unpack="false"/>
-```
 
 ### coArchi requirements
 
 These are the jars we need for coArchi:
 
 ```
-com.jcraft.jsch_0.1.55.v20190404-1902.jar                     -- For SSH
-com.jcraft.jzlib_1.1.1.v201205102305.jar                      -- Don't know if needed
-javaewah_1.1.7.v20200107-0831.jar                             -- For JGit's Garbage Collection
-org.eclipse.jgit.source_5.9.0.202009080501-r.jar              -- JGit Source code
-org.eclipse.jgit.ssh.jsch.source_5.9.0.202009080501-r.jar     -- JSch Source code
-org.eclipse.jgit.ssh.jsch_5.9.0.202009080501-r.jar            -- For SSH
-org.eclipse.jgit_5.9.0.202009080501-r.jar                     -- JGit
-org.slf4j.api_1.7.2.v20121108-1250.jar                        -- Logging
+javaewah_1.1.13.v20211029-0839.jar                      -- For JGit's Garbage Collection
+net.i2p.crypto.eddsa_0.3.0.v20210923-1401.jar           -- Required by Apache SSHD
+org.apache.sshd.osgi_2.8.0.v20211227-1750.jar           -- Apache SSH support
+org.eclipse.jgit.ssh.apache_6.1.0.202203080745-r        -- JGit Apache SSH support
+org.eclipse.jgit_6.1.0.202203080745-r.jar               -- JGit
+org.slf4j.api_1.7.30.v20200204-2150.jar                 -- Logging
+org.slf4j.binding.simple_1.7.30.v20200204-2150.jar      -- Simple Logging
+```
+
+These are the source jars which are useful for debugging:
+
+```
+org.apache.sshd.osgi.source_2.8.0.v20211227-1750.jar           -- Apache SSH
+org.eclipse.jgit.source_6.1.0.202203080745-r.jar               -- JGit
+org.eclipse.jgit.ssh.apache.source_6.1.0.202203080745-r.jar    -- JGit Apache SSH
 ```
 
 #### Logging Issues
 
-But we also need the following jar to stop `slfj` logging a message to the console:
+We need the following jar to stop `slfj` logging a message to the console:
 
 ```
-slf4j-simple-1.7.30.jar
+org.slf4j.binding.simple_1.7.30.v20200204-2150.jar
 ```
 
 This is the message that gets logged without it:
@@ -132,14 +85,14 @@ So remove this entry from the `.classpath` file:
 
 ### Other jars not used
 
-These jars from the JGit feature are not used in coArchi:
+These jars from JGit are not used in coArchi:
 
 ```
-org.apache.commons.compress_1.19.0.v20200106-2343.jar      -- Used by org.eclipse.jgit.archive
-org.eclipse.jgit.archive_5.9.0.202009080501-r.jar          -- Used for compression in JGit's `ArchiveCommand`
+org.apache.commons.compress_1.21.0.v20211103-2100.jar      -- Used by org.eclipse.jgit.archive
+org.eclipse.jgit.archive_6.1.0.202203080745-r.jar          -- Used for compression in JGit's "ArchiveCommand"
 ```
 
-Those two are not needed unless you use JGit's `ArchiveCommand` for creating archives of the git tree ([example](https://archive.eclipse.org/jgit/site/4.8.0.201706111038-r/apidocs/org/eclipse/jgit/api/ArchiveCommand.html)).
+Those two are not needed unless you use JGit's `ArchiveCommand` for creating archives of the git tree ([example](https://archive.eclipse.org/jgit/site/5.9.0.202009080501-r/apidocs/org/eclipse/jgit/api/ArchiveCommand.html)).
 
 ### Links
 
