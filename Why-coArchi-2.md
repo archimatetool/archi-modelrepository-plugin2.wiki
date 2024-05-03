@@ -1,4 +1,4 @@
-### coArchi 1 and GRAFICO
+## coArchi 1 and GRAFICO
 
 coArchi version 1 began life in 2017 as a development of the [GRAFICO](https://github.com/archi-contribs/archi-grafico-plugin) project.
 
@@ -24,7 +24,7 @@ These are the main problems with coArchi 1. It has become difficult to maintain 
 
 Realising the problems inherent in coArchi I started working on coArchi 2 in July 2020.
 
-### coArchi 2
+## coArchi 2
 
 coArchi 2 aims to resolve these problems by storing the Archi model in its original `.archimate` (single) file format, with images files stored in an `images` sub-folder.
 
