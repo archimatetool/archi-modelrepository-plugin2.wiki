@@ -26,12 +26,11 @@ Realising the problems inherent in coArchi I started working on coArchi 2 in Jul
 
 ## coArchi 2
 
-coArchi 2 aims to resolve these problems by storing the Archi model in its original `.archimate` (single) file format, with images files stored in an `images` sub-folder.
+coArchi 2 aims to resolve these problems by storing the Archi model in its native `.archimate` (single) file format (with images files stored in an `images` sub-folder), and by using [EMF Compare](https://eclipse.dev/emf/compare/) to do the heavy lifting when merging and comparing models.
 
 ### Upsides of this approach
 
 - The model can be saved and loaded using its native format. This is much, much faster than coArchi 1
 - All Git operations are faster because only a single file (and possibly a few image files) is checked when committing and merging
-- The [EMF Compare](https://eclipse.dev/emf/compare/) framework is used to determine differences between models
 - EMF Compare allows us to show differences between versions of models
 - EMF Compare allows us to merge models without errors or model corruption
