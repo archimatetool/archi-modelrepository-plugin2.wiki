@@ -18,7 +18,7 @@ However, there are downsides to this approach:
 - A lot of "tricks" are done to ensure that the Archi model stays in sync with these object files
 - An error can occur when an object has been moved to a different folder or a merge is partially resolved leading to a corrupt model (See [here](https://github.com/archimatetool/archi-modelrepository-plugin/issues/130) and [here](https://github.com/archimatetool/archi-modelrepository-plugin/issues/136)).
 - The object file's name prefix starts with the model object's type, for example `BusinessActor_id1234.xml`. It is now possible to change a concept's type in Archi and jArchi, and this file name is not updated.
-- Every Archi new model feature has to be "hand-crafted" when supported in coArch 1. For example, when the Specializations feature was added to Archi, it had to be manually added. Also, many new features such as icons, images, line width, line colour have been added to Archi and these do not appear in the merge conflict handler UI.
+- Every Archi new model feature has to be "hand-crafted" when supported in coArchi 1. For example, when the Specializations feature was added to Archi, it had to be manually added. Also, many new features such as icons, images, line width, line colour have been added to Archi and these do not appear in the merge conflict handler UI.
 
 These are the main problems with coArchi 1. It has become difficult to maintain and I ([Phillipus](https://github.com/Phillipus)) don't have the capacity to maintain it, given the above problems, in addition to maintaining Archi itself, and [jArchi](https://github.com/archimatetool/archi-scripting-plugin).
 
@@ -26,4 +26,10 @@ Realising the problems inherent in coArchi I started working on coArchi 2 in Jul
 
 ### coArchi 2
 
-coArchi 2 aims to resolve these problems by storing the Archi model in its original `.archimate` (single) file format, with images files stored in an `images` sub-folder. 
+coArchi 2 aims to resolve these problems by storing the Archi model in its original `.archimate` (single) file format, with images files stored in an `images` sub-folder.
+
+### Upsides of this approach
+
+- The model can be saved and loaded using its native format. This is much, much faster than coArchi 1.
+- All Git operations are faster because only a single file (and possibly a few image files) needs to be checked when committing and merging.
+- The EMF Compare framework is now used to determine differences between models. This means that we can more easily present this to the user to show differences between versions of models.
