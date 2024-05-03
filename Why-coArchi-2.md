@@ -41,6 +41,6 @@ coArchi 2 aims to resolve these problems by storing the Archi model in its nativ
 
 - Because a model object is not saved as an individual XML file, as it was in coArchi 1, it is more difficult to trace the history of an individual object. This means loading the whole model for each commit in the history and, using EMF Compare, finding the object and comparing it with the previous version. This is slow and expensive.
 
-### Going forward
+## Going forward
 
 It has become difficult to maintain coArchi 1 and I ([Phillipus](https://github.com/Phillipus)) don't have the capacity to maintain it, given the above problems, in addition to maintaining Archi itself, [jArchi](https://github.com/archimatetool/archi-scripting-plugin) and associated maintenance tasks.
