@@ -43,4 +43,10 @@ coArchi 2 aims to resolve these problems by storing the Archi model in its nativ
 
 ## Going forward
 
-It has become difficult to maintain coArchi 1 and I ([Phillipus](https://github.com/Phillipus)) don't have the capacity to maintain it, given the above problems, in addition to maintaining Archi itself, [jArchi](https://github.com/archimatetool/archi-scripting-plugin) and associated maintenance tasks.
+It has become difficult to maintain coArchi 1 and I ([Phillipus](https://github.com/Phillipus)) don't have the capacity to maintain it, given the above problems, in addition to maintaining Archi itself, [jArchi](https://github.com/archimatetool/archi-scripting-plugin) and associated maintenance tasks. coArchi 1 will still be available to download, but I won't be adding any new features.
+
+There is still more work to be done on coArchi 2 and the first job is to achieve parity with the features of coArchi 1.
+
+There are already some new user-facing features - folder groups in the Collaboration Workpace, compare model versions in the History view, allow to set and edit the remote repository location (no need to set this when creating the repository), and a nicer History view.
+
+The immediate challenge is understanding and using [EMF Compare](https://eclipse.dev/emf/compare/) to manage model versions and merging.
