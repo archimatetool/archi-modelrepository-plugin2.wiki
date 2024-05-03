@@ -20,9 +20,9 @@ However, there are downsides to this approach:
 - The object file's name prefix starts with the model object's type, for example `BusinessActor_id1234.xml`. It is now possible to change a concept's type in Archi and jArchi, and this file name is not updated.
 - Every Archi new model feature has to be "hand-crafted" when supported in coArchi 1. For example, when the Specializations feature was added to Archi, it had to be manually added. Also, many new features such as icons, images, line width, line colour have been added to Archi and these do not appear in the merge conflict handler UI.
 
-These are the main problems with coArchi 1. It has become difficult to maintain and I ([Phillipus](https://github.com/Phillipus)) don't have the capacity to maintain it, given the above problems, in addition to maintaining Archi itself, [jArchi](https://github.com/archimatetool/archi-scripting-plugin) and associated maintenance tasks.
+These are the main problems with coArchi 1, and there are other issues.
 
-Realising the problems inherent in coArchi I started working on coArchi 2 in July 2020.
+Realising the problems inherent in coArchi work began on coArchi 2 in 2020.
 
 ## coArchi 2
 
@@ -40,3 +40,7 @@ coArchi 2 aims to resolve these problems by storing the Archi model in its nativ
 ### Downsides of this approach
 
 - Because a model object is not saved as an individual XML file, as it was in coArchi 1, it is more difficult to trace the history of an individual object. This means loading the whole model for each commit in the history and, using EMF Compare, finding the object and comparing it with the previous version. This is slow and expensive.
+
+### Going forward
+
+It has become difficult to maintain coArchi 1 and I ([Phillipus](https://github.com/Phillipus)) don't have the capacity to maintain it, given the above problems, in addition to maintaining Archi itself, [jArchi](https://github.com/archimatetool/archi-scripting-plugin) and associated maintenance tasks.
