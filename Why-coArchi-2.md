@@ -6,14 +6,14 @@ GRAFICO is a way to persist an Archi model as a collection of XML files (one fil
 
 When an Archi model is saved it is saved in a single `.archimate` file (in XML format). However, in coArchi 1 the model is also saved as a collection of XML files just before an underlying Git operation such as a Commit is performed. Conversely, this collection of XML files is loaded and imported as an Archi model after each Git operation such as Pull, Merge, Checkout and so on.
 
-Having each model object as a separate XML file solves some of the problems related to Git operations using text files. Merging objects is less problematic, and an object's history can more easily be discovered because the object consists of a small text file.
+Having each model object as a separate XML file solves some of the problems related to Git operations using text files. Merging and finding the differences between versions of objects is less problematic, and an object's history can more easily be traced because the object consists of a small text file.
 
 ### Downsides of this approach
 
 However, there are downsides to this approach:
 
-- Large Archi models can result in many thousands of small XML object files.
+- Large Archi models can result in many thousands of small XML object files. Saving and loading these files can be slow, as well as when they are added to the git index before a commit. Some virus checkers can also slow down this process as each file is checked by the scanner.
 
 ### coArchi 2
 
-coArchi 2 aims to resolve these problems by storing the Archi model in its original `.archimate` (single) file format, with images files stored in an `images` sub-folder.
+coArchi 2 aims to resolve these problems by storing the Archi model in its original `.archimate` (single) file format, with images files stored in an `images` sub-folder. 
