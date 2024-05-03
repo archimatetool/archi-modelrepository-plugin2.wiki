@@ -30,7 +30,8 @@ coArchi 2 aims to resolve these problems by storing the Archi model in its nativ
 
 ### Upsides of this approach
 
-- The model can be saved and loaded using its native format. This is much, much faster than coArchi 1
+- The model is saved and loaded using its native format, no need to convert to GRAFICO format. This is much, much faster than coArchi 1.
 - All Git operations are faster because only a single file (and possibly a few image files) is checked when committing and merging
 - EMF Compare allows us to show differences between versions of models
 - EMF Compare allows us to merge models without errors or model corruption
+- Many improvements and new features have been added to coArchi 2
