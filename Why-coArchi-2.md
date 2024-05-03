@@ -16,7 +16,9 @@ However, there are downsides to this approach:
 - A lot of "tricks" are done to ensure that the Archi model stays in sync with these object files
 - An error can occur when an object has been moved to a different folder or a merge is partially resolved leading to a corrupt model (See [here](https://github.com/archimatetool/archi-modelrepository-plugin/issues/130) and [here](https://github.com/archimatetool/archi-modelrepository-plugin/issues/136)).
 - The object file's name prefix starts with the model object's type, for example `BusinessActor_id1234.xml`. It is now possible to change a concept's type in Archi and jArchi, and this file name is not updated.
-- Every Archi new model feature has to be "hand-crafted" when supported in coArch 1. For example, when the Specializations feature was added to Archi, it had to be manually added
+- Every Archi new model feature has to be "hand-crafted" when supported in coArch 1. For example, when the Specializations feature was added to Archi, it had to be manually added. Also, many new features such as icons, images, line width, line colour have been added to Archi and these do not appear in the merge conflict handler UI.
+
+These are the main problems with coArchi 1. It has become difficult to maintain and is not something that [I](https://github.com/Phillipus) have the capacity to do in addition to all the work involved with Archi itself, and [jArchi](https://github.com/archimatetool/archi-scripting-plugin).
 
 ### coArchi 2
 
