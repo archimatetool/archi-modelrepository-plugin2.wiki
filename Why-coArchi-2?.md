@@ -8,7 +8,7 @@ When an Archi model is saved it is saved in a single `.archimate` file (in XML f
 
 ### Upsides of this approach
 
-Having each model object as a separate XML file solves some of the problems related to Git operations using text files. Merging and finding the differences between versions of objects is less problematic, and an object's history can more easily be traced because the object consists of a small text file.
+Having each model object as a separate XML file solves some of the problems related to Git operations using text files. Merging and finding the differences between versions of objects is less problematic, and an object's history can more easily be traced because the object consists of a small text file with its own individual history.
 
 ### Downsides of this approach
 
