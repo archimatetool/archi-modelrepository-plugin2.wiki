@@ -13,6 +13,8 @@ Having each model object as a separate XML file solves some of the problems rela
 However, there are downsides to this approach:
 
 - Large Archi models can result in many thousands of small XML object files. Saving and loading these files can be slow, as well as when they are added to the git index before a commit. Some virus checkers can also slow down this process as each file is checked by the scanner.
+- A lot of "tricks" are done to ensure that the Archi model stays in sync with these object files
+- An error can occur when an object has been moved to a different folder or a merge is partially resolved leading to a corrupt model (See [here](https://github.com/archimatetool/archi-modelrepository-plugin/issues/130) and [here](https://github.com/archimatetool/archi-modelrepository-plugin/issues/136))
 
 ### coArchi 2
 
