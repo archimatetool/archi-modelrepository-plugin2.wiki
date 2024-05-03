@@ -34,6 +34,7 @@ coArchi 2 aims to resolve these problems by storing the Archi model in its nativ
 - All Git operations are faster because only a single file (and possibly a few image files) is checked when committing and merging
 - EMF Compare allows us to show differences between versions of models
 - EMF Compare allows us to merge models without errors or risks of model corruption
+- Easier to maintain as new features are added to Archi. We don't need to add custom code to coArchi to support new features.
 - Many improvements and new features have been added to coArchi 2
 
 ### Downsides of this approach
