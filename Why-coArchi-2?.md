@@ -43,7 +43,9 @@ coArchi 2 aims to resolve these problems by storing the Archi model in its nativ
 
 ## Going forward
 
-It has become difficult to maintain coArchi 1 and I ([Phillipus](https://github.com/Phillipus)) don't have the capacity to maintain it, given the above problems, in addition to maintaining Archi itself, [jArchi](https://github.com/archimatetool/archi-scripting-plugin) and associated maintenance tasks. coArchi 1 will still be available to download, but I won't be adding any new features.
+It has become difficult to maintain coArchi 1 and I ([Phillipus](https://github.com/Phillipus)) don't have the capacity to maintain it given the above problems. In addition to developing coArchi I also spend a great deal of time developing and maintaining Archi itself, as well as [jArchi](https://github.com/archimatetool/archi-scripting-plugin), and also on associated maintenance tasks (release engineering, documentation, support, maintaining Eclipse frameworks, etc).
+
+coArchi 1 will still be available to download, but I won't be adding any new features.
 
 There is still more work to be done on coArchi 2 and the first job is to achieve parity with the features of coArchi 1.
 
