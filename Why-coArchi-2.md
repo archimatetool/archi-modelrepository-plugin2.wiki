@@ -13,3 +13,7 @@ Having each model object as a separate XML file solves some of the problems rela
 However, there are downsides to this approach:
 
 - Large Archi models can result in many thousands of small XML object files.
+
+### coArchi 2
+
+coArchi 2 aims to resolve these problems by storing the Archi model in its original `.archimate` (single) file format, with images files stored in an `images` sub-folder.
