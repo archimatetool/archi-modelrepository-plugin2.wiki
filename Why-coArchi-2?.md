@@ -18,7 +18,7 @@ However, there are downsides to this approach:
 - A lot of "tricks" are done to ensure that the Archi model stays in sync with these object files
 - An error can occur when an object has been moved to a different folder or a merge is partially resolved leading to a corrupt model (See [here](https://github.com/archimatetool/archi-modelrepository-plugin/issues/130) and [here](https://github.com/archimatetool/archi-modelrepository-plugin/issues/136)).
 - The object file's name prefix starts with the model object's type, for example `BusinessActor_id1234.xml`. It is now possible to change a concept's type in Archi and jArchi, and this file name is not updated.
-- Every Archi new model feature has to be "hand-crafted" when supported in coArchi 1. For example, when the Specializations feature was added to Archi, it had to be manually added. Also, many new features such as icons, images, line width, line colour have been added to Archi and these do not appear in the merge conflict handler UI.
+- Every new model feature introduced in Archi has requires a corresponding "hand-crafted" implementation in coArchi 1. For example, when the Specializations feature was added to Archi, it had to be manually added to coArchi 1 with some caveats related to using later versions. Also, many new features such as icons, images, line width, line colour have been added to Archi and these do not appear in the merge conflict handler UI.
 
 These are the main problems with coArchi 1, and there are other issues.
 
@@ -26,7 +26,7 @@ Realising the problems inherent in coArchi work began on coArchi 2 in 2020.
 
 ## coArchi 2
 
-coArchi 2 aims to resolve these problems by storing the Archi model in its native `.archimate` (single) file format (with images files stored in an `images` sub-folder), and by using [EMF Compare](https://eclipse.dev/emf/compare/) to do the heavy lifting when merging and comparing models.
+coArchi 2 aims to solve these problems by storing the Archi model in its native `.archimate` (single) file format (with images files stored in an `images` sub-folder), and by using [EMF Compare](https://eclipse.dev/emf/compare/) to do the heavy lifting when merging and comparing models.
 
 ### Upsides of this approach
 
@@ -39,7 +39,7 @@ coArchi 2 aims to resolve these problems by storing the Archi model in its nativ
 
 ### Downsides of this approach
 
-- Because a model object is not saved as an individual XML file, as it was in coArchi 1, it is more difficult to trace the history of an individual object. This means loading the whole model for each commit in the history and, using EMF Compare, finding the object and comparing it with the previous version. This is slow and expensive.
+- Because a model object is not saved as an individual XML file, as it was in coArchi 1, it is more difficult to trace the history of an individual object. This means loading the whole model for each commit in the history and, using EMF Compare, finding the object and comparing it with the previous version. This is slow and expensive. Edit (2/3/25) - there is an elegant solution to this, see [here](https://github.com/archimatetool/archi-modelrepository-plugin2/issues/11#issuecomment-2679142811).
 
 ## Going forward
 
