@@ -38,3 +38,8 @@
 
 ### Branches
 
+### Example Workflows
+- Local repo with no online URL set just yet
+- Local repo with known blank online repo
+- Clone an existing repo
+
