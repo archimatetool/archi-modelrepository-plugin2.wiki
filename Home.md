@@ -5,4 +5,5 @@ An extension to Archi that provides collaborative features, allowing you to shar
 ## Table of contents
 * [[Roadmap|Roadmap]]
 * [[Why coArchi2?|Why-CoArchi-2?]]
+* [[Getting Started|Getting-Started]]
 * [[Change Log|Change-Log]]
