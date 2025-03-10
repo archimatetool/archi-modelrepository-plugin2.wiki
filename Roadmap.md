@@ -10,10 +10,11 @@
 - Some features in coArchi 1 are not yet implemented in coArchi 2
 - There are some new features in coArchi2 that are not in coArchi 1
 - There are some new features in coArchi2 that are not fully baked
+- There is much more more to do
 
 ### Next steps
 
 - Create a "Getting Started" wiki page
 - Create a current features list - what's implemented, what's not yet implemented, and what doesn't work properly
-- Create a beta test build.
+- Create a beta test build
 
