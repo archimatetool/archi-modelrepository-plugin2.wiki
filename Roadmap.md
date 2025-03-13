@@ -3,6 +3,7 @@
 - There will be a beta version of coArchi 2 in March or April 2025
 - Please note that this takes time and developer resources are limited. See [here](https://github.com/archimatetool/archi/wiki/Feature-requests-the-roadmap-and-managing-expectations).
 - Please note that this is free and open source software and there are no guarantees for timelines
+- **All development is thanks to sponsors and [Patreons](https://www.patreon.com/c/architool) - these are the people who support Archi, coArchi 1, coArchi 2, jArchi, support forums, and more. Without this support none of this would be available.**
 
 ### Expectations
 
