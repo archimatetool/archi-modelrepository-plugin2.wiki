@@ -8,7 +8,7 @@ An extension to Archi that provides collaborative features, allowing you to shar
 * Getting Started
   * [[Installing and Setup|Getting-Started-‐-Setup]]
   * [[Quick Start|Quick-Start]]
-* Getting Into the Details
+* Getting into the Details
   * [[Concepts|Concepts]]
   * [[Workflows|Workflows]]
   * [[Collaboration Workspace|Collaboration-Workspace]]
@@ -16,13 +16,13 @@ An extension to Archi that provides collaborative features, allowing you to shar
   * [[Branches|Branches]]
   * [[Repository Properties|Repository-Properties]]
 * Actions
-  * Add Model to Workspace
-  * Import Remote Model to Workspace
-  * Delete Model from Workspace
+  * [[Add Model to Workspace|Add-Model-to-Workspace]]
+  * [[Import Remote Model to Workspace|Import-Remote-Model-to-Workspace]]
+  * [[Delete Model from Workspace|Delete-Model-from-Workspace]]
   * [[Refresh Model|Refresh-Model]]
-  * Commit Changes
+  * [[Commit Changes|Commit-Changes]]
   * [[Publish Changes|Publish-Changes]]
-  * Discard Uncommitted Changes
+  * [[Discard Uncommitted Changes|Discard-Uncommitted-Changes]]
 * Connection, Authentication & Security
   * [[Proxy Settings|Proxy-Settings]]
   * [[SSH Authentication|SSH-Authentication]]
