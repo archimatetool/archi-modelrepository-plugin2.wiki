@@ -11,7 +11,7 @@ Please read [here](Getting-Started-‐-Setup#installation).
 5.4.0 or later.
 
 ### Does coArchi 2 have all the features of coArchi 1?
-Nope. Not yet. coArchi 2 is a complete re-write of coArchi 1. See [here](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Why-coArchi-2%3F). Some features that are present in coArchi 1 are not yet implemented in coArchi 2. Conversely, there are some new features in coArchi2 that are not implemented in coArchi 1. Also, there are some new features in coArchi2 that are not yet fully working.
+Not yet. coArchi 2 is a complete re-write of coArchi 1. See [here](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Why-coArchi-2%3F). Some features that are present in coArchi 1 are not yet implemented in coArchi 2. Conversely, there are some new features in coArchi2 that are not implemented in coArchi 1. Also, there are some new features in coArchi2 that are not yet fully working.
 
 ### Who is funding work on coArchi 2?
 Patreons and other friends of Archi. Without this financial support coArchi, jArchi, or Archi itself would not exist. Please consider helping out [here](https://www.patreon.com/c/architool) or [here](https://www.archimatetool.com/donate/).
