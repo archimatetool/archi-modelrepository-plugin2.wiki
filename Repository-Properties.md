@@ -1,0 +1,5 @@
+- Preferences for selected repo
+- URL can be changed
+- User Details per repo but defaults to global user details
+- Authentication per repo
+- HTTP vs SSH

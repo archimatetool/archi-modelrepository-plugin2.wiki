@@ -1,0 +1,26 @@
+### What's new in coArchi 2?
+Please read [Why coArchi 2?](Why-coArchi-2%3F).
+
+### How do I get started?
+Please read [this](Getting-Started-‐-Setup) and [this](Quick-Start).
+
+### Where do I download the plug-in?
+Please read [here](Getting-Started-‐-Setup#installation).
+
+### What version of Archi do I need to run coArchi 2?
+5.4.0 or later.
+
+### Does coArchi 2 have all the features of coArchi 1?
+Nope. Not yet. coArchi 2 is a complete re-write of coArchi 1. See [here](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Why-coArchi-2%3F). Some features that are present in coArchi 1 are not yet implemented in coArchi 2. Conversely, there are some new features in coArchi2 that are not implemented in coArchi 1. Also, there are some new features in coArchi2 that are not yet fully working.
+
+### Who is funding work on coArchi 2?
+Patreons and other friends of Archi. Without this financial support coArchi, jArchi, or Archi itself would not exist. Please consider helping out [here](https://www.patreon.com/c/architool) or [here](https://www.archimatetool.com/donate/).
+
+### Who is developing coArchi 2?
+Just two people - Phil Beauvoir and Jean-Baptiste Sarrodie (the same two who developed Archi, jArchi, and coArchi 1). See [here](https://github.com/archimatetool/archi/wiki/Feature-requests-the-roadmap-and-managing-expectations).
+
+### Why is the first release of coArchi 2 version 1.0.0 and not 0.x.x like coArchi 1?
+The 0.x.x version range drags on forever and never seems to get to 1.0.0. At what point is software ready to be deemed 1.0.0? Let's just start from 1.0.0 and continue. We can assume that it will be relatively mature when it reaches version 2.0.0.
+
+### Is there a roadmap?
+[Yep](Roadmap).

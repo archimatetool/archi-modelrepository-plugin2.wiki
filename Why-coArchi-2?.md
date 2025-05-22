@@ -49,4 +49,4 @@ There is still more work to be done on coArchi 2 and the first job is to achieve
 
 There are already some new user-facing features - folder groups in the Collaboration Workpace, compare model versions in the History view, allow to set and edit the remote repository location (no need to set this when creating the repository), and a nicer History view.
 
-The immediate challenge is understanding and using [EMF Compare](https://eclipse.dev/emf/compare/) to manage model versions and merging.
+The immediate challenge is understanding and using [EMF Compare](https://eclipse.dev/emf/compare/) to manage model comparison and merging.

@@ -1,9 +1,33 @@
-# coArchi2 – Model Collaboration for Archi version 2
+# coArchi 2 – Model Collaboration for Archi
 
-An extension to Archi that provides collaborative features, allowing you to share a model on a repository and work on it with other users.
+An extension to Archi that provides collaborative features, allowing you to share a model in a repository and work on it with other users.
 
 ## Table of contents
+* [[FAQ|FAQ]]
+* [[Why coArchi 2?|Why-CoArchi-2?]]
+* Getting Started
+  * [[Installing and Setup|Getting-Started-‐-Setup]]
+  * [[Quick Start|Quick-Start]]
+* Getting Into the Details
+  * [[Concepts|Concepts]]
+  * [[Workflows|Workflows]]
+  * [[Collaboration Workspace|Collaboration-Workspace]]
+  * [[Change History|Change-History]]
+  * [[Branches|Branches]]
+  * [[Repository Properties|Repository-Properties]]
+* Actions
+  * Add Model to Workspace
+  * Import Remote Model to Workspace
+  * Delete Model from Workspace
+  * [[Refresh Model|Refresh-Model]]
+  * Commit Changes
+  * [[Publish Changes|Publish-Changes]]
+  * Discard Uncommitted Changes
+* Connection, Authentication & Security
+  * [[Proxy Settings|Proxy-Settings]]
+  * [[SSH Authentication|SSH-Authentication]]
+  * [[SSL/TLS with local or private PKI|SSL/TLS with local or private PKI]]
+  * [[Secure Storage|Secure-Storage]]
+* [[Troubleshooting and Logging|Troubleshooting]]
 * [[Roadmap|Roadmap]]
-* [[Why coArchi2?|Why-CoArchi-2?]]
-* [[Getting Started|Getting-Started]]
 * [[Change Log|Change-Log]]
