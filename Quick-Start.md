@@ -1,4 +1,4 @@
-> [!NOTE] 
+> [!IMPORTANT] 
 Be sure to follow the instructions for installing coArchi 2 at [Getting Started](Getting-Started-‐-Setup) before using this guide.
 
 ## Add a model to the Collaboration Workspace
