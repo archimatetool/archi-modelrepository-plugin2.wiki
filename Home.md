@@ -11,6 +11,7 @@ An extension to Archi that provides collaborative features, allowing you to shar
 * Getting into the Details
   * [[Concepts|Concepts]]
   * [[Workflows|Workflows]]
+  * [[Configuring a Remote Repository|Configuring-a-Remote-Repository]]
   * [[Collaboration Workspace|Collaboration-Workspace]]
   * [[Change History|Change-History]]
   * [[Branches|Branches]]
