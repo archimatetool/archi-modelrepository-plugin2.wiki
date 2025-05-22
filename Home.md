@@ -4,7 +4,7 @@ An extension to Archi that provides collaborative features, allowing you to shar
 
 ## Table of contents
 * [[FAQ|FAQ]]
-* [[Why coArchi 2?|Why-CoArchi-2?]]
+* [[Why coArchi 2?|Why-CoArchi-2]]
 * Getting Started
   * [[Installing and Setup|Getting-Started-‐-Setup]]
   * [[Quick Start|Quick-Start]]
