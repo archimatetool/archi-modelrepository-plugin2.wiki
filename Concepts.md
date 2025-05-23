@@ -7,7 +7,10 @@ From a technical point of view, a model repository is nothing more than a Git se
 You should not perform any manual Git actions such as Merge, Pull Requests or similar features on the Archi model as this would most certainly lead to model corruption. Though based on Git, coArchi manages merges and diffs at the semantic level and has in-built checks to ensure that the model is not corrupted. You have been warned.
 
 ## One Model, One Repository
-Each (Git) Repository contains one, and only one, Archi model. This is so that all actions and views in coArchi can operate on one model alone. It would get extremely complicated and unmanageable if the Change History view were to show changes for more than one model.
+Once an Archi model has been added to the Collaboration Workspace it is copied to a folder that contains a `.git` sub-folder and is basically a local Git repository. This (Git) Repository contains one, and only one, Archi model (named `model.archimate`). This is so that all actions and views in coArchi can operate on one model alone. It would get extremely complicated and unmanageable if the Change History view were to show changes for more than one model.
+
+## Online Repository
+An Archi model that has been added to the Collaboration Workspace also needs to be linked to an online Git repository so that local changes can be published (pushed) and refreshed (pulled). See [Configuring a Remote Repository](Configuring-a-Remote-Repository) for more details.
 
 ## Key User Interface elements
 
