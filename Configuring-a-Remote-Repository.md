@@ -16,3 +16,7 @@ SSH -   git@github.com:YourAccount/repo.git
 6. Select the repository in the Collaboration Workspace and ensure the Properties window is open.
 7. Add the URL to the URL field of the "Repository" tab in the Properties window
 8. Ensure that the correct authentication details are set in the "Authentication" tab in the Properties window
+
+See [Repository Properties](Repository-Properties) for more details on setting these properties.
+
+Once the remote repository has been correctly configured you can perform actions such as "Refresh" and "Publish".
