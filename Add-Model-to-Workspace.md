@@ -10,13 +10,13 @@ This action is used when the Archi model has not yet been published to an online
 
 <img src="https://github.com/user-attachments/assets/861093c6-4391-4182-9780-7752062288a1" width="602" alt="Archi Dialog" title="Archi Dialog">
 
-4. As we are not linking this model to an online repository at this stage we can leave all the fields blank. The "Store user name and password" checkbox can be checked or unchecked, it doesn't matter.
+4. If an online repository has already been configured enter its URL here. If the URL is HTTPS you can enter the user name and password (or Personal Access Token) for the repository. If not, leave these fields blank and you can set them later. The "Store user name and password" checkbox can be checked if you wish to store these details. If you don't store them you will be prompted to enter them in other actions.
 5. Click the "Add" button
-6. The model will now appear in the Collaboration Workspace tab
+6. The model will now appear in the Collaboration Workspace window
 
 <img src="https://github.com/user-attachments/assets/9d22128c-ad3d-4d93-bde8-db4b1ae0a299" width="250" alt="Workspace" title="Workspace">
 
-7. An initial commit is made and visible in the Change History tab:
+7. An initial commit is made and visible in the Change History window:
 
 <img src="https://github.com/user-attachments/assets/fc597898-cf38-4d96-9163-77332b82e7cc" width="774" alt="Change History 2" title="Change History 2">
 
