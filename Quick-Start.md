@@ -20,11 +20,11 @@ For this quick start guide we've arranged Archi's windows as in the following sc
 
 4. As we are not linking this model to an online repository at this stage we can leave all the fields blank. The "Store user name and password" checkbox can be checked or unchecked, it doesn't matter.
 5. Click the "Add" button
-6. The model will now appear in the Collaboration Workspace tab
+6. The model will now appear in the Collaboration Workspace window
 
 <img src="https://github.com/user-attachments/assets/9d22128c-ad3d-4d93-bde8-db4b1ae0a299" width="250" alt="Workspace" title="Workspace">
 
-7. An initial commit is made and visible in the Change History tab:
+7. An initial commit is made and visible in the Change History window:
 
 <img src="https://github.com/user-attachments/assets/fc597898-cf38-4d96-9163-77332b82e7cc" width="774" alt="Change History 2" title="Change History 2">
 
@@ -44,11 +44,11 @@ As a copy is made of the original file be sure to now work on the `model.archima
 
 ### Make changes to the model and add a new commit
 
-Now that the local repository has been initialised with a copy of the model and an initial commit made we can continue to make changes to the model. When we make a change and Save the model we can see the change in the Change History tab.
+Now that the local repository has been initialised with a copy of the model and an initial commit made we can continue to make changes to the model. When we make a change and Save the model we can see the change in the Change History window.
 
 1. Modify the model
 2. Save the model
-3. Note the change in the Change History tab where it now displays a row "Working Changes":
+3. Note the change in the Change History window where it now displays a row "Working Changes":
 
 <img src="https://github.com/user-attachments/assets/4856a4d0-da33-4ecd-9e6d-a5566718e1cf" width="776" alt="Change History 2" title="Change History 2">
 
