@@ -2,9 +2,9 @@
 
 When a model or Group in the Collaboration Workspace is selected, several properties related to it can be set.
 
-1. To edit and view these properties make sure that the Properties and the Collaboration Workspace tabs are open in Archi
+1. To edit and view these properties make sure that the Properties and the Collaboration Workspace windows are open in Archi
 2. Select a model or Group in the Collaboration Workspace
-3. Edit and view properties in the Properties tab
+3. Edit and view properties in the Properties window
 
 > [!Tip]
 Selecting the model's root in the Models Tree also enables these property tabs if the model is present in the Collaboration Workspace.
