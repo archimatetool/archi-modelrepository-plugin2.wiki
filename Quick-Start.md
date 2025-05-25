@@ -6,7 +6,7 @@ Be sure to follow the instructions for installing coArchi 2 at [Getting Started]
 This quick start guide shows you how to add an Archi model to the Collaboration Workspace so that you can commit changes locally without having to synchronise with a remote repository. The remote repository can be set up later as desired. This is a great way to test some of the features of coArchi 2 without having to worry about setting up authentication and remote repositories.
 
 ### Arrange Archi's Layout
-For this quick start guide we've arranged Archi's tabs and window as in the following screenshot. The Collaboration Workspace, Change History and Branches tabs can be opened from the main toolbar or menu. There's one model open in the Models Tree - the one that we're going to add to the Collaboration Workspace.
+For this quick start guide we've arranged Archi's windows as in the following screenshot. The Collaboration Workspace, Change History and Branches windows can be opened from the main toolbar or menu. There's one model open in the Models Tree - the one that we're going to add to the Collaboration Workspace.
 
 <img src="https://github.com/user-attachments/assets/0f88e8b9-1b08-45bc-a392-9ba3f6506016" width="1030" alt="Archi Layout" title="Archi Layout">
 
@@ -61,10 +61,10 @@ Now that the local repository has been initialised with a copy of the model and 
 7. If you have previously added your user name and email address in Preferences these fields will be populated. If not, add them now.
 8. Add a message to the main text box that describes the change. The message should be a single line that summarises the change concisely. Additional text can be added after a space below this line.
 9. Click the "OK" button
-10. The commit is added to the Change History tab:
+10. The commit is added to the Change History window:
 
 <img src="https://github.com/user-attachments/assets/41381ef8-9a23-41de-86fd-e3f8f030f55f" width="777" alt="Change History 3" title="Change History 3">
 
 #### What just happened?
 
-When you made a change to the model and saved it, coArchi (actually Git) detected a change between the current state of the model and the initial commit. This showed up in the Change History tab as "Working Changes". Adding the change as a "commit" marks this point in time in the history of changes. From here on, you can continue to add more changes and commits, or even undo the commit or revert to a previous commit. See Getting into the Details for more information.
+When you made a change to the model and saved it, coArchi (actually Git) detected a change between the current state of the model and the initial commit. This showed up in the Change History window as "Working Changes". Adding the change as a "commit" marks this point in time in the history of changes. From here on, you can continue to add more changes and commits, or even undo the commit or revert to a previous commit. See Getting into the Details for more information.
