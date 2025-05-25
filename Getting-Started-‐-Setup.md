@@ -31,7 +31,7 @@ This is probably the best option for testing coArchi 2 beta in isolation.
 9. Restart Archi
 10. It's a good idea to now select "Reset Window Layout" from the main "Window" menu so that the coArchi windows are arranged correctly
 
-Note that coArchi 2 tabs and actions are available from the toolbar and the "Collaboration" main menu.
+Note that coArchi 2 windows and actions are available from the toolbar and the "Collaboration" main menu.
 
 
 ## Setting up Preferences
