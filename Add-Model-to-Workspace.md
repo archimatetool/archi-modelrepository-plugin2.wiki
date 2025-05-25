@@ -20,6 +20,7 @@ This action is used when the Archi model has not yet been published to an online
 
 <img src="https://github.com/user-attachments/assets/fc597898-cf38-4d96-9163-77332b82e7cc" width="774" alt="Change History 2" title="Change History 2">
 
+## Details
 
 When a model is added to the Collaboration Workspace the model file (`*.archimate`) is copied to a newly created repository folder which contains all of the necessary Git files required for version tracking and collaboration. Note that a *copy* is made of the original file. The folder location is as follows, where "XXXXXXXXXXXX" is a unique number:
 
