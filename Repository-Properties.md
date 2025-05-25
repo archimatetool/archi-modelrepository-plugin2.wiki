@@ -18,7 +18,10 @@ Information related to the online repository.
 
 **Location** - Location of the folder where the local repository and model file is stored (read only)
 
-**URL** - Location of the online repository. This can be added if it wasn't set when initially adding the model to the Collaboration Workspace. Note that if this is changed you will need to re-synchronise your model by using the Refresh action.
+**URL** - Location of the online repository. This can be added if it wasn't set when initially adding the model to the Collaboration Workspace.
+
+> [!Important]
+If the URL of the online repository is changed you will need to re-synchronise your model by using the Refresh and Publish actions.
 
 **Current Branch** - Displays the current branch (read only)
 
