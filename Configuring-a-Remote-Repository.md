@@ -21,3 +21,10 @@ SSH -   git@github.com:YourAccount/repo.git
 See [Repository Properties](Repository-Properties) for more details on setting these properties.
 
 Once the remote repository has been correctly configured you can perform actions such as "Refresh" and "Publish".
+
+## Configuring a Remote Repository in a Local File Location
+If you like you can create a remote repository on the local file system for testing purposes. This requires that you have Git installed.
+
+1. From the terminal type in `git init /pathto/localrepo --bare -b main`. This will create a "bare" repository at `/pathto/localrepo`.
+2. Enter the location `/pathto/localrepo` into the URL field of the "Repository" tab in the Properties window
+3. Now you can Publish your local repository to this repository 
