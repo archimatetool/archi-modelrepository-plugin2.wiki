@@ -4,9 +4,11 @@
 
 The Change History is a record of all changes made to a repository over time, stored as a series of commits. Each commit represents a snapshot of the repository at a specific point, capturing modifications to the model, along with metadata like the author, date, and a commit message describing the changes.
 
-- **Commits**: The building blocks of the history. Each commit is a unique, immutable snapshot of the repository model's state, identified by a SHA-1 hash ID (e.g., a1b2c3d). Commits are linked in a chain, forming a timeline of changes. Merges create commits with multiple parents.
+- **Commits**: Each change to the Archi model (e.g., adding a business process or updating a diagram) is saved as a commit, forming a chronological history. Merges create commits with multiple parents.
 
-- **Branches**: Branches are pointers to specific commits in the history. They allow parallel development, and the history diverges when branches are created. The default branch is called "main". Merging branches integrates their histories.
+- **Branches**: Teams can work on separate branches for different features or experiments, with each branch maintaining its own history until merged. Branches are pointers to specific commits in the history. They allow parallel development, and the history diverges when branches are created. The default branch is called "main". Merging branches integrates their histories.
+
+- **Merges**: coArchi handles merges to integrate changes from multiple contributors, potentially creating merge commits with multiple parents.
 
 - **Immutability and Integrity**: The history is immutable—once a commit is made, it cannot be altered unless you undo a commit.
 
