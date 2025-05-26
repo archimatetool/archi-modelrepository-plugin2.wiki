@@ -10,7 +10,7 @@ Please read this - https://help.github.com/en/articles/which-remote-url-should-i
 
 ## Setting up private and public keys
 
-Here's an example of how to create SSH key files and add a public key to GitHub. Note, this requires coArchi 0.8.3 or later.
+Here's an example of how to create SSH key files and add a public key to GitHub.
 
 ### Create the files:
 
