@@ -1,0 +1,6 @@
+- Screenshot of dialog
+- URL, name and password
+- HTTPS / SSH
+- Ensure remote exists, see [Configuring a Remote Repository](Configuring-a-Remote-Repository)
+- If the remote contains a model it is loaded and opened in the Models Tree
+- If the remote is blank a new model is created locally and an initial commit is made and opened in the Models Tree
