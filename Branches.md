@@ -40,5 +40,6 @@ Merge Status
 ### Switch to this Branch
 
 ### Merge Branch into Current Branch
+Conflicts not fully handled yet.
 
 ### Delete Branch
