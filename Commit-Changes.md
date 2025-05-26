@@ -1,0 +1,6 @@
+- "Working Changes" in Change History panel indicates that a commit is needed
+- Screenshot of dialog
+- User name and email can be changed
+- Add a message
+- Amend last commit instead of creating new one
+- This is a local commit and will need to be published
