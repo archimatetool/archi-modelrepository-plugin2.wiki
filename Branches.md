@@ -1,6 +1,15 @@
 ## Branches
 
-Concepts of branching
+### Background
+Branching in coArchi is a powerful feature that allows multiple lines of development to coexist within the same repository. It enables users to work on different versions of models simultaneously without interfering with the main branch.
+
+A branch is a lightweight, movable pointer to a commit in the repository’s history. The default branch is called "main" but you can create other branch names. When you create a new branch, you’re essentially creating a new pointer that allows you to make changes independently of other branches.
+
+#### Why Use Branching?
+- Parallel Development: work on multiple versions of the model at the same time
+- Isolation: keep experimental or incomplete changes separate from the stable version
+- Collaboration: allow team members to work on different features of the model without conflicts
+- Safety: Protect the main branch from untested changes
 
 ### Layout
 - Table
