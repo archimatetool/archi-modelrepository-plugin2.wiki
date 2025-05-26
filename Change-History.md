@@ -27,6 +27,8 @@ The Change History is a record of all changes made to an Archi model in a reposi
 
 ### Compare
 
+<img src="https://github.com/user-attachments/assets/62ae6203-d7d0-40b0-a20c-c3245af55b8c" width="994" alt="Compare" title="Compare">
+
 ### Extract Model from this Commit
 
 ### Restore to this Commit
