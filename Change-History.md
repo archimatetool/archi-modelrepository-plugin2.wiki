@@ -14,7 +14,7 @@ The Change History is a record of all changes made to an Archi model in a reposi
 
 ### Features
 
-<img src="https://github.com/user-attachments/assets//9029216a-374d-4b81-8088-853522b12067" width="708" alt="Change History" title="Change History">
+<img src="https://github.com/user-attachments/assets/7570d566-d4a6-47f3-bb5a-543562356138" width="704" alt="Change History" title="Change History">
 
 - Table
 - Columns
