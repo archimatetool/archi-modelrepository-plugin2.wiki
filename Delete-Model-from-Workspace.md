@@ -6,4 +6,4 @@ This action is enabled when a model that is configured for collaboration has the
 > [!Caution]
 The only way to restore the model if it is deleted is to re-import it from its online repository, if there is one.
 
-- If you choose "Remove" the model is simply removed from the Collaboration Workspace window. It is **not** deleted. You can re-add it to the Collaboration Workspace later if you wish. See [Collaboration Workspace](Collaboration-Workspace) for more details.
+- If you choose "Remove" the model is simply removed from the Collaboration Workspace panel. It is **not** deleted. You can re-add it to the Collaboration Workspace later if you wish. See [Collaboration Workspace](Collaboration-Workspace) for more details.

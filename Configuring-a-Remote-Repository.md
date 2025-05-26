@@ -14,9 +14,9 @@ The following example uses GitHub.
 HTTPS - https://github.com/YourAccount/repo.git
 SSH -   git@github.com:YourAccount/repo.git
 ```
-6. Select the repository in the Collaboration Workspace and ensure the Properties window is open.
-7. Add the URL to the URL field of the "Repository" tab in the Properties window
-8. Ensure that the correct authentication details are set in the "Authentication" tab in the Properties window
+6. Select the repository in the Collaboration Workspace and ensure the Properties panel is open.
+7. Add the URL to the URL field of the "Repository" tab in the Properties panel
+8. Ensure that the correct authentication details are set in the "Authentication" tab in the Properties panel
 
 See [Repository Properties](Repository-Properties) for more details on setting these properties.
 
@@ -26,5 +26,5 @@ Once the remote repository has been correctly configured you can perform actions
 If you like you can create a remote repository on the local file system for testing purposes. This requires that you have Git installed.
 
 1. From the terminal type in `git init /pathto/localrepo --bare -b main`. This will create a "bare" repository at `/pathto/localrepo`.
-2. Enter the location `/pathto/localrepo` into the URL field of the "Repository" tab in the Properties window
+2. Enter the location `/pathto/localrepo` into the URL field of the "Repository" tab in the Properties panel
 3. Now you can Publish your local repository to this repository 

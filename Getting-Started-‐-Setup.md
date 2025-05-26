@@ -1,6 +1,6 @@
 ## Considerations before installing
 - coArchi 2 is a complete re-write of coArchi 1 and exists as a separate plug-in
-- You can install coArchi 1 and coArchi 2 together at the same time, but you will see duplicate windows and menus for both versions - the Collaboration Workspace, the History window, and the Branches window as well as the menu and toolbar items
+- You can install coArchi 1 and coArchi 2 together at the same time, but you will see duplicate panels and menus for both versions - the Collaboration Workspace, the Change History panel, and the Branches panel as well as the menu and toolbar items
 - You can either live with the duplication in the UI or you can uninstall coArchi 1 before installing coArchi 2
 - Alternatively, you can create a standalone installation of Archi with coArchi 2 installed locally
 - coArchi 2 requires Archi 5.4 or later
@@ -29,9 +29,9 @@ This is probably the best option for testing coArchi 2 beta in isolation.
 7. Launch Archi
 8. Install coArchi 2 from the "Manage Plug-ins..." menu item as above
 9. Restart Archi
-10. It's a good idea to now select "Reset Window Layout" from the main "Window" menu so that the coArchi windows are arranged correctly
+10. It's a good idea to now select "Reset Window Layout" from the main "Window" menu so that the coArchi panels are arranged correctly
 
-Note that coArchi 2 windows and actions are available from the toolbar and the "Collaboration" main menu.
+Note that coArchi 2 panels and actions are available from the toolbar and the "Collaboration" main menu.
 
 
 ## Setting up Preferences
