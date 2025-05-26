@@ -1,7 +1,6 @@
 ## The Change History
 
 ### Background
-
 The Change History is a record of all changes made to an Archi model in a repository over time, stored as a series of commits. Each commit represents a snapshot of the repository at a specific point, capturing modifications to the model, along with metadata like the author, date, and a commit message describing the changes.
 
 - **Commits**: Each change to the Archi model (e.g., adding a business process or updating a diagram) is saved as a commit, forming a chronological history. Merges create commits with multiple parents.
@@ -14,34 +13,67 @@ The Change History is a record of all changes made to an Archi model in a reposi
 
 ### Features
 
+The Change History panel consists of a table that shows information for each commit.
+
 <img src="https://github.com/user-attachments/assets/7570d566-d4a6-47f3-bb5a-543562356138" width="704" alt="Change History" title="Change History">
 
-- Table
-- Columns
-- Message preview
-- Branch combo
-- Table icons and colours
-- Remote and Local
+#### Columns
+Each column in the table is as follows:
+
+**Message** - the first line of the commit message  
+**Author** - the author of the commit  
+**Date** - the date of the commit  
+**Author** - the unique Id of the commit (a shortened SHA-1)
+
+The newest commit is at the top of the table. If there are uncommitted saved changes there will be a row named "Working Changes". You can select this and another commit to compare changes.
+
+#### Indicators
+The icons in the leftmost column indicate the commit at the point of local changes and remote changes. A green indicator means that the commit is local and ahead of the remote's latest commit. A red indicator means that the commit is remote and ahead of the local's last commit.
+
+#### Message preview
+The pane below the table displays the full commit message including any additional lines.
+
+#### Branch combo box
+The "Branch" combo box allows you to quickly select another branch and view its history. Note this does not actually change to the selected branch, it is a convenience so you can view the branch's history without changing to the branch.
 
 ## Actions
 
 ### Compare
 
+You can view the differences between one commit and another (or "Working Changes") by selecting two commits in the table and selecting the "Compare" menu/toolbar item. A dialog window will open showing the differences.
+
+> [!Note]
+The Compare dialog is a work in progress. It currently shows a very fine-grained list of differences between commits.
+
 <img src="https://github.com/user-attachments/assets/62ae6203-d7d0-40b0-a20c-c3245af55b8c" width="994" alt="Compare" title="Compare">
 
+If an Archi View has changes you can view the visual changes side by side by selecting the View in the Compare tree. The preview can be resized using the slider control.
+
 ### Extract Model from this Commit
+This action allows you to extract a new copy of the model at the point in time of the selected commit. The model is opened in the Models Tree with the model's name and commit Id in parentheses. Ensure to have the Models Tree open to see the extracted model. Note that the model is not saved to file so you will have to select "Save As..." from the main menu if you want to store it.
 
 ### Restore to this Commit
+This action allows you to go back to a given commit and restore the model to that point in time. A new commit is made named "Restore (commit name)" containing the restored commit. Note that any uncommitted changes will be lost.
 
 ### Undo the Latest Commit
+This action allows you to undo the latest commit and revert to the previous commit. Note that any uncommitted changes will be lost.
 
 ### Reset to the Remote Commit
+This action allows you to discard all local commits that have not yet been published and reset the local history to the latest remote commit. Note that any uncommitted changes will also be discarded.
 
 ## Options
 
 ### Show History of Selected Object
+This option is available from the Change History right-click context menu and from the toolbar menu (the three vertical dots at the top-right of the panel). Once enabled the Change History will show the history of the currently selected object in the Models Tree or a selected View. Note that this is a toggle and should be toggled off when not required.
+
+> [!Note]
+The history of the currently selected object in the Models Tree can also be shown from the right-click context menu "Show in Change History" in the Models Tree.
 
 ### Sort
-- Topological
-- Keep Branches Together
-- By Time
+This option is available from the Change History right-click context menu and from the toolbar menu (the three vertical dots at the top-right of the panel). Options are:
+
+- Topological- topological sorting (all children before parents)
+- Keep Branches Together - topological sorting (all children before parents) without intermixing lines of history
+- By Time - sort by commit time, descending (newest first, oldest last)
+
+This can affect the order of commits when there are a mix of local and remote commits.
