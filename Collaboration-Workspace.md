@@ -1,13 +1,40 @@
 ## The Collaboration Workspace
 
-The Collaboration Workspace
+The Collaboration Workspace is a coArchi panel that organises models that have been configured for collaboration. You can toggle this panel from the main "Collaboration" menu or the toolbar. You can also open it from the right-click "Show in Collaboration Workspace" menu if you have the root node of a model selected in the Models Tree.
 
-- Import Remote Model to Workspace
-- Add Existing Repository
-- Groups and Repos
-- Double-click opens model
-- Preferences for selected repo
-  - URL can be changed
-  - User Details per repo but defaults to global user details
-  - Authentication per repo
-- Model icon change depending on sync state. This state is also visible in the status bar when a model is selected.
+<img src="https://github.com/user-attachments/assets/3c5b8f83-0410-4cb2-ad72-eda1e0476b83" width="320" alt="Collaboration Workspace" title="Collaboration Workspace">
+
+Models are arranged in a tree in optional groups. A model entry in the tree is simply a reference to actual file locations. The folder location is as follows, where "XXXXXXXXXXXX" is a unique number:
+
+```<user home>/Documents/Archi/repositories/XXXXXXXXXXXX```
+
+- If the target folder location is deleted it will not appear in the tree
+- Double-clicking on a model entry opens the model in the Models Tree if it is not open already
+- You can organise models and groups using drag and drop
+- Selecting a model entry or group updates the Archi Properties panel
+- The model name shown in the tree is the same as the model's name
+- Right-clicking on a model entry or group in the tree allows you to perform various actions related to the selected model entry or group
+
+### Status indicators
+
+The text colour of a model is red if the model has unpublished commits, there are new commits on the remote repository, or there are local changes to commit. The model icon also changes to reflect these states.
+
+The state is also shown as text in the status bar when a model is selected. Possible states are:
+
+```
+There are changes to commit
+There are unpublished commits
+There are new commits on the remote
+Up to date
+```
+
+## Actions
+
+### Import Remote Model to Workspace
+This action allows you to import a model present on a remote repository into the Collaboration Workspace. See [Import Remote Model to Workspace](Import-Remote-Model-to-Workspace) for more details.
+
+### Add Existing Repository
+This action allows you to add an existing local repository to the Collaboration Workspace. Select the folder of the repository when prompted to add it. This can be useful if you have previously removed a local repository and wish to add it back again. Or you might have moved the local repository to a different file location and want to add it from there.
+
+### New Group
+Selecting this menu/toolbar item allows you to create a new group. Provide a name for the group when prompted.
