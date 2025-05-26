@@ -1,10 +1,14 @@
 ## The Change History
 
+Concepts of History.
+Remote and Local.
+
 ### Layout
-- Tree
+- Table
 - Columns
 - Message preview
 - Branch combo
+- Table icons and colours
 
 ## Actions
 
