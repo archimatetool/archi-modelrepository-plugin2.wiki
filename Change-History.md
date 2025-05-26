@@ -10,7 +10,7 @@ The Change History is a record of all changes made to an Archi model in a reposi
 
 - **Merges**: coArchi handles merges to integrate changes from multiple contributors, potentially creating merge commits with multiple parents.
 
-- **Immutability and Integrity**: The history is immutable—once a commit is made, it cannot be altered unless you undo a commit.
+- **Immutability and Integrity**: The history is immutable—once a commit is made, it cannot be changed unless you undo it.
 
 ### Features
 
