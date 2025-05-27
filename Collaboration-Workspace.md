@@ -20,13 +20,11 @@ Models are arranged in a tree in optional groups. A model entry in the tree is s
 The text colour of a model is red if the model has unpublished commits, there are new commits on the remote repository, or there are local changes to commit. The model icon also changes to reflect these states.
 
 The state is also shown as text in the status bar when a model is selected. Possible states are:
+- There are changes to commit
+- There are unpublished commits
+- There are new commits on the remote
+- Up to date
 
-```
-There are changes to commit
-There are unpublished commits
-There are new commits on the remote
-Up to date
-```
 
 ## Actions
 
