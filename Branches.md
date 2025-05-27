@@ -28,21 +28,26 @@ The Branches panel consists of a table that shows information for each branch.
 #### Columns
 Each column in the table is as follows:
 
-**Branch** - the name of the branch. The current branch shows as "(current)"  
-**Branch Status** - the status of the branch. This can be:  
+**Branch** - the name of the branch. The current branch shows as "(current)"
+
+**Branch Status** - the status of the branch. This can be:
 - _Orphaned_ - the remote branch has been deleted but the local branch exists. This can happen if a collaborator deletes the branch on the remote server.
 - _Available_ - both local and remote branches exist
 - _Unpublished_ - the branch exists locally but has not yet been published. This can be achieved by switching to the branch and publishing it
 
-**Latest Commit Author** - the name of the author who has contributed the latest commit to this branch  
-**Latest Commit Date** - the date of the latest commit to this branch  
-**Commit Status** - the status of the commit history. This can be:  
+**Latest Commit Author** - the name of the author who has contributed the latest commit to this branch
+
+**Latest Commit Date** - the date of the latest commit to this branch
+
+**Commit Status** - the status of the commit history. This can be:
+
 - _Up to date_ - local and remote commits are synchronised
 - _There are unpublished commits_ - there are local commits that have not yet been published to the remote server. Switch to the branch and "Publish" it.
 - _There are new commits on the remote_ - there are new commits on the remote that have not yet been retrieved. Switching to this branch will change the status.
 - _There are unpublished and new commits on the remote_ - there are local commits that have not yet been published to the remote server and there are new commits on the remote that have not yet been retrieved. Switch to the branch and "Refresh" followed by "Publish".
 
-**Merge Status** - the status of the branch in relation to other branches. This can be:  
+**Merge Status** - the status of the branch in relation to other branches. This can be:
+
 - _OK_ - the branch has been merged into at least one other branch
 - _Not merged_ - the branch has not been merged into another branch
 
