@@ -1,5 +1,5 @@
 ### What's new in coArchi 2?
-Please read [Why coArchi 2?](Why-coArchi-2%3F).
+Please read [Why coArchi 2?](Why-coArchi-2).
 
 ### How do I get started?
 Please read [this](Getting-Started-‐-Setup) and [this](Quick-Start).
