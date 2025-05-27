@@ -13,7 +13,7 @@ The action performs these steps:
 3. Checks if there are uncommitted changes
 4. Asks for a user name and password if the online repository is configured as HTTPS and these credentials are not stored
 5. Fetches updates from the remote server
-6. Attempts to merge the remote changes with the local model
+6. Attempts to merge the remote changes with the local model. There may be conflicting changes which will have to be resolved.
 
 ### Merging and conflicts
 > [!WARNING]
