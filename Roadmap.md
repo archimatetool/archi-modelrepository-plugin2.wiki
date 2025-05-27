@@ -1,5 +1,4 @@
 ### Current
-- Finalise Wiki pages
 - Test release for Patreons and associates
 - Iterate on feedback from test release
 
