@@ -67,7 +67,7 @@ Note that a branch can't be renamed. To work around this, switch to the branch a
 This action will switch to the selected branch and re-load the model. Double-clicking on the branch in the table also triggers this action. A dialog will appear if the model needs saving or a commit is necessary before switching to the new branch.
 
 ### Merge Branch into Current Branch
-This action will merge the selected branch into the current branch. A new commit will be made as necessary with the merged changes.
+This action will merge the selected branch into the current branch. A new commit will be made as necessary with the merged changes. If successful the branch will need to be published to the remote server.
 
 > [!WARNING]
 Merging and conflict handling is a work in progress. A merge may not be successful in which case you will have to choose between "Mine" and "Theirs".
