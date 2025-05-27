@@ -2,6 +2,8 @@
 
 This action updates the local copy of a model by importing and merging all changes that have been published to the remote model by other collaborators. You need to ensure that a remote repository has been configured first. See [Configuring a Remote Repository](Configuring-a-Remote-Repository) for more details.
 
+Technically the Refresh process corresponds to Git "fetch" and "merge" operations.
+
 The action is enabled when a model that is configured for collaboration has the focus.
 
 If you have uncommitted or unsaved changes in your local model you will need to commit these changes first.
