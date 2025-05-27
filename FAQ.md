@@ -17,7 +17,7 @@ Not yet. coArchi 2 is a complete re-write of coArchi 1. See [here](https://githu
 No. You'll need to start with a fresh repository if using coArchi 2.
 
 ### Can I install coArchi 2 alongside coArchi 1?
-Yes you can, but it might get confusing with duplicate menus and panels. See [Creating a stand-alone installation of Archi and coArchi 2](Setup#creating-a-stand-alone-installation-of-archi-and-coarchi-2) for a way to test coArchi 2 in a separate sandbox.
+Yes you can, but it might get confusing with duplicate menus and panels. See [Creating a stand-alone installation of Archi and coArchi 2](Getting-Started-‐-Setup#creating-a-stand-alone-installation-of-archi-and-coarchi-2) for a way to test coArchi 2 in a separate sandbox.
 
 ### Who is funding work on coArchi 2?
 Patreons and other friends of Archi. Without this financial support coArchi, jArchi, or Archi itself would not exist. Please consider helping out [here](https://www.patreon.com/c/architool) or [here](https://www.archimatetool.com/donate/).
