@@ -1,5 +1,7 @@
 ## Branches
-![branches](https://github.com/user-attachments/assets/da00bda4-ce63-496a-a411-b15698f0b1c8)
+
+![branches](https://github.com/user-attachments/assets/377aa9c5-40eb-4332-9d7c-aec4724f9bf0)
+
 
 ### Background
 Branching in coArchi is a powerful feature that allows multiple lines of development to coexist within the same repository. It enables users to work on different versions of models simultaneously without interfering with the main branch.
