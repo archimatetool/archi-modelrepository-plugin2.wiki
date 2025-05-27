@@ -1,10 +1,19 @@
+## Import Remote Model to Workspace
 
-![import](https://github.com/user-attachments/assets/81dc8c4c-5b33-4bd9-a9f0-3be845cb540f)
+This action imports a model from a remote server into the [Collaboration Workspace](Collaboration-Workspace). It is available from the main "Collaboration" menu or from the Collaboration Workspace.
 
+You need to ensure that an online repository has been configured beforehand. See [Configuring a Remote Repository](Configuring-a-Remote-Repository) for more details.
 
-- Screenshot of dialog
-- URL, name and password
-- HTTPS / SSH
-- Ensure remote exists, see [Configuring a Remote Repository](Configuring-a-Remote-Repository)
-- If the remote contains a model it is loaded and opened in the Models Tree
-- If the remote is blank a new model is created locally and an initial commit is made and opened in the Models Tree
+The action presents the following dialog:
+
+<img src="https://github.com/user-attachments/assets/81dc8c4c-5b33-4bd9-a9f0-3be845cb540f" width="602" alt="Import Remote Model to Workspace" title="Import Remote Model to Workspace">
+
+Enter the URL of the repository here. If the URL is HTTPS you can enter the user name and password (or Personal Access Token) for the repository.
+
+The "Store user name and password" checkbox can be checked if you wish to store these details. If you don't store them you will be prompted to enter them in other actions.
+
+Click the "Import" button and the model will appear in the Collaboration Workspace panel if the connection was successful.
+
+If the online repository contains an Archi model it is loaded and opened in the Models Tree.
+
+If the online repository does not contain a model (blank repository) a new model is created locally and an initial commit is made and opened in the Models Tree.
