@@ -11,9 +11,11 @@ The Change History is a record of all changes made to an Archi model in a reposi
 
 - **Immutability and Integrity**: The history is immutable—once a commit is made, it cannot be changed unless you undo it.
 
-### Features
+### Change History Panel
 
-The Change History panel consists of a table that shows information for each commit.
+The Change History panel can be shown or hidden from the main "Collaboration" menu item "Toggle Change History" or from the main toolbar.
+
+It consists of a table that shows information for each commit.
 
 <img src="https://github.com/user-attachments/assets/7570d566-d4a6-47f3-bb5a-543562356138" width="704" alt="Change History" title="Change History">
 
