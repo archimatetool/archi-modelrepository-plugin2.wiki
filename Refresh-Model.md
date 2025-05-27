@@ -1,4 +1,19 @@
-This action updates the local copy of a model by importing and merging all changes that have been published to the remote model by other users. This means that if you have uncommitted changes in your local model (even if they are not in conflict with other changes to the repository), coArchi will require you to commit them as you do a refresh.
+## Refresh Model
+
+This action updates the local copy of a model by importing and merging all changes that have been published to the remote model by other collaborators. You need to ensure that a remote repository has been configured first. See [Configuring a Remote Repository](Configuring-a-Remote-Repository) for more details.
+
+The action is enabled when a model that is configured for collaboration has the focus.
+
+If you have uncommitted or unsaved changes in your local model you will need to commit these changes first.
+
+The action performs these steps:
+
+1. Checks that a remote repository has been set
+2. Checks whether the model needs saving
+3. Checks if there are uncommitted changes
+4. Asks for a user name and password if the online repository is configured as HTTPS and these credentials are not stored
+5. Fetches updates from the remote server
+6. Attempts to merge the remote changes with the local model
 
 ### Merging and conflicts
 > [!WARNING]
