@@ -22,9 +22,12 @@ It consists of a table that shows information for each commit.
 #### Columns
 Each column in the table is as follows:
 
-**Message** - the first line of the commit message  
-**Author** - the author of the commit  
-**Date** - the date of the commit  
+**Message** - the first line of the commit message
+
+**Author** - the author of the commit
+
+**Date** - the date of the commit
+
 **Author** - the unique Id of the commit (a shortened SHA-1)
 
 The newest commit is at the top of the table. If there are uncommitted saved changes there will be a row named "**Working Changes**". You can select this and another commit to compare changes.
