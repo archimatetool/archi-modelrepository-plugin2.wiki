@@ -19,6 +19,8 @@ It consists of a table that shows information for each commit.
 
 <img src="https://github.com/user-attachments/assets/7570d566-d4a6-47f3-bb5a-543562356138" width="704" alt="Change History" title="Change History">
 
+The newest commit is at the top of the table. If there are uncommitted saved changes there will be a row named "**Working Changes**". You can select this and another commit to compare changes.
+
 #### Columns
 Each column in the table is as follows:
 
@@ -29,8 +31,6 @@ Each column in the table is as follows:
 **Date** - the date of the commit
 
 **Author** - the unique Id of the commit (a shortened SHA-1)
-
-The newest commit is at the top of the table. If there are uncommitted saved changes there will be a row named "**Working Changes**". You can select this and another commit to compare changes.
 
 #### Indicators
 The icons in the leftmost column indicate the commit at the point of local changes and remote changes. A green indicator means that the commit is local and ahead of the remote's latest commit. A red indicator means that the commit is remote and ahead of the local's last commit.
