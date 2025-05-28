@@ -1,5 +1,5 @@
 ### Current
-- Test release for Patreons and associates
+- Test release for early access colleagues
 - Iterate on feedback from test release
 
 ### Next stage
