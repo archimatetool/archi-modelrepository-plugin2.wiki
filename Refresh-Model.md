@@ -18,5 +18,5 @@ The action performs these steps:
 6. Attempts to merge the remote changes with the local model. There may be conflicting changes which will have to be resolved.
 
 ### Merging and conflicts
-> [!WARNING]
+> [!Important]
 Merging and conflict handling is a work in progress. A merge may not be successful in which case you will have to choose between "Mine" and "Theirs".
