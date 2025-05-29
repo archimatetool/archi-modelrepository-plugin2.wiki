@@ -48,9 +48,12 @@ The "Branch" combo box allows you to quickly select another branch and view its 
 You can view the differences between one commit and another (or "Working Changes") by selecting two commits in the table and selecting the "Compare" menu/toolbar item. A dialog window will open showing the differences.
 
 > [!Important]
-**The Compare dialog is a work in progress.** It currently shows a very fine-grained list of differences between commits. It needs more fine tuning.
+**The Compare dialog is a work in progress.** It currently shows a very fine-grained list of differences between commits. It needs more fine tuning (and may well have bugs).
 
 <img src="https://github.com/user-attachments/assets/62ae6203-d7d0-40b0-a20c-c3245af55b8c" width="994" alt="Compare" title="Compare">
+
+#### Changes
+The first column in the Changes dialog shows the object that changed and the changes that occurred between the first and second commits. The second column shows the value of the change in the first commit and the third column shows the value of the change in the second commit.
 
 If an Archi View has changes you can view the visual changes side by side by selecting the View in the Compare tree. The preview can be resized using the slider control.
 
