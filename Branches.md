@@ -74,7 +74,7 @@ This action will switch to the selected branch and re-load the model. Double-cli
 ### Merge Branch into Current Branch
 This action will merge the selected branch into the current branch. A new commit will be made as necessary with the merged changes. If successful the branch will need to be published to the remote server.
 
-> [!WARNING]
+> [!Important]
 Merging and conflict handling is a work in progress. A merge may not be successful in which case you will have to choose between "Mine" and "Theirs".
 
 ### Delete Branch
