@@ -1,5 +1,14 @@
 ### What's new in coArchi 2?
-Please read [Why coArchi 2?](Why-coArchi-2).
+- A total re-write of the code
+- It's faster
+- Doesn't create small XML files
+- Compare viewer (work in progress)
+- Improvements to the Collaboration Workspace
+- Better History view
+- Show history of one object
+- Uses Eclipse's [Secure Storage](Secure-Storage)
+
+For the background, please read [Why coArchi 2?](Why-coArchi-2).
 
 ### How do I get started?
 Please read [this](Getting-Started-‐-Setup) and [this](Quick-Start).
