@@ -11,10 +11,10 @@
 For the background, please read [Why coArchi 2?](Why-coArchi-2).
 
 ### How do I get started?
-Please read [this](Getting-Started-‐-Setup) and [this](Quick-Start).
+Please read [Getting Started](Getting-Started-‐-Setup) and the [Quick Start](Quick-Start).
 
 ### Where do I download the plug-in?
-Please read [here](Getting-Started-‐-Setup#installation).
+The binary plug-in is not yet widely available. We're doing internal testing first.
 
 ### What version of Archi do I need to run coArchi 2?
 5.4.0 or later.
