@@ -6,7 +6,7 @@
 - coArchi 2 requires Archi 5.4 or later
 
 ## Installation
-> Note - the binary is not yet available. See [here](Roadmap).
+> Note - the binary is not yet widely available. We're doing internal testing first.
 - The plug-in is packaged as a `coArchi2_x.x.x.archiplugin` file which can be installed through Archi's "Manage Plug-ins..." menu. For more information read [this](https://www.archimatetool.com/plugins/#installing).
 - Alternatively you can create a stand-alone version of Archi with localised plug-ins as follows...
 
