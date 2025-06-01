@@ -36,11 +36,10 @@ On Mac:
 -Dorg.eclipse.equinox.p2.reconciler.dropins.directory=../dropins
 ```
 
-
-7. Launch Archi
-8. Install coArchi 2 from the "Manage Plug-ins..." menu item as above
-9. Restart Archi
-10. It's a good idea to now select "Reset Window Layout" from the main "Window" menu so that the coArchi panels are arranged correctly
+6. Launch Archi
+7. Install coArchi 2 from the "Manage Plug-ins..." menu item as above
+8. Restart Archi
+9. Now select "Reset Window Layout" from the main "Window" menu so that the coArchi panels are arranged correctly
 
 Note that coArchi 2 panels and actions are available from the toolbar and the "Collaboration" main menu.
 
