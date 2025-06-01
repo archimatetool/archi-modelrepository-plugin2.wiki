@@ -1,7 +1,7 @@
 ### What's new in coArchi 2?
 - A total re-write of the code
-- It's faster
-- Doesn't create small XML files
+- Faster
+- Doesn't create many XML files, uses one "model.archimate" file
 - Compare viewer (work in progress)
 - Improvements to the Collaboration Workspace
 - Better History view
