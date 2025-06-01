@@ -12,7 +12,7 @@ For this quick start guide we've arranged Archi's panels as in the following scr
 
 ### Add the model to the Collaboration Workspace
 
-1. Select the model in the Models Tree so it has the focus
+1. Select the model you wish to add to the Collaboration Workspace in the Models Tree so it has the focus. This might be an existing model or a new, empty, model.
 2. From the main or right-click context "Collaboration" menu select "Add Model to Workspace..."
 3. A dialog will open:
 
