@@ -4,7 +4,7 @@ The Collaboration Workspace is a coArchi panel that organises models that have b
 
 <img src="https://github.com/user-attachments/assets/3c5b8f83-0410-4cb2-ad72-eda1e0476b83" width="320" alt="Collaboration Workspace" title="Collaboration Workspace">
 
-Models are arranged in a tree in optional groups. A model entry in the tree is simply a reference to actual file locations. The folder location is as follows, where "XXXXXXXXXXXX" is a unique number:
+Models are arranged in a tree in optional groups. A model entry in the tree is simply a reference to an actual file location for the repository. The folder location is as follows, where "XXXXXXXXXXXX" is a unique number:
 
 ```<user home>/Documents/Archi/repositories/XXXXXXXXXXXX```
 
