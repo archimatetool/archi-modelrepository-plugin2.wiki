@@ -8,7 +8,7 @@
 ## Installation
 > [!Important]
 The binary plug-in is not yet widely available. We're doing internal testing first.
-- The plug-in is packaged as a `coArchi2_x.x.x.archiplugin` file which can be installed through Archi's "Manage Plug-ins..." menu. For more information read [this](https://www.archimatetool.com/plugins/#installing).
+- The plug-in is packaged as a `coArchi2_x.x.x.archiplugin` file which can be installed through Archi's "Help->Manage Plug-ins..." menu. For more information read [this](https://www.archimatetool.com/plugins/#installing).
 - Alternatively you can create a stand-alone version of Archi with localised plug-ins as follows...
 
 ## Creating a stand-alone installation of Archi and coArchi 2
@@ -37,7 +37,7 @@ On Mac:
 ```
 
 6. Launch Archi
-7. Install coArchi 2 from the "Manage Plug-ins..." menu item as above
+7. Install coArchi 2 from the "Help->Manage Plug-ins..." menu. For more information read [this](https://www.archimatetool.com/plugins/#installing).
 8. Restart Archi
 9. Now select "Reset Window Layout" from the main "Window" menu so that the coArchi panels are arranged correctly
 
