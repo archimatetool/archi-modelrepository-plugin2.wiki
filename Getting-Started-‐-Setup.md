@@ -1,5 +1,5 @@
 ## Considerations before installing
-- coArchi 2 is a complete re-write of coArchi 1 and exists as a separate plug-in
+- coArchi 2 is a complete re-write of coArchi 1 and is a separate plug-in
 - You can install coArchi 1 and coArchi 2 together at the same time, but you will see duplicate panels and menus for both versions - the Collaboration Workspace, the Change History panel, and the Branches panel as well as the menu and toolbar items
 - You can either live with the duplication in the UI or you can uninstall coArchi 1 before installing coArchi 2
 - Alternatively, you can create a standalone installation of Archi with coArchi 2 installed locally
