@@ -25,5 +25,6 @@
   * [[SSL/TLS with local or private PKI|SSL/TLS with local or private PKI]]
   * [[Secure Storage|Secure-Storage]]
 * [[Troubleshooting and Logging|Troubleshooting]]
+* [[Known Issues|Known-Issues]]
 * [[Roadmap|Roadmap]]
 * [[Change Log|Change-Log]]
