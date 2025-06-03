@@ -16,6 +16,7 @@ An extension to Archi that provides collaborative features, allowing you to shar
   * [[Change History|Change-History]]
   * [[Branches|Branches]]
   * [[Repository Properties|Repository-Properties]]
+  * [[Preferences|Preferences]]
 * Actions
   * [[Add Model to Workspace|Add-Model-to-Workspace]]
   * [[Import Remote Model to Workspace|Import-Remote-Model-to-Workspace]]
