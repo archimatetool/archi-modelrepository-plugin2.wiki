@@ -1,7 +1,5 @@
 ## coArchi 2 Preferences
 
-(On Mac Preferences are called "Settings")
-
 1. From the main menu select "Preferences" ("Settings" on Mac)
 2. In the Preferences dialog select the "Collaboration" tab
 3. Provide the following information as required
