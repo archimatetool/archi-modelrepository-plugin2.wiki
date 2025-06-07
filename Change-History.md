@@ -72,7 +72,9 @@ This action allows you to discard all local commits that have not yet been publi
 ## Options
 
 ### Show History of Selected Object
-This option is available from the Change History right-click context menu and from the toolbar menu (the three vertical dots at the top-right of the panel). Once enabled the Change History will show the history of the currently selected object in the Models Tree or a selected View. Note that this is a toggle and should be toggled off when not required.
+This option is available from the Change History right-click context menu and from the toolbar menu (the three vertical dots at the top-right of the panel). Once enabled the Change History will show the history of the currently selected object in the Models Tree or a selected View. If an ArchiMate element or relationship is selected in a View its history is shown, otherwise the history of the parent View of the graphical object is shown.
+
+Note that this is a toggle and should be toggled off when not required.
 
 > [!Note]
 The history of the currently selected object in the Models Tree can also be shown from the right-click context menu "Show in Change History" in the Models Tree.
