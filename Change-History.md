@@ -17,7 +17,7 @@ The Change History panel can be shown or hidden from the main "Collaboration" me
 
 It consists of a table that shows information for each commit.
 
-<img src="https://github.com/user-attachments/assets/7570d566-d4a6-47f3-bb5a-543562356138" width="704" alt="Change History" title="Change History">
+<img src="https://github.com/user-attachments/assets/be28034d-767e-4112-8078-815a8e309d19" width="692" alt="Change History" title="Change History">
 
 The newest commit is at the top of the table. If there are uncommitted saved changes there will be a row named "**Working Changes**". You can select this and another commit to compare changes.
 
