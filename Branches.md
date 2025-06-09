@@ -78,4 +78,4 @@ This action will merge the selected branch into the current branch. A new commit
 Merging and conflict handling is a work in progress. A merge may not be successful in which case you will have to choose between "Mine" and "Theirs".
 
 ### Delete Branch
-This action deletes the selected local and online branch. This action is not enabled on the current branch.
+This action deletes the selected local and online branch. Be sure that the branch is merged or no longer needed before deleting it. This action is not enabled on the current branch.
