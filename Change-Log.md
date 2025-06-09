@@ -8,7 +8,7 @@
 - Show message as "Refresh Completed" on Refresh action
 - Optimisations in Change History and Branches panels
 - Fix the size of the Branches combo box in the Change History panel
-- The object filter in the Change History panel applies to underlying concept for diagram objects
+- The object filter in the Change History panel applies to the underlying ArchiMate concept for diagram objects
 
 ### Version 1.0.0 beta 1 - June 3 2025
 - Initial beta version
