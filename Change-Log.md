@@ -1,2 +1,14 @@
+### Version 1.0.0 beta 2 - TBD
+- Can now add a new branch to a commit in the Change History panel
+- A new branch can be added to any other branch without having to switch to it first in the Branches panel
+- Dialogs show actual progress for long running operations
+- Import Remote Model to Workspace checks that the remote repository is a coArchi 2 repository and, if not, the user is asked whether to proceed
+- Show error dialogs in more places
+- Increase some column widths in Branches panel
+- Show message as "Refresh Completed" on Refresh action
+- Optimisations in Change History and Branches panels
+- Fix the size of the Branches combo box in the Change History panel
+- The object filter in the Change History panel applies to underlying concept for diagram objects
+
 ### Version 1.0.0 beta 1 - June 3 2025
 - Initial beta version
