@@ -32,13 +32,14 @@ A temporary work around to see whether this might be the case is to disable cert
 
 ## Some things to check
 
-* Proxy configuration (if in use) - are the settings correct?
-* Git server uses a self-signed certificate or one from a custom PKI (in such case the certificate must be manually added to the JVM's trust store)
-* Access rights on the remote Git repository - check the user has access to the repository, branch or action
-* Git platform access management based on user/password on the web frontend but requiring a token for repositories
-* Git platform access management based on SSO on the web frontend but requiring a user/password or a token for repositories
-* Possible issues related to MTU (Maximum Transmission Unit) when connecting via a VPN
-* Enable SSO on my token (with a company account) - did you authorise the token against your SSO provider after you created it?
+- Did you set the correct authentication details in the [Repository Properties](Repository-Properties)?
+- Proxy configuration (if in use) - are the [settings](Proxy-Settings) correct?
+- Git server uses a self-signed certificate or one from a custom PKI (in such case the certificate must be manually added to the JVM's trust store)
+- Access rights on the remote Git repository - check the user has access to the repository, branch or action
+- Git platform access management based on user/password on the web frontend but requiring a token for repositories
+- Git platform access management based on SSO on the web frontend but requiring a user/password or a token for repositories
+- Possible issues related to MTU (Maximum Transmission Unit) when connecting via a VPN
+ Enable SSO on my token (with a company account) - did you authorise the token against your SSO provider after you created it?
 
 ## Error - "git-upload-pack not permitted on..."
 
