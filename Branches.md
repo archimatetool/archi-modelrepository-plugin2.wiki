@@ -66,7 +66,7 @@ A dialog box allows you to enter a unique name for the new branch. Options are t
 
 <img src="https://github.com/user-attachments/assets/7ea9fefc-d275-4784-82ef-dab15e74f94f" width="528" alt="Add new branch" title="Add new branch">
 
-Note that a branch can't be renamed. To work around this, switch to the branch and add a new branch with the desired name. Publish the new branch and delete the old branch.
+> [!Note] A branch can't be renamed. To work around this, switch to the branch and add a new branch with the desired name. Publish the new branch and delete the old branch.
 
 ### Switch to this Branch
 This action will switch to the selected branch and re-load the model. Double-clicking on the branch in the table also triggers this action. A dialog will appear if the model needs saving or a commit is necessary before switching to the new branch.
