@@ -69,6 +69,15 @@ This action allows you to undo the latest commit and revert to the previous comm
 ### Reset to the Remote Commit
 This action allows you to discard all local commits that have not yet been published and reset the local history to the latest remote commit. Note that any uncommitted changes will also be discarded.
 
+### Add New Branch to this Commit
+This action allows you to add a new branch at the point of the selected commit in the Change History table.
+
+A dialog box allows you to enter a unique name for the new branch. Options are to just create the new branch or to create the new branch and immediately switch to it (this option is only available if the new branch is added to the "current" branch or the model has been saved and there are no pending commits).
+
+<img src="https://github.com/user-attachments/assets/7ea9fefc-d275-4784-82ef-dab15e74f94f" width="528" alt="Add new branch" title="Add new branch">
+
+The new branch will appear in the [Branches](Branches) panel.
+
 ## Options
 
 ### Show History of Selected Object
