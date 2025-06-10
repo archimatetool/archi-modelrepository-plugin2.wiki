@@ -70,6 +70,49 @@ The error **"git-upload-pack not permitted on..."** typically occurs when using 
    - **Bitbucket**: Verify app passwords or SSH keys are set up correctly.
    - **Custom Servers**: If using tools like Gitolite, ensure the repository is listed in the configuration file (e.g., `gitolite.conf`) with appropriate permissions (e.g., `R` for read).
 
+## Error - "org.eclipse.jgit.api.errors.TransportException: not authorized"
+
+This error can occur when performing coArchi operations like Import Remote Model to Workspace, Refresh, or Publish. The client fails to authenticate or lacks the necessary permissions.
+
+### Common Causes and Solutions
+1. **Invalid or Missing Credentials**
+   - **Cause**: The credentials (username, password, personal access token, or SSH key) provided to JGit are incorrect, expired, or not set.
+   - **Solution**:
+     - Ensure the credentials are valid. For HTTPS, use a username and password or a personal access token (PAT). For GitHub, generate a PAT with `repo` scope at `https://github.com/settings/tokens`.
+     - If using SSH, verify that the private key is correctly configured and the public key is registered with the Git hosting service (e.g., GitHub, GitLab).
+
+2. **Insufficient Repository Permissions**
+   - **Cause**: The authenticated user does not have permission to access the repository (e.g., read for cloning/fetching, write for pushing).
+   - **Solution**:
+     - Verify your access to the repository on the hosting service (e.g., GitHub, GitLab, Bitbucket). Ensure you’re a collaborator or have the required role (e.g., Developer, Maintainer).
+     - For private repositories, confirm you’ve been granted access.
+     - If using a custom Git server (e.g., Gitolite), check the server’s configuration (e.g., `gitolite.conf`) to ensure your user has `R` (read) or `RW` (read/write) permissions.
+
+3. **Incorrect Repository URL**
+   - **Cause**: The repository URL passed to JGit is incorrect or points to a non-Git endpoint.
+   - **Solution**:
+     - Double-check the URL format (e.g., `https://github.com/user/repo.git` or `git@github.com:user/repo.git`).
+
+4. **SSH Configuration Issues**
+   - **Cause**: coArchi cannot locate or use the SSH private key, or the SSH setup is incorrect.
+   - **Solution**:
+     - Ensure the private key file (e.g., `~/.ssh/id_ed25519`) exists and matches the public key registered with the Git server.
+     - Test SSH connectivity: `ssh -T git@<hostname>` (e.g., `git@github.com`).
+
+5. **Server-Side Restrictions**
+   - **Cause**: The Git server may restrict certain operations (e.g., `git-upload-pack` or `git-receive-pack`) due to security policies or misconfiguration.
+   - **Solution**:
+     - If you manage the server, check if `git-upload-pack` (for cloning/fetching) or `git-receive-pack` (for pushing) is enabled.
+     - For hosted services, contact support or check for repository-specific restrictions (e.g., GitLab’s project visibility settings).
+     - Ensure the server supports the protocol (HTTPS or SSH) used by JGit.
+
+6. **Network or Proxy Issues**
+   - **Cause**: A firewall, proxy, or network restriction is blocking the connection to the Git server.
+   - **Solution**:
+     - Verify network connectivity to the server (e.g., `ping` or `telnet` to port 22 for SSH or 443 for HTTPS).
+     - Configure the proxy settings if required
+     - If on a corporate network, consult your IT team to resolve proxy or firewall issues.
+
 ### Some things to check
 
 * Proxy configuration (if in use) - are the settings correct?
