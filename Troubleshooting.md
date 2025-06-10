@@ -2,7 +2,7 @@ Connecting to Git repositories is not always straightforward. There can be many 
 
 ## Logging
 
-coArchi maintains a dedicated log file of all coArchi related actions and errors. Log files are named `log-0.txt`, `log-1.txt` in ascending order with the most recent log file having the latest number. The log files are located in the `~/Documents/Archi/repositories` folder. If you are reporting a bug or issue with coArchi please attach the latest log file (or the relevant parts of the log file).
+coArchi maintains a dedicated log file of all coArchi related actions and errors. Log files are named `log-0.txt`, `log-1.txt` in ascending order with the most recent log file having the latest number. The log files are located in the `<user home>/Documents/Archi/repositories` folder. If you are reporting a bug or issue with coArchi please attach the latest log file (or the relevant parts of the log file).
 
 ## When using HTTPS a Personal Access Token may be required
 
@@ -20,7 +20,7 @@ Make sure you use your username and your PAT as your password.
 
 Some Git repositories are hosted by servers that have certificates that the JRE (Java Runtime) used by Archi cannot verify. This is because the JRE certificate store does not have a complete certificate chain for these servers. This is the case when companies have issued their own certificates.
 
-A temporary work around to see whether this might be the case is to disable certificate verification by editing the git config file, either globally or just for the local repository.  The global location is `<user home>\.gitconfig`, and the following settings will disable SSL verification:
+A temporary work around to see whether this might be the case is to disable certificate verification by editing the git config file, either globally or just for the local repository.  The global location is `<user home>/.gitconfig`, and the following settings will disable SSL verification:
 
 ```
 [https]
