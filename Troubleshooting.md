@@ -49,7 +49,6 @@ The error **"git-upload-pack not permitted on..."** typically occurs when using 
    - **Solution**:
      - Double-check the URL. For example, ensure it ends with `.git` (e.g., `https://github.com/user/repo.git`).
      - If using SSH, verify the format (e.g., `git@github.com:user/repo.git`).
-     - Test the URL with `git ls-remote <repository-url>` to see if the server responds.
 
 3. **Server-Side Restrictions**
    - **Cause**: Some Git servers (e.g., those behind proxies or custom setups) explicitly disable `git-upload-pack` for security or access control reasons.
@@ -70,12 +69,6 @@ The error **"git-upload-pack not permitted on..."** typically occurs when using 
    - **GitLab**: Check project visibility (private, internal, public) and your access level (e.g., Developer, Maintainer).
    - **Bitbucket**: Verify app passwords or SSH keys are set up correctly.
    - **Custom Servers**: If using tools like Gitolite, ensure the repository is listed in the configuration file (e.g., `gitolite.conf`) with appropriate permissions (e.g., `R` for read).
-
-6. **Client-Side Misconfiguration**
-   - **Cause**: Your local Git configuration might be incorrect, such as a mismatched remote URL or proxy settings.
-   - **Solution**:
-     - Run `git remote -v` to check the configured remote URL and update it with `git remote set-url origin <correct-url>`.
-     - Check for proxy settings with `git config --global --get-regexp http.*proxy`. Remove unnecessary proxies with `git config --global --unset http.proxy`.
 
 ### Some things to check
 
