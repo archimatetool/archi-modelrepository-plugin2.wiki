@@ -1,4 +1,4 @@
-### Version 1.0.1 - TBD
+### Version 1.0.1 - June 10 2025
 - Can now add a new branch to a commit in the Change History panel
 - A new branch can be added to any other branch without having to switch to it first in the Branches panel
 - Dialogs show actual progress for long running operations
