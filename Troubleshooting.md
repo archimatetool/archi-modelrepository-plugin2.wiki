@@ -29,13 +29,55 @@ A temporary work around to see whether this might be the case is to disable cert
     sslVerify = false
 ```
 
-## Error Messages
-
-### "git-upload-pack not permitted on..."
+## Error - "git-upload-pack not permitted on..."
 
 This error message can occur for a number of reasons. Unfortunately, this message is not very helpful and is a general purpose message from JGit the Java Git library.
 
-Some things to check:
+The error **"git-upload-pack not permitted on..."** typically occurs when using Git to access a remote repository, and it indicates that the server hosting the repository does not allow the `git-upload-pack` command to be executed. This command is essential for Git operations like `git clone`, `git fetch`, or `git pull`, as it enables the client to retrieve objects and references from the remote repository.
+
+### Common Causes and Solutions
+1. **Authentication/Authorization Issues**
+   - **Cause**: You lack the necessary permissions to access the repository, or your credentials are incorrect.
+   - **Solution**:
+     - Verify your credentials (username, password, or SSH key) are correct.
+     - Ensure you have read access to the repository. If it’s hosted on platforms like GitHub, GitLab, or Bitbucket, check your role (e.g., collaborator, member).
+     - For SSH, confirm your public key is added to the hosting service.
+     - If using HTTPS, try re-authenticating or generating a new personal access token (PAT) with appropriate scopes (e.g., `repo` for GitHub).
+
+2. **Incorrect Repository URL**
+   - **Cause**: The repository URL might be incorrect or point to a non-Git endpoint.
+   - **Solution**:
+     - Double-check the URL. For example, ensure it ends with `.git` (e.g., `https://github.com/user/repo.git`).
+     - If using SSH, verify the format (e.g., `git@github.com:user/repo.git`).
+     - Test the URL with `git ls-remote <repository-url>` to see if the server responds.
+
+3. **Server-Side Restrictions**
+   - **Cause**: Some Git servers (e.g., those behind proxies or custom setups) explicitly disable `git-upload-pack` for security or access control reasons.
+   - **Solution**:
+     - If you manage the server, check the Git configuration or proxy settings. For example, in Gitolite or custom Git servers, ensure `git-upload-pack` is enabled for the repository and user.
+     - Contact the server administrator to confirm if there are restrictions or misconfigurations.
+     - If using a service like Gerrit, ensure the repository is properly configured for Git protocol access.
+
+4. **Firewall or Network Issues**
+   - **Cause**: A firewall or network policy might be blocking Git commands.
+   - **Solution**:
+     - Verify network connectivity to the server using `ping` or `telnet` to the Git server’s port (e.g., 22 for SSH, 443 for HTTPS).
+     - If on a corporate network, check with your IT team for proxy or firewall rules affecting Git operations.
+     - Try switching between HTTPS and SSH protocols to bypass potential network blocks.
+
+5. **Specific Hosting Service Issues**
+   - **GitHub**: Ensure your PAT has the correct scopes and hasn’t expired. For private repositories, confirm you’re invited as a collaborator.
+   - **GitLab**: Check project visibility (private, internal, public) and your access level (e.g., Developer, Maintainer).
+   - **Bitbucket**: Verify app passwords or SSH keys are set up correctly.
+   - **Custom Servers**: If using tools like Gitolite, ensure the repository is listed in the configuration file (e.g., `gitolite.conf`) with appropriate permissions (e.g., `R` for read).
+
+6. **Client-Side Misconfiguration**
+   - **Cause**: Your local Git configuration might be incorrect, such as a mismatched remote URL or proxy settings.
+   - **Solution**:
+     - Run `git remote -v` to check the configured remote URL and update it with `git remote set-url origin <correct-url>`.
+     - Check for proxy settings with `git config --global --get-regexp http.*proxy`. Remove unnecessary proxies with `git config --global --unset http.proxy`.
+
+### Some things to check
 
 * Proxy configuration (if in use) - are the settings correct?
 * Git server uses a self-signed certificate or one from a custom PKI (in such case the certificate must be manually added to the JVM's trust store)
