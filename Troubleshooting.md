@@ -29,6 +29,17 @@ A temporary work around to see whether this might be the case is to disable cert
     sslVerify = false
 ```
 
+
+## Some things to check
+
+* Proxy configuration (if in use) - are the settings correct?
+* Git server uses a self-signed certificate or one from a custom PKI (in such case the certificate must be manually added to the JVM's trust store)
+* Access rights on the remote Git repository - check the user has access to the repository, branch or action
+* Git platform access management based on user/password on the web frontend but requiring a token for repositories
+* Git platform access management based on SSO on the web frontend but requiring a user/password or a token for repositories
+* Possible issues related to MTU (Maximum Transmission Unit) when connecting via a VPN
+* Enable SSO on my token (with a company account) - did you authorise the token against your SSO provider after you created it?
+
 ## Error - "git-upload-pack not permitted on..."
 
 This error message can occur for a number of reasons. Unfortunately, this message is not very helpful and is a general purpose message from JGit the Java Git library.
@@ -112,13 +123,3 @@ This error can occur when performing coArchi operations like Import Remote Model
      - Verify network connectivity to the server (e.g., `ping` or `telnet` to port 22 for SSH or 443 for HTTPS).
      - Configure the proxy settings if required
      - If on a corporate network, consult your IT team to resolve proxy or firewall issues.
-
-### Some things to check
-
-* Proxy configuration (if in use) - are the settings correct?
-* Git server uses a self-signed certificate or one from a custom PKI (in such case the certificate must be manually added to the JVM's trust store)
-* Access rights on the remote Git repository - check the user has access to the repository, branch or action
-* Git platform access management based on user/password on the web frontend but requiring a token for repositories
-* Git platform access management based on SSO on the web frontend but requiring a user/password or a token for repositories
-* Possible issues related to MTU (Maximum Transmission Unit) when connecting via a VPN
-* Enable SSO on my token (with a company account) - did you authorise the token against your SSO provider after you created it?
