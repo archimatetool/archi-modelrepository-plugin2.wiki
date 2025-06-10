@@ -1,4 +1,4 @@
-### Version 1.0.0 beta 2 - TBD
+### Version 1.0.1 - TBD
 - Can now add a new branch to a commit in the Change History panel
 - A new branch can be added to any other branch without having to switch to it first in the Branches panel
 - Dialogs show actual progress for long running operations
@@ -10,5 +10,5 @@
 - Fix the size of the Branches combo box in the Change History panel
 - The object filter in the Change History panel applies to the underlying ArchiMate concept for diagram objects
 
-### Version 1.0.0 beta 1 - June 3 2025
+### Version 1.0.0 - June 3 2025
 - Initial beta version
