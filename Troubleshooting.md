@@ -42,7 +42,7 @@ A temporary work around to see whether this might be the case is to disable cert
 
 ## Error - "git-upload-pack not permitted on..."
 
-This error typically occurs when using Git to access a remote repository, and it indicates that the server hosting the repository does not allow the `git-upload-pack` command to be executed. This command is essential for Git operations like `git clone`, `git fetch`, or `git pull`, as it enables the client to retrieve objects and references from the remote repository.
+This error typically occurs when using Git to access a remote repository, and it indicates that the server hosting the repository does not allow the `git-upload-pack` command to be executed. This command is essential for some Git operations as it enables the client to retrieve objects and references from the remote repository.
 
 ### Common Causes and Solutions
 1. **Authentication/Authorization Issues**
