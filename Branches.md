@@ -60,9 +60,9 @@ To push a local branch to the remote server you need to switch to the branch and
 The following actions are available from the Branches table right-click context menu and from the toolbar.
 
 ### Add New Branch to this Branch
-This will add a new branch to the current branch. This action is only enabled for the current branch. You will need to switch to the desired branch to add a new one to it.
+This action allows you to add a new branch to the selected branch.
 
-A dialog box allows you to enter a unique name for the new branch. Options are to just create the new branch or to create the new branch and immediately switch to it.
+A dialog box allows you to enter a unique name for the new branch. Options are to just create the new branch or to create the new branch and immediately switch to it (this option is only available if the new branch is added to the "current" branch or the model has been saved and there are no pending commits).
 
 <img src="https://github.com/user-attachments/assets/7ea9fefc-d275-4784-82ef-dab15e74f94f" width="528" alt="Add new branch" title="Add new branch">
 
