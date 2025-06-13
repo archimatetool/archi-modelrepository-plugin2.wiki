@@ -9,7 +9,7 @@
 - Support for Git tags
 - Uses Eclipse's [Secure Storage](Secure-Storage)
 
-For the background, please read [Why coArchi 2?](Why-coArchi-2).
+For the background, please read [Why coArchi 2?](Why-coArchi2).
 
 ### How do I get started?
 Please read [Getting Started](Getting-Started-‐-Setup) and the [Quick Start](Quick-Start).
