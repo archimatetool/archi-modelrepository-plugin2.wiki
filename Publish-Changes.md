@@ -13,4 +13,4 @@ The action performs these steps:
 Note that if you have more than one branch you will need to switch to the branch and then publish it. Note that all tags are published to the remote regardless of the current branch.
 
 > [!IMPORTANT]
-You need to manually perform a [Refresh Model](Refresh-Model) action before a Publish action. The workflow of automatically refreshing before publishing was implemented in coArchi 1 but this hasn't yet been implemented in coArchi 2.
+You need to manually perform a [Refresh Model](Refresh-Model) action before a Publish action. The workflow of automatically refreshing before publishing was implemented in coArchi 1 but this hasn't yet been implemented in coArchi2.

@@ -3,7 +3,7 @@
 This action imports a model from a remote server into the [Collaboration Workspace](Collaboration-Workspace). It is available from the main "Collaboration" menu or from the Collaboration Workspace.
 
 > [!Important]
-Ensure that you don't import a coArchi version 1 repository into coArchi 2. See [here](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/FAQ#are-repositories-created-with-coarchi-1-compatible-with-coarchi-2).
+Ensure that you don't import a coArchi version 1 repository into coArchi2. See [here](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/FAQ#are-repositories-created-with-coarchi-1-compatible-with-coarchi-2).
 
 You need to ensure that an online repository has been configured beforehand. See [Configuring a Remote Repository](Configuring-a-Remote-Repository) for more details.
 

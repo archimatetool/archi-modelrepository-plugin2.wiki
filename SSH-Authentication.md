@@ -1,6 +1,6 @@
 ## SSH
 
-coArchi 2 supports SSH authentication as well as username/password authentication for HTTPS connections.
+coArchi2 supports SSH authentication as well as username/password authentication for HTTPS connections.
 
 This requires the user to do some manual configuration outside of Archi.
 
@@ -31,7 +31,7 @@ https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 
 ## Setting the key file in Archi
 
-In Archi's Preferences, select the "Collaboration" tab and, in the "Authentication" section set the SSH key file (in the example above this is `~/.ssh/id_ed25519`) and if the key file requires an identity password enter this too. Rather than selecting one identity key, coArchi 2 provides an option to scan the `~/.ssh` file for SSH keys. This means you can have more than one SSH key for different remote hosts.
+In Archi's Preferences, select the "Collaboration" tab and, in the "Authentication" section set the SSH key file (in the example above this is `~/.ssh/id_ed25519`) and if the key file requires an identity password enter this too. Rather than selecting one identity key, coArchi2 provides an option to scan the `~/.ssh` file for SSH keys. This means you can have more than one SSH key for different remote hosts.
 
 ## Using SSH in Archi
 

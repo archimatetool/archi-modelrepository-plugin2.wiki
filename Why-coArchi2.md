@@ -22,11 +22,11 @@ However, there are downsides to this approach:
 
 These are the main problems with coArchi 1, and there are other issues.
 
-Realising the problems inherent in coArchi work began on coArchi 2 in 2020.
+Realising the problems inherent in coArchi work began on coArchi2 in 2020.
 
-## coArchi 2
+## coArchi2
 
-coArchi 2 aims to solve these problems by storing the Archi model in its native `.archimate` (single) file format (with images files stored in an `images` sub-folder), and by using [EMF Compare](https://eclipse.dev/emf/compare/) to do the heavy lifting when merging and comparing models.
+coArchi2 aims to solve these problems by storing the Archi model in its native `.archimate` (single) file format (with images files stored in an `images` sub-folder), and by using [EMF Compare](https://eclipse.dev/emf/compare/) to do the heavy lifting when merging and comparing models.
 
 ### Upsides of this approach
 
@@ -35,7 +35,7 @@ coArchi 2 aims to solve these problems by storing the Archi model in its native 
 - EMF Compare allows us to show differences between versions of models
 - EMF Compare allows us to merge models without errors or risks of model corruption
 - Easier to maintain as new features are added to Archi. We don't need to add custom code to coArchi to support new features.
-- Many improvements and new features have been added to coArchi 2
+- Many improvements and new features have been added to coArchi2
 
 ### Downsides of this approach
 
@@ -43,9 +43,9 @@ coArchi 2 aims to solve these problems by storing the Archi model in its native 
 
 ## Going forward
 
-It has become difficult to maintain coArchi 1 and so we are moving forward with coArchi 2. coArchi 1 will still be available to download, but we won't be adding any new features.
+It has become difficult to maintain coArchi 1 and so we are moving forward with coArchi2. coArchi 1 will still be available to download, but we won't be adding any new features.
 
-There is still more work to be done on coArchi 2 and the first job is to achieve parity with the features of coArchi 1.
+There is still more work to be done on coArchi2 and the first job is to achieve parity with the features of coArchi 1.
 
 There are already some new user-facing features - folder groups in the Collaboration Workpace, compare model versions in the History view, allow to set and edit the remote repository location (no need to set this when creating the repository), and a nicer History view.
 

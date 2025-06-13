@@ -1,5 +1,5 @@
 * [[FAQ|FAQ]]
-* [[Why coArchi 2?|Why-CoArchi2]]
+* [[Why coArchi2?|Why-CoArchi2]]
 * Getting Started
   * [[Installing and Setup|Getting-Started-‐-Setup]]
   * [[Quick Start|Quick-Start]]

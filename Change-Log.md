@@ -8,7 +8,7 @@
 - Can now add a new branch to a commit in the Change History panel
 - A new branch can be added to any other branch without having to switch to it first in the Branches panel
 - Dialogs show actual progress for long running operations
-- Import Remote Model to Workspace checks that the remote repository is a coArchi 2 repository and, if not, the user is asked whether to proceed
+- Import Remote Model to Workspace checks that the remote repository is a coArchi2 repository and, if not, the user is asked whether to proceed
 - Show error dialogs in more places
 - Increase some column widths in Branches panel
 - Show message as "Refresh Completed" on Refresh action

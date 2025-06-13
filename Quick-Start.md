@@ -1,9 +1,9 @@
 > [!IMPORTANT] 
-Be sure to follow the instructions for installing coArchi 2 at [Getting Started](Getting-Started-‐-Setup) before using this guide.
+Be sure to follow the instructions for installing coArchi2 at [Getting Started](Getting-Started-‐-Setup) before using this guide.
 
 ## Add a model to the Collaboration Workspace
 
-This quick start guide shows you how to add an Archi model to the Collaboration Workspace so that you can commit changes locally without having to synchronise with a remote repository. The remote repository can be set up later as desired. This is a great way to test some of the features of coArchi 2 without having to worry about setting up authentication and remote repositories.
+This quick start guide shows you how to add an Archi model to the Collaboration Workspace so that you can commit changes locally without having to synchronise with a remote repository. The remote repository can be set up later as desired. This is a great way to test some of the features of coArchi2 without having to worry about setting up authentication and remote repositories.
 
 ### Arrange Archi's Layout
 For this quick start guide we've arranged Archi's panels as in the following screenshot. The Collaboration Workspace, Change History and Branches panels can be opened from the main toolbar or menu. There's one model open in the Models Tree - the one that we're going to add to the Collaboration Workspace.

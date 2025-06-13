@@ -1,9 +1,9 @@
 ## Considerations before installing
-- coArchi 2 is a complete re-write of coArchi 1 and is a separate plug-in
-- You can install coArchi 1 and coArchi 2 together at the same time, but you will see duplicate panels and menus for both versions - the Collaboration Workspace, the Change History panel, and the Branches panel as well as the menu and toolbar items
-- You can either live with the duplication in the UI or you can uninstall coArchi 1 before installing coArchi 2
-- Alternatively, you can create a standalone installation of Archi with coArchi 2 installed locally
-- coArchi 2 requires Archi 5.4 or later
+- coArchi2 is a complete re-write of coArchi 1 and is a separate plug-in
+- You can install coArchi 1 and coArchi2 together at the same time, but you will see duplicate panels and menus for both versions - the Collaboration Workspace, the Change History panel, and the Branches panel as well as the menu and toolbar items
+- You can either live with the duplication in the UI or you can uninstall coArchi 1 before installing coArchi2
+- Alternatively, you can create a standalone installation of Archi with coArchi2 installed locally
+- coArchi2 requires Archi 5.4 or later
 
 ## Installation
 > [!Important]
@@ -11,8 +11,8 @@ The binary plug-in is not yet widely available. We're doing internal testing fir
 - The plug-in is packaged as a `coArchi2_x.x.x.archiplugin` file which can be installed through Archi's "Help->Manage Plug-ins..." menu. For more information read [this](https://www.archimatetool.com/plugins/#installing).
 - Alternatively you can create a stand-alone version of Archi with localised plug-ins as follows...
 
-## Creating a stand-alone installation of Archi and coArchi 2
-This is probably the best option for testing coArchi 2 beta in isolation.
+## Creating a stand-alone installation of Archi and coArchi2
+This is probably the best option for testing coArchi2 beta in isolation.
 
 1. Download the Windows Portable Zip version of Archi, the Linux version or the Mac version from [here](https://www.archimatetool.com/download/)
 2. On Windows or Linux unzip the bundle into a separate folder that has write access
@@ -37,14 +37,14 @@ On Mac:
 ```
 
 6. Launch Archi
-7. Install coArchi 2 from the "Help->Manage Plug-ins..." menu. For more information read [this](https://www.archimatetool.com/plugins/#installing).
+7. Install coArchi2 from the "Help->Manage Plug-ins..." menu. For more information read [this](https://www.archimatetool.com/plugins/#installing).
 8. Restart Archi
 9. Now select "Reset Window Layout" from the main "Window" menu so that the coArchi panels are arranged correctly
 
-Note that coArchi 2 panels and actions are available from the toolbar and the "Collaboration" main menu.
+Note that coArchi2 panels and actions are available from the toolbar and the "Collaboration" main menu.
 
 
 ## Setting up Preferences
-Before proceeding you should set up the preferences for coArchi 2.
+Before proceeding you should set up the preferences for coArchi2.
 
 See [Preferences](Preferences) for more information.
