@@ -1,10 +1,10 @@
-# coArchi 2 – Model Collaboration for Archi
+# coArchi2 – Model Collaboration for Archi
 
 An extension to Archi that provides collaborative features, allowing you to share a model in a repository and work on it with other users.
 
 ## Table of contents
 * [[FAQ|FAQ]]
-* [[Why coArchi 2?|Why-CoArchi-2]]
+* [[Why coArchi2?|Why-CoArchi-2]]
 * Getting Started
   * [[Installing and Setup|Getting-Started-‐-Setup]]
   * [[Quick Start|Quick-Start]]
