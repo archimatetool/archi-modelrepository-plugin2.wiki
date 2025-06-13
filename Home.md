@@ -15,7 +15,7 @@ An extension to Archi that provides collaborative features, allowing you to shar
   * [[Collaboration Workspace|Collaboration-Workspace]]
   * [[Change History|Change-History]]
   * [[Branches|Branches]]
-  * [[Branches|Tags]]
+  * [[Tags|Tags]]
   * [[Repository Properties|Repository-Properties]]
   * [[Preferences|Preferences]]
 * Actions
