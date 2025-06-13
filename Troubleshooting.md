@@ -122,3 +122,9 @@ This error can occur when performing coArchi operations like Import Remote Model
      - Verify network connectivity to the server (e.g., `ping` or `telnet` to port 22 for SSH or 443 for HTTPS).
      - Configure the proxy settings if required
      - If on a corporate network, consult your IT team to resolve proxy or firewall issues.
+
+## Error - "REJECTED_OTHER_REASON"
+
+The `REJECTED_OTHER_REASON` error can occur when a Publish (Git "Push") operation is rejected by the remote repository for a reason not covered by standard rejection categories (like non-fast-forward, branch checked out, or permission issues). It’s a catch-all error indicating a generic or server-specific issue. The exact cause depends on the remote repository’s configuration.
+
+Check the remote repository’s configuration. The remote repository might have settings that block the push, such as restrictions on pushing to certain branches or the user lacks specific permissions.
