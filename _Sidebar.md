@@ -10,6 +10,7 @@
   * [[Collaboration Workspace|Collaboration-Workspace]]
   * [[Change History|Change-History]]
   * [[Branches|Branches]]
+  * [[Tags|Tags]]
   * [[Repository Properties|Repository-Properties]]
   * [[Preferences|Preferences]]
 * Actions
