@@ -6,6 +6,7 @@
 - Improvements to the Collaboration Workspace
 - Better History view
 - Show history of one object
+- Support for Git tags
 - Uses Eclipse's [Secure Storage](Secure-Storage)
 
 For the background, please read [Why coArchi 2?](Why-coArchi-2).
