@@ -1,3 +1,9 @@
+### Version 1.1.0 - TBD
+- Add support for creating and deleting Git tags
+- Add "Commit Changes" action to Change History table context menu
+- Fix Models Tree "Show in Change History" not showing object (regression)
+- More internal optimisations
+
 ### Version 1.0.1 - June 10 2025
 - Can now add a new branch to a commit in the Change History panel
 - A new branch can be added to any other branch without having to switch to it first in the Branches panel
