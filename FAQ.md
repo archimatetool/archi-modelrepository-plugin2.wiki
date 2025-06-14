@@ -7,6 +7,7 @@
 - Better History view
 - Show history of one object
 - Support for Git tags
+- Logging
 - Uses Eclipse's [Secure Storage](Secure-Storage)
 
 For the background, please read [Why coArchi2?](Why-coArchi2).
