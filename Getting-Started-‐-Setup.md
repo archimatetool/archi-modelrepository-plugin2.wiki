@@ -19,7 +19,7 @@ This is probably the best option for testing coArchi2 beta in isolation.
 3. On Mac extract the Archi app from the `.dmg` file to a different location than your working version of Archi for Mac
 > [!Important]
 **Mac Users**: before editing the `Archi.ini` file you need to run Archi at least once so that the app bundle can be verified. If you don't do this and edit the `Archi.ini` file and then run Archi an error message will appear advising you to move the Archi app to the trash. Alternatively run the following command from Terminal to clear the quarantine bit - `xattr path_to/Archi.app -rc`
-4. Locate the `Archi.ini` file. On Windows and Linux it is in the root folder of the Archi folder. On Mac it is inside the app bundle in the `Archi.app/Contents/Eclipse` folder.
+4. Locate the `Archi.ini` file. On Windows and Linux it is in the root folder of the Archi folder. On Mac it is inside the app bundle in the `Archi.app/Contents/Eclipse` folder. Note - you may have to enable file name extensions to see the full name `Archi.ini`.
 5. Open the `Archi.ini` file in a text editor and change the following lines so they have local "workspace", "config" and "dropins" (plug-ins) folder locations:
 
 On Windows and Linux:
