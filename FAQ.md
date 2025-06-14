@@ -2,12 +2,12 @@
 - A total re-write of the code
 - Faster
 - Doesn't create many XML files, uses one "model.archimate" file
-- Compare viewer (work in progress)
-- Improvements to the Collaboration Workspace
-- Better History view
+- [Compare viewer](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History#compare) (work in progress)
+- Improvements to the [Collaboration Workspace](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Collaboration-Workspace)
+- Better [History view](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History)
 - Show history of one object
-- Support for Git tags
-- Logging
+- Support for [Tags](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Tags)
+- [Logging](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Troubleshooting#logging)
 - Uses Eclipse's [Secure Storage](Secure-Storage)
 
 For the background, please read [Why coArchi2?](Why-coArchi2).
