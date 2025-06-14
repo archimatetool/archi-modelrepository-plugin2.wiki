@@ -2,7 +2,7 @@ Connecting to Git repositories is not always straightforward. There can be many 
 
 ## Logging
 
-coArchi maintains a dedicated log file of all coArchi related actions and errors. Log files are named `log-0.txt`, `log-1.txt` in ascending order with the most recent log file having the latest number. The log files are located in the `<user home>/Documents/Archi/repositories` folder. If you are reporting a bug or issue with coArchi please attach the latest log file (or the relevant parts of the log file).
+coArchi2 maintains a dedicated log file of all coArchi related actions and errors. Log files are named `log-0.txt`, `log-1.txt` in ascending order with the most recent log file having the latest number. The log files are located in the `<user home>/Documents/Archi/repositories` folder. If you are reporting a bug or issue with coArchi please attach the latest log file (or the relevant parts of the log file).
 
 ## When using HTTPS a Personal Access Token may be required
 
