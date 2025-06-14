@@ -16,7 +16,7 @@ For the background, please read [Why coArchi2?](Why-coArchi2).
 Please read [Getting Started](Getting-Started-‐-Setup) and the [Quick Start](Quick-Start).
 
 ### Where do I download the plug-in?
-The binary plug-in is not yet widely available. We're doing internal testing first.
+At [Patreon](https://www.patreon.com/architool).
 
 ### What version of Archi do I need to run coArchi2?
 5.4.0 or later.
