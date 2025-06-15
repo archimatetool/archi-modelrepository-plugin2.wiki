@@ -1,3 +1,4 @@
+## Table of contents
 * [[FAQ|FAQ]]
 * [[Why coArchi2?|Why-CoArchi2]]
 * Getting Started
@@ -26,6 +27,7 @@
   * [[SSH Authentication|SSH-Authentication]]
   * [[SSL/TLS with local or private PKI|SSL/TLS with local or private PKI]]
   * [[Secure Storage|Secure-Storage]]
+* [[Command Line Interface (ACLI)|Command-Line-Interface]]
 * [[Troubleshooting and Logging|Troubleshooting]]
 * [[Known Issues|Known-Issues]]
 * [[Roadmap|Roadmap]]
