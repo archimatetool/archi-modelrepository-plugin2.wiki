@@ -37,7 +37,7 @@ Each column in the table is as follows:
 
 **Latest Commit Author** - the name of the author who has contributed the latest commit to this branch
 
-**Latest Commit Date** - the date of the latest commit to this branch
+**Latest Commit Date** - the date and time of the latest commit to this branch
 
 **Commit Status** - the status of the commit history. This can be:
 
@@ -52,9 +52,9 @@ Each column in the table is as follows:
 - _Not merged_ - the branch has not been merged into another branch
 
 ### Getting and Publishing Branches
-In order to retrieve branches you need to perform a [Refresh Model](Refresh-Model) action.
+In order to retrieve branches from the remote repository you need to perform a [Refresh Model](Refresh-Model) action.
 
-To push a local branch to the remote server you need to switch to the branch and then perform a [Publish Changes](Publish-Changes) action.
+To publish a local branch to the remote server you need to switch to the branch and then perform a [Publish Changes](Publish-Changes) action.
 
 ## Actions
 The following actions are available from the Branches table right-click context menu and from the toolbar.
