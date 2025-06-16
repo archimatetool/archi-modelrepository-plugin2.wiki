@@ -83,7 +83,7 @@ The new branch will appear in the [Branches](Branches) panel.
 ### Add New Tag to this Commit
 This action allows you to add a new tag at the point of the selected commit in the Change History table.
 
-A dialog box allows you to enter a unique name for the new tag.
+A dialog box allows you to enter a unique name for the new tag. You can also enter additional text that describes the tag if you like. This is similar to entering a message for a commit.
 
 <img src="https://github.com/user-attachments/assets/c49fe5ce-b41f-40f4-af8d-d897b1e91ce9" width="528" alt="Add new tag" title="Add new tag">
 
