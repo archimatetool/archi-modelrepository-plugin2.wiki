@@ -29,6 +29,14 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.passFile "pathTo/password.txt"
 ```
 
+```
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
+--modelrepository2.cloneModel "git@github.com:somewhere/somerepo.git"
+--modelrepository2.modelFolder "pathTo/localFolder"
+--modelrepository2.passFile "pathTo/password.txt"
+--modelrepository2.identityFile "/Users/Username/.ssh/id_ed25519"
+```
+
 #### Load a local coArchi2 repository and set the model to the Current Model
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
