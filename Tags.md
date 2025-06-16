@@ -7,7 +7,7 @@ Tag support is coming in coArchi2 v1.1.0
 Tags in coArchi2 are references that point to specific commits in the repository, used to mark significant points in a model’s history, like releases or milestones. They’re like snapshots of your codebase at a particular moment.
 
 ### Key Points
-- Tags are added to commits in the [Change History](Change-History) Panel
+- Tags are added to commits in the [Change History](Change-History#add-new-tag-to-this-commit) Panel
 - Tags are managed in the Tags Panel
 - Like branches, once created they need to be Published and Refreshed
 
