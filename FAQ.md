@@ -19,7 +19,7 @@ Please read [Getting Started](Getting-Started-‐-Setup) and the [Quick Start](Q
 At [Patreon](https://www.patreon.com/architool).
 
 ### What version of Archi do I need to run coArchi2?
-5.4.0 or later.
+5.6.0 or later.
 
 ### Does coArchi2 have all the features of coArchi 1?
 Not yet. coArchi2 is a complete re-write of coArchi 1. See [here](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Why-coArchi-2%3F). Some features that are present in coArchi 1 are not yet implemented in coArchi2. Conversely, there are some new features in coArchi2 that are not implemented in coArchi 1. Also, there are some new features in coArchi2 that are not yet fully working, notably merging and conflict handling.
