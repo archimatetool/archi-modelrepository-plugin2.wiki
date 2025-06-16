@@ -1,4 +1,5 @@
 ### Version 1.1.0 - TBD
+- Requires Archi 5.6 or later
 - Add support for creating and deleting tags
 - Add "Commit Changes" action to Change History table context menu
 - Fix Models Tree "Show in Change History" not showing object (regression)
