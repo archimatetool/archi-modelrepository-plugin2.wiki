@@ -14,8 +14,8 @@ The CLI options in coArchi2 are:
 | --modelrepository2.loadModel | Load a model from the local repository in the `<path>` set in option `modelrepository2.modelFolder` |
 | --modelrepository2.pushModel | Push a model in the folder `<path>` set in option `modelrepository2.modelFolder` to the remote repository |
 | --modelrepository2.modelFolder `<path>` | Set the model repository folder at `<path>` |
-| --modelrepository2.passFile `<password file>` | Path to a file containing the HTTP login password or the password to the SSH identity file |
-| --modelrepository2.identityFile `<identity file>` | Path to SSH identity file. Used with SSH protocol. |
+| --modelrepository2.passFile `<password_file>` | Path to a file containing the HTTP login password or the password to the SSH identity file |
+| --modelrepository2.identityFile `<identity_file>` | Path to SSH identity file. Used with SSH protocol. |
 | --modelrepository2.userName `<userName>` | Online repository login user name. Used with HTTP protocol. |
 
 ### Examples (should all be on one line):
