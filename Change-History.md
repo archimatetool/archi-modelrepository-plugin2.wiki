@@ -30,6 +30,8 @@ Each column in the table is as follows:
 
 **Date** - the date of the commit
 
+**Tags** - shows tags that have been added to the commit
+
 **Author** - the unique Id of the commit (a shortened SHA-1)
 
 #### Indicators
@@ -77,6 +79,15 @@ A dialog box allows you to enter a unique name for the new branch. Options are t
 <img src="https://github.com/user-attachments/assets/7ea9fefc-d275-4784-82ef-dab15e74f94f" width="528" alt="Add new branch" title="Add new branch">
 
 The new branch will appear in the [Branches](Branches) panel.
+
+### Add New Tag to this Commit
+This action allows you to add a new tag at the point of the selected commit in the Change History table.
+
+A dialog box allows you to enter a unique name for the new tag.
+
+<img src="https://github.com/user-attachments/assets/3893f565-3302-4fc0-866a-26bc0c882b52" width="565" alt="Add new tag" title="Add new tag">
+
+The new branch will appear in the [Tags](Tags) panel.
 
 ## Options
 
