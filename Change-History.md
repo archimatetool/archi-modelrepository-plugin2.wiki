@@ -85,7 +85,7 @@ This action allows you to add a new tag at the point of the selected commit in t
 
 A dialog box allows you to enter a unique name for the new tag.
 
-<img src="https://github.com/user-attachments/assets/3893f565-3302-4fc0-866a-26bc0c882b52" width="565" alt="Add new tag" title="Add new tag">
+<img src="https://github.com/user-attachments/assets/c49fe5ce-b41f-40f4-af8d-d897b1e91ce9" width="528" alt="Add new tag" title="Add new tag">
 
 The new branch will appear in the [Tags](Tags) panel.
 
