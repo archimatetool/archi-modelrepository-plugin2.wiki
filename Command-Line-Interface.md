@@ -24,11 +24,36 @@ The CLI options in coArchi2 are:
 
 ### Examples (should all be on one line):
 
-#### Clone an online repository
-
+#### Clone an online coArchi2 repository
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.cloneModel "https://github.com/somewhere/somerepo.git"
+--modelrepository2.modelFolder "pathTo/localFolder"
+--modelrepository2.userName "MyName"
+--modelrepository2.passFile "pathTo/password.txt"
+```
+
+#### Load a local coArchi2 repository and set the model to the Current Model
+```
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
+--modelrepository2.loadModel
+--modelrepository2.modelFolder "pathTo/localFolder"
+```
+
+#### Push a local coArchi2 repository to its remote repository
+```
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
+--modelrepository2.pushModel
+--modelrepository2.modelFolder "pathTo/localFolder"
+--modelrepository2.userName "MyName"
+--modelrepository2.passFile "pathTo/password.txt"
+```
+
+#### Combine two options - clone and load
+```
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
+--modelrepository2.cloneModel "https://github.com/somewhere/somerepo.git"
+--modelrepository2.loadModel
 --modelrepository2.modelFolder "pathTo/localFolder"
 --modelrepository2.userName "MyName"
 --modelrepository2.passFile "pathTo/password.txt"
