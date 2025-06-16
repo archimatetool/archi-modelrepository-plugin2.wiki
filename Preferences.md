@@ -5,7 +5,7 @@
 3. Provide the following information as required
 
 #### Global User Details
-Every commit is signed with your identity. This identity comprises your name and your email address. Set them as per your requirements. Note that the name and email address is stored in the file located at `~\.gitconfig` so if you already have git set up your details will appear here.
+Every commit should contain the identity of who made the commit. This identity comprises your name and your email address. Set them as per your requirements. Note that the name and email address is stored in the file located at `~\.gitconfig` so if you already have git set up your details will appear here.
 
 #### Workspace
 The Workspace Folder is by default located in Archi's data folder in a sub-folder named "repositories". This folder contains local copies of all the models that you have in your workspace. You can change this location if required.
