@@ -28,7 +28,7 @@ A plain text file is used to store the password for HTTP login or the SSH identi
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.cloneModel "https://github.com/somewhere/somerepo.git"
---modelrepository2.modelFolder "pathTo/localFolder"
+--modelrepository2.modelFolder "pathTo/repoFolder"
 --modelrepository2.userName "MyName"
 --modelrepository2.passFile "pathTo/password.txt"
 ```
@@ -36,7 +36,7 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.cloneModel "git@github.com:somewhere/somerepo.git"
---modelrepository2.modelFolder "pathTo/localFolder"
+--modelrepository2.modelFolder "pathTo/repoFolder"
 --modelrepository2.passFile "pathTo/password.txt"
 --modelrepository2.identityFile "/Users/Username/.ssh/id_ed25519"
 ```
@@ -45,14 +45,21 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.loadModel
---modelrepository2.modelFolder "pathTo/localFolder"
+--modelrepository2.modelFolder "pathTo/repoFolder"
+```
+
+#### Commit model changes to a local coArchi2 repository
+```
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
+--modelrepository2.commitModel "Commit Message\n\nMessage Body"
+--modelrepository2.modelFolder "pathTo/repoFolder"
 ```
 
 #### Push a local coArchi2 repository to its remote repository
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.pushModel
---modelrepository2.modelFolder "pathTo/localFolder"
+--modelrepository2.modelFolder "pathTo/repoFolder"
 --modelrepository2.userName "MyName"
 --modelrepository2.passFile "pathTo/password.txt"
 ```
@@ -62,7 +69,7 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.cloneModel "https://github.com/somewhere/somerepo.git"
 --modelrepository2.loadModel
---modelrepository2.modelFolder "pathTo/localFolder"
+--modelrepository2.modelFolder "pathTo/repoFolder"
 --modelrepository2.userName "MyName"
 --modelrepository2.passFile "pathTo/password.txt"
 ```
