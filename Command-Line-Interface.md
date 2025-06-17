@@ -11,12 +11,13 @@ The ACLI options in coArchi2 are:
 | Option | Description |
 | ------ | ----------- |
 | --modelrepository2.cloneModel `<url>` | Clone a model from the remote `<url>` to the folder `<path>` set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.commitModel `<message>` | Commit changes to the local repository in the <path> set in option set in option `--modelrepository2.modelFolder` |
 | --modelrepository2.loadModel | Load a model from the local repository in the `<path>` set in option `--modelrepository2.modelFolder` |
 | --modelrepository2.pushModel | Push a model in the folder `<path>` set in option `--modelrepository2.modelFolder` to the remote repository |
 | --modelrepository2.modelFolder `<path>` | Set the model repository folder at `<path>` |
 | --modelrepository2.passFile `<password_file>` | Path to a file containing the HTTP login password or the password to the SSH identity file |
 | --modelrepository2.identityFile `<identity_file>` | Path to SSH identity file. Used with SSH protocol. |
-| --modelrepository2.userName `<userName>` | Online repository login user name. Used with HTTP protocol. |
+| --modelrepository2.userName `<user_name>` | Online repository login user name. Used with HTTP protocol. |
 
 > [!Note]
 A plain text file is used to store the password for HTTP login or the SSH identity file so that the password is not used on the command line and could be retrieved from its history. Ensure that the password or PAT is limited to this one use.
