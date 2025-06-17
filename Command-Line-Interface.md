@@ -11,7 +11,7 @@ The ACLI options in coArchi2 are:
 | Option | Description |
 | ------ | ----------- |
 | --modelrepository2.cloneModel `<url>` | Clone a model from the remote `<url>` to the folder `<path>` set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.commitModel `<message>` | Commit changes to the local repository in the <path> set in option set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.commitModel `<message>` | Commit changes with the `<message>` to the local repository in the <path> set in option set in option `--modelrepository2.modelFolder` |
 | --modelrepository2.loadModel | Load a model from the local repository in the `<path>` set in option `--modelrepository2.modelFolder` |
 | --modelrepository2.pushModel | Push a model in the folder `<path>` set in option `--modelrepository2.modelFolder` to the remote repository |
 | --modelrepository2.modelFolder `<path>` | Set the model repository folder at `<path>` |
