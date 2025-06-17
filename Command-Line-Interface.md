@@ -1,4 +1,4 @@
-## Command Line Interface (ACLI)
+## Archi Command Line Interface (ACLI) support
 
 > [!Important]
 coArchi2 supports some ACLI options. These are experimental and are likely to change.
