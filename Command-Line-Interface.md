@@ -1,7 +1,7 @@
 ## Command Line Interface (ACLI)
 
 > [!Important]
-coArchi2 supports some CLI options. These are experimental and are likely to change.
+coArchi2 supports some ACLI options. These are experimental and are likely to change.
 
 For general information about the ACLI please read [this](https://github.com/archimatetool/archi/wiki/Archi-Command-Line-Interface).
 
