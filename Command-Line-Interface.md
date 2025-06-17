@@ -6,17 +6,24 @@ coArchi2 supports some ACLI options. These are experimental and are likely to ch
 For general information about the ACLI please read [this](https://github.com/archimatetool/archi/wiki/Archi-Command-Line-Interface).
 
 ### Options (experimental)
-The ACLI options in coArchi2 are:
+
+Core options:
 
 | Option | Description |
 | ------ | ----------- |
-| --modelrepository2.cloneModel `<url>` | Clone a model from the remote `<url>` to the folder `<path>` set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.commitModel `<message>` | Commit changes with the `<message>` to the local repository in the <path> set in option set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.loadModel | Load a model from the local repository in the `<path>` set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.pushModel | Push a model in the folder `<path>` set in option `--modelrepository2.modelFolder` to the remote repository |
+| --modelrepository2.cloneModel `<url>` | Clone a model from the remote `<url>` to folder `<path>` as set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.commitModel `<message>` | Commit changes with the `<message>` to the repository found at <path> as set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.loadModel | Load a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.pushModel | Push a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` to the remote repository |
+| --modelrepository2.switchBranch `<branch>` | Switch local branch in the repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
+
+Auxiliary options:
+
+| Option | Description |
+| ------ | ----------- |
+| --modelrepository2.identityFile `<identity_file>` | Path to SSH identity file. Used with SSH protocol. |
 | --modelrepository2.modelFolder `<path>` | Set the model repository folder at `<path>` |
 | --modelrepository2.passFile `<password_file>` | Path to a file containing the HTTP login password or the password to the SSH identity file |
-| --modelrepository2.identityFile `<identity_file>` | Path to SSH identity file. Used with SSH protocol. |
 | --modelrepository2.userName `<user_name>` | Online repository login user name. Used with HTTP protocol. |
 
 > [!Note]
@@ -25,6 +32,8 @@ A plain text file is used to store the password for HTTP login or the SSH identi
 ### Examples (should all be on one line):
 
 #### Clone an online coArchi2 repository
+
+HTTPS
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.cloneModel "https://github.com/somewhere/somerepo.git"
@@ -33,6 +42,7 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.passFile "pathTo/password.txt"
 ```
 
+SSH
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.cloneModel "git@github.com:somewhere/somerepo.git"
@@ -52,6 +62,13 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 ```
 Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
 --modelrepository2.commitModel "Commit Message\n\nMessage Body"
+--modelrepository2.modelFolder "pathTo/repoFolder"
+```
+
+#### Switch branch in a local coArchi2 repository
+```
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash
+--modelrepository2.switchBranch "branch_name"
 --modelrepository2.modelFolder "pathTo/repoFolder"
 ```
 
