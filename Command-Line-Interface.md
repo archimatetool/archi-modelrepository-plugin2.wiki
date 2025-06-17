@@ -11,11 +11,11 @@ Core options:
 
 | Option | Description |
 | ------ | ----------- |
-| --modelrepository2.cloneModel `<url>` | Clone a model from the remote `<url>` to folder `<path>` as set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.commitModel `<message>` | Commit changes with the `<message>` to the repository found at <path> as set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.loadModel | Load a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.pushModel | Push a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` to the remote repository |
-| --modelrepository2.switchBranch `<branch>` | Switch to `<branch>` in the repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.cloneModel `<url>` | Clone a model from the remote `<url>` to folder `<path>` <br> as set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.commitModel `<message>` | Commit changes with the `<message>` to the repository found at <path> <br> as set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.loadModel | Load a model from the local repository found at `<path>` <br> as set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.pushModel | Push a model from the local repository found at `<path>` <br> as set in option `--modelrepository2.modelFolder` to the remote repository |
+| --modelrepository2.switchBranch `<branch>` | Switch to `<branch>` in the repository found at `<path>` <br> as set in option `--modelrepository2.modelFolder` |
 
 Auxiliary options:
 
