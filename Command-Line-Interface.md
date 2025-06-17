@@ -10,21 +10,21 @@ For general information about the ACLI please read [this](https://github.com/arc
 Core options:
 
 | Option | Description |
-| ------ | ----------- |
-| --modelrepository2.cloneModel `<url>` | Clone a model from the remote `<url>` to folder `<path>` as set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.commitModel `<message>` | Commit changes with the `<message>` to the repository found at <path> as set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.loadModel | Load a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
-| --modelrepository2.pushModel | Push a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` to the remote repository |
-| --modelrepository2.switchBranch `<branch>` | Switch to `<branch>` in the repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
+| :--- | :--- |
+| `--modelrepository2.cloneModel <url>` | Clone a model from the remote `<url>` to folder `<path>` as set in option `--modelrepository2.modelFolder` |
+| `--modelrepository2.commitModel <message>` | Commit changes with the `<message>` to the repository found at <path> as set in option `--modelrepository2.modelFolder` |
+| `--modelrepository2.loadModel` | Load a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
+| `--modelrepository2.pushModel` | Push a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` to the remote repository |
+| `--modelrepository2.switchBranch <branch>` | Switch to `<branch>` in the repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
 
 Auxiliary options:
 
 | Option | Description |
-| ------ | ----------- |
-| --modelrepository2.identityFile `<identity_file>` | Path to SSH identity file. Used with SSH protocol. |
-| --modelrepository2.modelFolder `<path>` | Set the model repository folder at `<path>` |
-| --modelrepository2.passFile `<password_file>` | Path to a file containing the HTTP login password or the password to the SSH identity file |
-| --modelrepository2.userName `<user_name>` | Online repository login user name. Used with HTTP protocol. |
+| :--- | :--- |
+| `--modelrepository2.identityFile <identity_file>` | Path to SSH identity file. Used with SSH protocol. |
+| `--modelrepository2.modelFolder <path>` | Set the model repository folder at `<path>` |
+| `--modelrepository2.passFile <password_file>` | Path to a file containing the HTTP login password or the password to the SSH identity file |
+| `--modelrepository2.userName <user_name>` | Online repository login user name. Used with HTTP protocol. |
 
 > [!Note]
 A plain text file is used to store the password for HTTP login or the SSH identity file so that the password is not used on the command line and could be retrieved from its history. Ensure that the password or PAT is limited to this one use.
