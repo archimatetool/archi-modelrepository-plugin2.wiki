@@ -15,7 +15,7 @@ Core options:
 | --modelrepository2.commitModel `<message>` | Commit changes with the `<message>` to the repository found at <path> as set in option `--modelrepository2.modelFolder` |
 | --modelrepository2.loadModel | Load a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
 | --modelrepository2.pushModel | Push a model from the local repository found at `<path>` as set in option `--modelrepository2.modelFolder` to the remote repository |
-| --modelrepository2.switchBranch `<branch>` | Switch local branch in the repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
+| --modelrepository2.switchBranch `<branch>` | Switch to <branch> in the repository found at `<path>` as set in option `--modelrepository2.modelFolder` |
 
 Auxiliary options:
 
