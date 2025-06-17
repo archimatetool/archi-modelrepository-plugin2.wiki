@@ -6,7 +6,7 @@ coArchi2 supports some ACLI options. These are experimental and are likely to ch
 For general information about the ACLI please read [this](https://github.com/archimatetool/archi/wiki/Archi-Command-Line-Interface).
 
 ### Options (experimental)
-The CLI options in coArchi2 are:
+The ACLI options in coArchi2 are:
 
 | Option | Description |
 | ------ | ----------- |
