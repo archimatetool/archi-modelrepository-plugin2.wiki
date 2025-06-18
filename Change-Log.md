@@ -1,4 +1,4 @@
-### Version 1.1.0 - TBD
+### Version 1.1.0 - June 18 2025
 - Requires Archi 5.6.0 or later
 - Add support for creating and deleting tags
 - Add some experimental ACLI options
