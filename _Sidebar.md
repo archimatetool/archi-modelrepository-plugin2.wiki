@@ -1,3 +1,5 @@
+### Contents
+
 * [[FAQ|FAQ]]
 * [[Why coArchi2?|Why-CoArchi2]]
 * Getting Started
