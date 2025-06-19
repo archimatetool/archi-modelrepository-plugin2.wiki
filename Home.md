@@ -33,6 +33,7 @@ An extension to Archi that provides collaborative features, allowing you to shar
   * [[Secure Storage|Secure-Storage]]
 * [[Command Line Interface (ACLI)|Command-Line-Interface]]
 * [[Troubleshooting and Logging|Troubleshooting]]
+* [[Technical Considerations|Technical-Considerations]]
 * [[Known Issues|Known-Issues]]
 * [[Roadmap|Roadmap]]
 * [[Change Log|Change-Log]]
