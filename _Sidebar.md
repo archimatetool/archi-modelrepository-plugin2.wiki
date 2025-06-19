@@ -1,4 +1,3 @@
-## Table of contents
 * [[FAQ|FAQ]]
 * [[Why coArchi2?|Why-CoArchi2]]
 * Getting Started
@@ -29,6 +28,7 @@
   * [[Secure Storage|Secure-Storage]]
 * [[Command Line Interface (ACLI)|Command-Line-Interface]]
 * [[Troubleshooting and Logging|Troubleshooting]]
+* [[Technical Considerations|Technical-Considerations]]
 * [[Known Issues|Known-Issues]]
 * [[Roadmap|Roadmap]]
 * [[Change Log|Change-Log]]
