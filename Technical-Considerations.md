@@ -9,4 +9,4 @@ TL;DR - Do not modify the coArchi2 Git repo or its files manually. If you do you
 - The model is stored in a file named `model.archimate` in the repository's root directory. Do not move or rename it.
 - Any model images are stored in an `images` sub-directory. Do not move or rename it.
 - Don't add additional files into the Git repo as these are not managed by coArchi2
-- One model, one repo. coArchi2 manages one model per repository (same as coArchi 1).
+- One model, one repository. coArchi2 manages one model per repository (same as coArchi 1).
