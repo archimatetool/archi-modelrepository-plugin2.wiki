@@ -12,4 +12,4 @@ TL:DR - Do not modify the coArchi2 Git repo or its files manually. If you do you
 
 If you do decide to mess with any of the above don't then open a GitHub issue when it breaks.
 
-Also, if you don't agree with any of the above design features feel free to fork coArchi2 to create your own version.
+Also, if you don't agree with any of the above design decisions feel free to fork coArchi2 to create your own version. This stuff is free and open source (I shouldn't have to keep reminding people of this).
