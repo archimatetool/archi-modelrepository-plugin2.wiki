@@ -30,6 +30,9 @@ No. You'll need to start with a fresh repository if using coArchi2.
 ### Can I install coArchi2 alongside coArchi 1?
 Yes you can, but it might get confusing with duplicate menus and panels. See [Creating a stand-alone installation of Archi and coArchi2](Getting-Started-‐-Setup#creating-a-stand-alone-installation-of-archi-and-coarchi2) for a way to test coArchi2 in a separate sandbox.
 
+### Can I have more than one model in a repository?
+No. The rule is "one model, one repository". Please read [this](Technical-Considerations).
+
 ### Who is funding work on coArchi2?
 Patreons and other friends of Archi. Without this financial support coArchi, jArchi, or Archi itself would not exist. Please consider helping out [here](https://www.patreon.com/c/architool) or [here](https://www.archimatetool.com/donate/).
 
