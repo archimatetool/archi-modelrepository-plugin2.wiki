@@ -12,9 +12,13 @@ TL;DR - Do not modify the coArchi2 Git repo or its files manually. If you do you
 - One model, one repository. coArchi2 manages one model per repository (same as coArchi 1).
 
 ### Commit messages have manifests
-- Each commit message has additional XML appended that contains information about what model objects changed in that commit. This manifest is not visible in the commit viewer in coArchi2 but is visible if you view the commit message in an external Git tool. This should be regarded as an internal mechanism and should not concern the end user.
+Each commit message has additional XML appended that contains information about what model objects changed in that commit. This manifest is not visible in the commit viewer in coArchi2 but is visible if you view the commit message in an external Git tool. This should be regarded as an internal mechanism and should not concern the end user.
+
+An example commit message with appended manifest:
 
 ```
+Commit Message
+
 <manifest version="1.0.0">
   <changes>
     <object id="id-3b5d14cb5245da22feb597ae5ee59389" change="added" />
