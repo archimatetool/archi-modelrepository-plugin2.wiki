@@ -28,3 +28,5 @@ Commit Message
   </changes>
 </manifest>
 ```
+
+See this [issue](https://github.com/archimatetool/archi-modelrepository-plugin2/issues/11) for more information.
