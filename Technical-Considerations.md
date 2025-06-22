@@ -10,3 +10,15 @@ TL;DR - Do not modify the coArchi2 Git repo or its files manually. If you do you
 - Any model images are stored in an `images` sub-directory. Do not move or rename it.
 - Don't add additional files into the Git repo as these are not managed by coArchi2
 - One model, one repository. coArchi2 manages one model per repository (same as coArchi 1).
+
+### Commit messages have manifests
+- Each commit message has additional XML appended that contains information about what model objects changed in that commit. This manifest is not visible in the commit viewer in coArchi2 but is visible if you view the commit message in an external Git tool. This should be regarded as an internal mechanism and should not concern the end user.
+
+```
+<manifest version="1.0.0">
+  <changes>
+    <object id="id-3b5d14cb5245da22feb597ae5ee59389" change="added" />
+    <object id="id-ca6f9c322114477d2dae4dbf12fce421" change="modified" />
+  </changes>
+</manifest>
+```
