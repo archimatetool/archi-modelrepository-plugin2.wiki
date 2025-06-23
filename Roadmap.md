@@ -5,4 +5,4 @@
 ### Next stage
 - Rework and combine workflows (for example, combine "Refresh" -> "Merge" - "Publish" as, say, "Synchronise")
 - Handle Merge conflicts and view them (EMFCompare)
-- Implement other features (Delete Stale Branch, Online Merge, Fetch in background)
+- Implement other missing features (possibly Delete Stale Branch, Fetch in background)
