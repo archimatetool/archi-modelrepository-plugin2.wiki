@@ -37,3 +37,4 @@ An extension to Archi that provides collaborative features, allowing you to shar
 * [[Known Issues|Known-Issues]]
 * [[Roadmap|Roadmap]]
 * [[Change Log|Change-Log]]
+* [[Developer Notes|Developer-Notes]]
