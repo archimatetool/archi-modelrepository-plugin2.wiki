@@ -8,4 +8,11 @@ When debugging Archi and coArchi2 on Windows in Eclipse and using SSH it can hap
 
 This exception is actually thrown in `org.apache.sshd.common.util.ValidateUtils` at the method `throwIllegalStateException(String format, Object... args)`.
 
-It's a known issue and the workaround is to either click "Resume" in Eclipse
+It's a known issue and the workaround is to either click "Resume" in Eclipse or don't use SSH repositories for testing.
+
+See:
+
+- https://www.eclipse.org/forums/index.php/t/1114549/
+- https://github.com/apache/mina-sshd/issues/409
+- https://issues.apache.org/jira/browse/SSHD-1065
+- https://bugs.eclipse.org/bugs/show_bug.cgi?id=582279
