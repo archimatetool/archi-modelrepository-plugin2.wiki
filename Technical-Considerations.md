@@ -13,6 +13,9 @@ TL;DR - Do not modify the coArchi2 Git repo or its files manually. If you do you
 - Don't add additional files into the Git repo as these are not managed by coArchi2
 - One model, one repository. coArchi2 manages one model per repository (same as coArchi 1).
 
+### The `model.archimate` file
+The model is stored in a file named `model.archimate` in the repository's root directory. When Archi loads and saves a `*.archimate` file it determines if the file is in a git repository folder by looking for the `.git` folder at the same level. In order to determine if a model file containing images should be saved in an archive format (a single `*.archimate` file in zip format) or in a non-archived format (one `*.archimate` file and an `images` folder) it assumes that the file will be at the root alongside a `.git` folder.
+
 ### Commit messages have manifests
 Each commit message has additional XML appended that contains information about what model objects changed in that commit. This manifest is not visible in the commit viewer in coArchi2 but is visible if you view the commit message in an external Git tool. This should be regarded as an internal mechanism and should not concern the end user.
 
