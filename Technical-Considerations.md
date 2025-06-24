@@ -34,4 +34,4 @@ Commit Message
 
 When a commit occurs the changes are calculated between the previous commit and the new one. This may cause a slight delay if the model is large.
 
-See this [issue](https://github.com/archimatetool/archi-modelrepository-plugin2/issues/11) for more information.
+See this [issue](https://github.com/archimatetool/archi-modelrepository-plugin2/issues/11) for more information. And, no, we're not going to use [Git Notes](https://git-scm.com/docs/git-notes) to do this as this adds overhead.
