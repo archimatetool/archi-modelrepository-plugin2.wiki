@@ -1,3 +1,16 @@
+### Version 1.2.0 - TBD
+- Check if there are updates on the remote repository before Publish and offer to Refresh first
+- Add a new menu item to the Collaboration Workspace - Update Status of all Repositories
+- Check for null result messages on Publish
+- Close and restore model before notifying panels to update
+- Set GPG commit and tag signing to false programmatically not in the repository's config file
+- [ACLI] CommitModelProvider should add a change manifest to the commit
+- [ACLI] Supplied SSH identity file is used even if "Scan .ssh folder for identity files" preference is set
+- Remove stored HTTP credentials from secure storage if repository URL is changed
+- Remove stored HTTP credentials from secure storage when a repository is deleted
+- Disable Credentials property section if no remote URL set
+- Remove "Requires password" checkbox from SSH preferences (leave the password field empty for the same result)
+
 ### Version 1.1.0 - June 18 2025
 - Requires Archi 5.6.0 or later
 - Add support for creating and deleting tags
