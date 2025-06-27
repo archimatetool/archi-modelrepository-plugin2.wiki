@@ -10,6 +10,7 @@
 - Remove stored HTTP credentials from secure storage when a repository is deleted
 - Disable Credentials property section if no remote URL set
 - Remove "Requires password" checkbox from SSH preferences (leave the password field empty for the same result)
+- Lots of internal improvements
 
 ### Version 1.1.0 - June 18 2025
 - Requires Archi 5.6.0 or later
