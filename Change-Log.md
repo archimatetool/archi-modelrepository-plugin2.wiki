@@ -10,6 +10,7 @@
 - Remove stored HTTP credentials from secure storage when a repository is deleted
 - Disable Credentials property section if no remote URL set
 - Remove "Requires password" checkbox from SSH preferences (leave the password field empty for the same result)
+- Delete index.lock file before committing if it exists
 - Lots of internal improvements
 
 ### Version 1.1.0 - June 18 2025
