@@ -10,6 +10,7 @@
 - Remove stored HTTP credentials from secure storage when a repository is deleted
 - Disable Credentials property section if no remote URL set
 - Remove "Requires password" checkbox from SSH preferences (leave the password field empty for the same result)
+- If "Add Model to Workspace" fails clean up and delete the failed repository folder
 - Delete index.lock file before committing if it exists
 - Lots of internal improvements
 
