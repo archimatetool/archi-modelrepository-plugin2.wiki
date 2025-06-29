@@ -1,6 +1,6 @@
 ## Commit Changes
 
-This action creates a commit from the most recent changes to a model. It is available from the main "Collaboration" menu and toolbar, or from the Collaboration Workspace.
+This action creates a commit from the most recent changes to a model. It is available from the main "Collaboration" menu and toolbar, the [Collaboration Workspace](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Collaboration-Workspace), and the right-click context menu of the [Change History](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History).
 
 ### Background
 
