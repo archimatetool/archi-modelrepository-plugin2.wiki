@@ -59,6 +59,9 @@ The first column in the Changes dialog shows the object that changed and the cha
 
 If an Archi View has changes you can view the visual changes side by side by selecting the View in the Compare tree. The preview can be resized using the slider control.
 
+### Commit Changes
+This action is available from the right-click context menu and allows you to commit any working changes. See [Commit Changes](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Commit-Changes) for more details.
+
 ### Extract Model from this Commit
 This action allows you to extract a new copy of the model at the point in time of the selected commit. The model is opened in the Models Tree with the model's name and commit Id in parentheses. Ensure to have the Models Tree open to see the extracted model. Note that the model is not saved to file so you will have to select "Save As..." from the main menu if you want to store it.
 
