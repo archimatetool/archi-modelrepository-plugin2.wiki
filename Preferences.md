@@ -14,4 +14,4 @@ The Workspace Folder is by default located in Archi's data folder in a sub-folde
 
 ##### SSH
 
-If using SSH for repositories set the path to the identity file and password here. If using more than one SSH key select the option to scan the ~/.ssh folder for SSH keys ("Scan .ssh folder for identity files"). This allows more than one SSH key for different remote hosts. Note that the identity password must be the same for all key files. See [SSH Authentication](SSH-Authentication) for more details.
+If using SSH for repositories set the path to the identity file and password (leave blank if no password) here. If using more than one SSH key select the option to scan the ~/.ssh folder for SSH keys ("Scan .ssh folder for identity files"). This allows more than one SSH key for different remote hosts. Note that the identity password must be the same for all key files. See [SSH Authentication](SSH-Authentication) for more details.
