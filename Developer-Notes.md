@@ -1,7 +1,7 @@
 ## Developer Notes
 
 ### JGit
-coArchi 2 uses [JGit](https://github.com/eclipse-jgit/jgit) for all Git operations. It is bundled with Archi itself. This makes managing all of its dependencies a lot easier. The version used is the version that ships with the version of Eclipse that Archi is based on. As of Archi 5.6 this is Eclipse 4.32 and JGit 6.10.
+coArchi 2 uses [JGit](https://github.com/eclipse-jgit/jgit) for all Git operations. It is bundled with Archi itself. This makes managing all of its dependencies a lot easier. The version used is the version that ships with the version of Eclipse that Archi is built on. Archi 5.6 is built on Eclipse 4.32 and so uses JGit 6.10.
 
 ### A strange issue in Windows development mode
 When debugging Archi and coArchi2 on Windows in Eclipse and using SSH it can happen that Eclipse suspends a thread in the file `sun.nio.ch.Iocp` with an exception `java.lang.IllegalStateException: Executor has been shut down`.
