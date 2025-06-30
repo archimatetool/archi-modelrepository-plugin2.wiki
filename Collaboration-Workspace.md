@@ -52,9 +52,9 @@ The only way to restore the model if it is deleted is to re-import it from its o
 Other actions available from the right-click context menu are:
 
 - [Refresh Model](Refresh-Model)
-- Commit Changes
-- Publish Changes
-- Discard Uncommitted Changes
-- Show in Change History
-- Show in Branches
-- Show in Tags
+- [Commit Changes](Commit-Changes)
+- [Publish Changes](Publish-Changes)
+- [Discard Uncommitted Changes](Discard-Uncommitted-Changes)
+- [Show in Change History](Change-History)
+- [Show in Branches](Branches)
+- [Show in Tags](Tags)
