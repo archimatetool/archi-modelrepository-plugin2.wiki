@@ -37,7 +37,7 @@ Optionally set the user name and email address that will be used for commits in 
 ## Authentication
 Set the user name and password (or Personal Access Token) for the repository (if HTTPS) and set SSH button if applicable.
 
-These settings are enabled or disabled depending on whether the online repository is HTTPS or SSH. For more information see [SSH Authentication](SSH-Authentication).
+These settings are enabled or disabled depending on whether the online repository is set and is HTTPS or SSH. For more information see [SSH Authentication](SSH-Authentication).
 
 <img src="https://github.com/user-attachments/assets/8ce81afd-ec9a-48a2-9d95-e153b9484905" width="776" alt="Properties" title="Properties">
 
