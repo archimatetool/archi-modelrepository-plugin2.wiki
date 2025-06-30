@@ -25,7 +25,6 @@ The state is also shown as text in the status bar when a model is selected. Poss
 - There are new commits on the remote
 - Up to date
 
-
 ## Actions
 
 ### Import Remote Model to Workspace
@@ -37,6 +36,9 @@ This action allows you to add an existing local repository to the Collaboration 
 ### New Group
 Selecting this menu/toolbar item allows you to create a new group. Provide a name for the group when prompted.
 
+### Update Status of all Repositories
+This action will query the remote locations of all repositories in the Collaboration Workspace. The updated status of each repository can be seen in the Status Indicators. You can then run the Refresh action for a repository if necessary.
+
 ### Delete
 Selecting this action will open a dialog box asking you to either delete the model or remove it from the Collaboration Workspace.
 
@@ -45,3 +47,14 @@ Selecting this action will open a dialog box asking you to either delete the mod
 The only way to restore the model if it is deleted is to re-import it from its online repository, if there is one.
 
 - If you choose "Remove" the model is simply removed from the Collaboration Workspace panel. It is **not** deleted. You can re-add it to the Collaboration Workspace later if you wish. See [Collaboration Workspace](Collaboration-Workspace) for more details.
+
+### Other Actions
+Other actions available from the right-click context menu are:
+
+- [Refresh Model](Refresh-Model)
+- Commit Changes
+- Publish Changes
+- Discard Uncommitted Changes
+- Show in Change History
+- Show in Branches
+- Show in Tags
