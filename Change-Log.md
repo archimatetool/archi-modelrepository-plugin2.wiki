@@ -1,4 +1,4 @@
-### Version 1.2.0 - TBD
+### Version 1.2.0 - June 30 2025
 - Check if there are updates on the remote repository before Publish and offer to Refresh first
 - Add a new menu item to the Collaboration Workspace - Update Status of all Repositories
 - Check for null result messages on Publish
