@@ -2,7 +2,7 @@
 
 The Collaboration Workspace is a coArchi panel that organises models that have been configured for collaboration. You can toggle this panel from the main "Collaboration" menu or the toolbar. You can also open it from the right-click "Show in Collaboration Workspace" menu if you have the root node of a model selected in the Models Tree.
 
-<img src="https://github.com/user-attachments/assets/3c5b8f83-0410-4cb2-ad72-eda1e0476b83" width="320" alt="Collaboration Workspace" title="Collaboration Workspace">
+<img src="https://github.com/user-attachments/assets/17cc8346-982a-4aee-8742-6897ce1103d7" width="326" alt="Collaboration Workspace" title="Collaboration Workspace">
 
 Models are arranged in a tree in optional groups. A model entry in the tree is simply a reference to an actual file location for the repository. The folder location is as follows, where "XXXXXXXXXXXX" is a unique number:
 
