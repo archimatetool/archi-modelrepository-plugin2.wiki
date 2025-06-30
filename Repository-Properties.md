@@ -26,7 +26,7 @@ If the URL of the online repository is changed you will need to re-synchronise y
 **Current Branch** - Displays the current branch (read only)
 
 ## User Details
-Optionally set the user name and email address that will be used for signing commits in the selected repository. If these have been set in Archi's preferences globally these will appear here in grey. Setting them will over-ride the global settings.
+Optionally set the user name and email address that will be used for commits in the selected repository. If these have been set in Archi's preferences globally these will appear here in grey. Setting them will over-ride the global settings.
 
 <img src="https://github.com/user-attachments/assets/07582c37-bd41-41f7-b83c-3a256246b072" width="778" alt="Properties" title="Properties">
 
