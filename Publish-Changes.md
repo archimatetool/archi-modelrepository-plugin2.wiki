@@ -6,7 +6,7 @@ Technically the Publish process corresponds to a Git "push" operation.
 
 The action performs these steps:
 
-1. Checks that a remote repository has been set
+1. Checks that a remote repository [has been set](Repository-Properties)
 2. Asks for a user name and password if the online repository is configured as HTTPS and these credentials are not stored
 3. Checks first to see if there are changes on the online repository and, if there are, offers to do a [Refresh Model](Refresh-Model) first
 4. Publishes (pushes) updates for the current branch to the remote server
