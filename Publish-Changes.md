@@ -8,9 +8,10 @@ The action performs these steps:
 
 1. Checks that a remote repository has been set
 2. Asks for a user name and password if the online repository is configured as HTTPS and these credentials are not stored
-3. Publishes (pushes) updates for the current branch to the remote server
+3. Checks first to see if there are changes on the online repository and, if there are, offers to do a [Refresh Model](Refresh-Model) first
+4. Publishes (pushes) updates for the current branch to the remote server
 
 Note that if you have more than one branch you will need to switch to the branch and then publish it. Note that all tags are published to the remote regardless of the current branch.
 
-> [!IMPORTANT]
-You need to manually perform a [Refresh Model](Refresh-Model) action before a Publish action. The workflow of automatically refreshing before publishing was implemented in coArchi 1 but this hasn't yet been implemented in coArchi2.
+> [!TIP]
+It's best to perform a [Refresh Model](Refresh-Model) action and manage any merge conflicts first before a Publish action.
