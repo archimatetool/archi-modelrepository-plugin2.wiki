@@ -1,5 +1,8 @@
 ## These are some of the known issues with coArchi2
 
+### Can't publish a new branch to the remote with error "org.eclipse.jgit.api.errors.TransportException: Remote does not have refs/heads/branch available for fetch"
+This is a regression in coArchi2 1.2.0. It will be fixed in 1.2.1
+
 #### Merge handling is not fully implemented and can lead to conflicts
 Merge and conflict handling is a work in progress.
 
