@@ -1,4 +1,4 @@
-### Version 1.2.1 - Coming soon
+### Version 1.2.1 - July 2 2025
 - Fix unable to publish a new branch to the remote server
 
 ### Version 1.2.0 - June 30 2025
