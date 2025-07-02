@@ -1,5 +1,5 @@
 ### Version 1.2.1 - July 2 2025
-- Fix unable to publish a new branch to the remote server
+- Fix unable to publish a new branch to the remote server when doing a pre-fetch first
 
 ### Version 1.2.0 - June 30 2025
 - Check if there are updates on the remote repository before Publish and offer to Refresh first
