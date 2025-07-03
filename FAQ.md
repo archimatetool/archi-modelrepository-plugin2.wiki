@@ -4,8 +4,8 @@
 - Doesn't create many XML files, uses one "model.archimate" file
 - [Compare viewer](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History#compare) (work in progress)
 - Improvements to the [Collaboration Workspace](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Collaboration-Workspace)
-- Better [History view](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History)
-- Show history of one object
+- Improvements to the [History view](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History)
+- Show [history of one object](Change-History#show-history-of-selected-object)
 - Support for [Tags](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Tags)
 - [Logging](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Troubleshooting#logging)
 - Uses Eclipse's [Secure Storage](Secure-Storage)
@@ -22,7 +22,7 @@ At [Patreon](https://www.patreon.com/architool).
 5.6.0 or later.
 
 ### Does coArchi2 have all the features of coArchi 1?
-Not yet. coArchi2 is a complete re-write of coArchi 1. See [here](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Why-coArchi-2%3F). Some features that are present in coArchi 1 are not yet implemented in coArchi2. Conversely, there are some new features in coArchi2 that are not implemented in coArchi 1. Also, there are some new features in coArchi2 that are not yet fully working, notably merging and conflict handling.
+Yes and no. coArchi2 is a complete re-write of coArchi 1. See [here](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Why-coArchi-2%3F). Some features that are present in coArchi 1 are not yet implemented in coArchi2. Conversely, there are many new features in coArchi2 that are not present in coArchi 1. Note that there are some new features in coArchi2 that are not yet fully working, notably merging and conflict handling.
 
 ### Are repositories created with coArchi 1 compatible with coArchi2
 No. You'll need to start with a fresh repository if using coArchi2.
