@@ -123,6 +123,10 @@ This error can occur when performing coArchi operations like Import Remote Model
      - Configure the proxy settings if required
      - If on a corporate network, consult your IT team to resolve proxy or firewall issues.
 
+## Error - "REJECTED_NONFASTFORWARD"
+
+The `REJECTED_NONFASTFORWARD` error can occur when a Publish (Git "Push") operation is rejected by the remote repository because there are changes on the remote server that need to be fetched before publishing. Make sure you do a "Refresh" first before "Publish".
+
 ## Error - "REJECTED_OTHER_REASON"
 
 The `REJECTED_OTHER_REASON` error can occur when a Publish (Git "Push") operation is rejected by the remote repository for a reason not covered by standard rejection categories (like non-fast-forward, branch checked out, or permission issues). It’s a catch-all error indicating a generic or server-specific issue. The exact cause depends on the remote repository’s configuration.
