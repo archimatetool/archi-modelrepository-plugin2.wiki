@@ -24,6 +24,7 @@ In order to work, coArchi2 makes certain assumptions about the Git repository. *
 - The default (and only) remote is called `origin`
 - On Windows `autocrlf = true`, on Mac and Linux `autocrlf = input`
 - On Linux `ignorecase = false`, on Windows and Mac `ignorecase = true`
+- `hooksPath` is set blank to avoid [this problem](https://github.com/archimatetool/archi-modelrepository-plugin/issues/231)
 
 ### Commit messages have manifests
 Each commit message has additional XML appended that contains information about what model objects changed in that commit. This manifest is not visible in the commit viewer in coArchi2 but is visible if you view the commit message in an external Git tool. This should be regarded as an internal mechanism and should not concern the end user.
