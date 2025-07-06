@@ -5,7 +5,7 @@ TL;DR - Do not modify the coArchi2 Git repo or its files manually. If you do you
 
 ### Key points
 
-- coArchi2 uses Git but it doesn't uses all of Git's features. For example, pull requests are not supported.
+- coArchi2 uses Git but it doesn't use all of Git's features. For example, pull requests are not supported.
 - We want to implement enough Git features to be useful for sharing Archi models, but not so much that it turns into a full-blown Git client
 - coArchi2 does not used text-based comparison for model files, it uses EMFCompare. So if you attempt to manually resolve diffs in a text editor this may lead to a corrupt model.
 - coArchi2 manages diffs internally so that the model doesn't get corrupted. Do not attempt to manually resolve it.
