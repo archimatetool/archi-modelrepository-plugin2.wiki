@@ -132,3 +132,17 @@ The `REJECTED_NONFASTFORWARD` error can occur when a Publish (Git "Push") operat
 The `REJECTED_OTHER_REASON` error can occur when a Publish (Git "Push") operation is rejected by the remote repository for a reason not covered by standard rejection categories (like non-fast-forward, branch checked out, or permission issues). It’s a catch-all error indicating a generic or server-specific issue. The exact cause depends on the remote repository’s configuration.
 
 Check the remote repository’s configuration. The remote repository might have settings that block the push, such as restrictions on pushing to certain branches or the user lacks specific permissions.
+
+## Error - "Base model was null! This is probably due to an orphaned branch. You can Reset to the Remote Commit to solve this problem, but you will lose local changes."
+
+This can happen if you have done the following:
+
+1. Created a new repository from a model ("Add Model to Collaboration Workspace")
+2. Added a remote URL that contains an already existing model
+3. Refreshed
+
+Because your local model and the remote model are totally different your local changes are orphaned. You will need to:
+
+1. Back your model to ensure recent changes are saved
+2. If you are sure the remote URL is correct select "Reset to the Remote Commit" from the History panel
+3. If the remote URL is not correct, change it and Refresh or delete this repository and start again with the correct URL
