@@ -1,3 +1,9 @@
+### Version 1.2.2 - TBD
+- Delete repository folder if a non-CoArchi2 remote is downloaded and user says no to keep it
+- Set Fetch RefSpecs programmatically not from config file
+- Unescape XML characters in model name in Collaboration Workspace
+- Internal fixes and improvements
+
 ### Version 1.2.1 - July 2 2025
 - Fix unable to publish a new branch to the remote server when doing a pre-fetch first
 
