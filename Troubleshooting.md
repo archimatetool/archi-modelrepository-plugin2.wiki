@@ -133,7 +133,7 @@ The `REJECTED_OTHER_REASON` error can occur when a Publish (Git "Push") operatio
 
 Check the remote repository’s configuration. The remote repository might have settings that block the push, such as restrictions on pushing to certain branches or the user lacks specific permissions.
 
-## Error - "Base model was null! This is probably due to an orphaned branch. You can Reset to the Remote Commit to solve this problem, but you will lose local changes."
+## Error - "The current branch is orphaned..."
 
 This can happen if you have done the following:
 
@@ -143,6 +143,6 @@ This can happen if you have done the following:
 
 Because your local model and the remote model are totally different your local changes are orphaned. You will need to:
 
-1. Back your model to ensure recent changes are saved
+1. Backup your model if you need to keep recent changes
 2. If you are sure the remote URL is correct select "Reset to the Remote Commit" from the History panel
 3. If the remote URL is not correct, change it and Refresh or delete this repository and start again with the correct URL
