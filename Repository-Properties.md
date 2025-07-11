@@ -18,10 +18,10 @@ Information related to the online repository.
 
 **Location** - Location of the folder where the local repository and model file is stored (read only)
 
-**URL** - Location of the online repository. This can be added if it wasn't set when initially adding the model to the Collaboration Workspace.
+**URL** - Location of the remote repository. This can be added if it wasn't set when initially adding the model to the Collaboration Workspace.
 
 > [!Important]
-If the URL of the online repository is changed you will need to re-synchronise your model by using the Refresh and Publish actions.
+If the URL of the remote repository is changed you will need to re-synchronise your model by using the Refresh and Publish actions. Alos, ensure that the remote repository matches the local model. If they don't match you can end up with [orphaned branches](Troubleshooting#error---base-model-was-null-this-is-probably-due-to-an-orphaned-branch-you-can-reset-to-the-remote-commit-to-solve-this-problem-but-you-will-lose-local-changes).
 
 **Current Branch** - Displays the current branch (read only)
 
