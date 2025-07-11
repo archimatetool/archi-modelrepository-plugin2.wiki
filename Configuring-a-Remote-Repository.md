@@ -23,7 +23,7 @@ See [Repository Properties](Repository-Properties) for more details on setting t
 Once the remote repository has been correctly configured you can perform actions such as "Refresh" and "Publish".
 
 > [!Important]
-If you are adding a remote repository URL make sure it matches the model.
+When adding a remote repository URL make sure it matches the local model. A model that you created and added to the Collaboration Workspace should be set to a blank remote repository, not a remote repository containing a different model.
 
 ## Configuring a Remote Repository in a Local File Location
 If you like you can create a remote repository on the local file system for testing purposes. This requires that you have Git installed.
