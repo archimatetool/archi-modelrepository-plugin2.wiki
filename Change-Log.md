@@ -1,6 +1,6 @@
 ### Version 1.2.2 - TBD
-- Delete repository folder if a non-CoArchi2 remote is downloaded and user says no to keep it
-- Handle case of orphaned branch if remote repository doesn't match local model
+- Delete repository folder if a non-CoArchi2 remote is downloaded and user chooses not to keep it
+- Handle case of orphaned branch if the remote repository doesn't match the local model
 - Fix updating tracked remote branch when refreshing leading to "Orphaned" status when it should be "Unpublished"
 - Set Fetch RefSpecs programmatically not from config file
 - Unescape XML characters in model name in Collaboration Workspace
