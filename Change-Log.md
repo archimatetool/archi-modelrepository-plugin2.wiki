@@ -1,4 +1,4 @@
-### Version 1.2.2 - TBD
+### Version 1.2.2 - July 14 2025
 - Delete repository folder if a non-CoArchi2 repository is downloaded and user chooses not to keep it
 - Handle case of orphaned branch if the remote repository doesn't match the local model
 - Fix updating tracked remote branch when refreshing leading to "Orphaned" status when it should be "Unpublished"
