@@ -1,3 +1,10 @@
+### Version 1.2.3 - TBD
+- Use "yyyyMMddHHmmss" format for repository folders (example - 20250715122307)
+- Don't attempt a merge on Refresh if the branch to merge is already at HEAD
+- Optimisations when retrieving branch and tag information
+- Optimisations in Change History table
+- Internal fixes and improvements
+
 ### Version 1.2.2 - July 14 2025
 - Delete repository folder if a non-CoArchi2 repository is downloaded and user chooses not to keep it
 - Handle case of orphaned branch if the remote repository doesn't match the local model
