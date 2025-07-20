@@ -14,8 +14,8 @@ The action performs these steps:
 2. Checks whether the model needs saving
 3. Checks if there are uncommitted changes
 4. Asks for a user name and password if the online repository is configured as HTTPS and these credentials are not stored
-5. Fetches updates from the remote server
-6. Attempts to merge the remote changes for the current branch with the local model. There may be conflicting changes which will have to be resolved.
+5. Fetches updates from the remote server and updates new branches and tags
+6. If there are changes for the current branch, attempts to merge the remote changes for the current branch with the local model. There may be conflicting changes which will have to be resolved.
 
 ### Merging and conflicts
 > [!Important]
