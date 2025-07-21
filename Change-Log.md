@@ -1,4 +1,4 @@
-### Version 1.2.3 - TBD
+### Version 1.2.3 - July 21 2025
 - Use "yyyyMMddHHmmss" format for repository folders (example - 20250715122307)
 - Don't attempt a merge on Refresh if the branch to merge is already at HEAD
 - Optimisations when retrieving branch and tag information
