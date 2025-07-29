@@ -1,3 +1,9 @@
+### Version 1.2.4 - TBD
+- Update selection in Collaboration Workspace on selected model in all cases
+- Possible speed increase to Collaboration Workspace tree
+- Add more logging
+- Internal fixes and improvements
+
 ### Version 1.2.3 - July 21 2025
 - Use "yyyyMMddHHmmss" format for repository folders (example - 20250715122307)
 - Don't attempt a merge on Refresh if the branch to merge is already at HEAD
