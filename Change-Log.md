@@ -1,4 +1,4 @@
-### Version 1.2.4 - TBD
+### Version 1.2.4 - August 27 2025
 - Update selection in Collaboration Workspace on selected model in all cases
 - [ACLI] CommitModelProvider should write full manifest on initial commit and check if commit needed
 - Optimisations to Collaboration Workspace tree
