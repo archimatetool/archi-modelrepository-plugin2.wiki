@@ -63,4 +63,4 @@
 - The object filter in the Change History panel applies to the underlying ArchiMate concept for diagram objects
 
 ### Version 1.0.0 - June 3 2025
-- Initial beta version
+- Initial version
