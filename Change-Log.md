@@ -1,7 +1,10 @@
 ### Version 1.2.4 - TBD
 - Update selection in Collaboration Workspace on selected model in all cases
-- Possible speed increase to Collaboration Workspace tree
+- [ACLI] CommitModelProvider should write full manifest on initial commit and check if commit needed
+- Optimisations to Collaboration Workspace tree
+- Show Commit action when "Working Changes" is selected
 - Add more logging
+- Check SSH identity file exists
 - Internal fixes and improvements
 
 ### Version 1.2.3 - July 21 2025
