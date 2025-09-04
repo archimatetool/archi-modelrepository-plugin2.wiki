@@ -1,7 +1,7 @@
 ## How it works
-Under the hood coArchi uses Git (a distributed version control system that tracks versions of files) to manage the technical aspects of version control of Archi models. However, we've tried to shield the user from the "plumbing" of Git so that the user experience manifests in workflows such as "Commit" (create a point in time), "Publish" and "Refresh". Other concepts such as merging and branching are obviously Git oriented but we've tried to simplify those as much as possible.
+coArchi2 leverages Git, a robust distributed version control system, to seamlessly manage version control for ArchiMate models. We've streamlined the user experience by abstracting Git's technical complexities, presenting intuitive workflows like "Commit" (save a snapshot), "Publish" (share updates), and "Refresh" (sync changes). While concepts like merging and branching stem from Git, we've simplified them to ensure accessibility for all users.
 
-From a technical point of view, a model repository is nothing more than a Git server into which you’ll have one git repository per model. Each repository contains a single ArchiMate model stored in a `model.archimate` file with any images stored in an `images` sub-folder.
+Technically, a model repository is a Git server hosting one repository per ArchiMate model. Each repository contains a single `model.archimate` file for the model and an `images` subfolder for associated images.
 
 > [!CAUTION]
 You should not perform any manual Git actions such as Merge, Pull Requests or similar features on the Archi model as this would most certainly lead to model corruption. Though based on Git, coArchi manages merges and diffs at the semantic level and has in-built checks to ensure that the model is not corrupted. You have been warned.
