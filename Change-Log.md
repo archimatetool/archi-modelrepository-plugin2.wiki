@@ -1,3 +1,10 @@
+### Version 1.2.5 - Coming soon
+- [ACLI] Add progress to console output on Clone and Push
+- [ACLI] Log prefixes are more user friendly
+- Update branch text control in Properties panel when switching branch
+- Repository property sections are grouped together when a repository-based model is selected in the Models Tree
+- Internal fixes and improvements
+
 ### Version 1.2.4 - August 27 2025
 - Update selection in Collaboration Workspace on selected model in all cases
 - [ACLI] CommitModelProvider should write full manifest on initial commit and check if commit needed
