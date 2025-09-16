@@ -7,7 +7,7 @@ When a model or Group in the Collaboration Workspace is selected, several proper
 3. Edit and view properties in the Properties panel
 
 > [!Tip]
-Selecting the model's root in the Models Tree also enables these property tabs if the model is present in the Collaboration Workspace.
+Selecting the model's root in the Models Tree also enables the repository property sections if the selected model is present in the Collaboration Workspace.
 
 ## Model Repository Properties
 
