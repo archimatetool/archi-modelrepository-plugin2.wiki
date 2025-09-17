@@ -1,4 +1,4 @@
-### Version 1.2.5 - Coming soon
+### Version 1.2.5 - September 17 2025
 - [ACLI] Add progress to console output on Clone and Push
 - [ACLI] Log prefixes are more user friendly
 - Update branch text control in Properties panel when switching branch
