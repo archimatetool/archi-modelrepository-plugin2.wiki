@@ -39,8 +39,5 @@ Patreons and other friends of Archi. Without this financial support coArchi, jAr
 ### Who is developing coArchi2?
 Just two people - Phil Beauvoir and Jean-Baptiste Sarrodie (the same two who developed Archi, jArchi, and coArchi 1). See [here](https://github.com/archimatetool/archi/wiki/Feature-requests-the-roadmap-and-managing-expectations).
 
-### Why is the first release of coArchi2 version 1.0.0 and not 0.x.x like coArchi 1?
-The 0.x.x version range drags on forever and never seems to get to 1.0.0. At what point is software ready to be deemed 1.0.0? Let's just start from 1.0.0 and continue. We can assume that it will be relatively mature when it reaches version 2.0.0.
-
 ### Is there a roadmap?
 [Yep](Roadmap).
