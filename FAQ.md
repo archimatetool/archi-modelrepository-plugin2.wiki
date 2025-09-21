@@ -2,7 +2,7 @@
 - A total re-write of the code
 - Faster
 - Doesn't create many XML files, uses one "model.archimate" file
-- [Compare viewer](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History#compare) (work in progress)
+- [Compare viewer](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History#compare)
 - Improvements to the [Collaboration Workspace](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Collaboration-Workspace)
 - Improvements to the [History view](https://github.com/archimatetool/archi-modelrepository-plugin2/wiki/Change-History)
 - Show [history of one object](Change-History#show-history-of-selected-object)
