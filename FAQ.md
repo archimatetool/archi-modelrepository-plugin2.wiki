@@ -24,7 +24,7 @@ At [Patreon](https://www.patreon.com/architool).
 ### Does coArchi2 have all the features of coArchi 1?
 Yes and no. coArchi2 is a complete re-write of coArchi 1. Some features that are present in coArchi 1 are not yet implemented in coArchi2. Conversely, there are many new features in coArchi2 that are not present in coArchi 1. Merge conflict handling is the main feature not yet implemented.
 
-### Are repositories created with coArchi 1 compatible with coArchi2
+### Are repositories created with coArchi 1 compatible with coArchi2?
 No. You'll need to start with a fresh repository if using coArchi2.
 
 ### Can I install coArchi2 alongside coArchi 1?
