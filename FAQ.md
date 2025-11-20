@@ -37,7 +37,7 @@ No. The rule is "one model, one repository". Please read [this](Technical-Consid
 Patreons and other friends of Archi. Without this financial support coArchi, jArchi, or Archi itself would not exist. Please consider helping out [here](https://www.patreon.com/c/architool) or [here](https://www.archimatetool.com/donate/).
 
 ### Feature X is currently not implemented in coArchi2, when will you implement it?
-I can't say. My workload supporting and developing Archi, jArchi, coArchi2, support, CI, maintenance and Eclipse related issues is now so much that I'm tempted to say "never". This is free and open source software. Take it as it is, or not.
+I can't say. My workload supporting and developing Archi, jArchi, coArchi2, support, CI, maintenance and Eclipse related issues is now so much that I simply can't manage it all. Please remember this is all free and open source software, maintained by one person.
 
 ### Who is developing coArchi2?
 Just two people - Phil Beauvoir and Jean-Baptiste Sarrodie (the same two who developed Archi, jArchi, and coArchi 1). See [here](https://github.com/archimatetool/archi/wiki/Feature-requests-the-roadmap-and-managing-expectations).
