@@ -5,7 +5,8 @@ coArchi2 supports some ACLI options. These are experimental and are likely to ch
 
 For general information about the ACLI please read [this](https://github.com/archimatetool/archi/wiki/Archi-Command-Line-Interface).
 
-### Options (experimental)
+### cOArchi2 Options (experimental)
+Note - these options are additional to the [core options](https://github.com/archimatetool/archi/wiki/Archi-Command-Line-Interface).
 
 Core options:
 
