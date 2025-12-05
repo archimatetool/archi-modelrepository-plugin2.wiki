@@ -21,6 +21,9 @@ At [Patreon](https://www.patreon.com/architool).
 ### What version of Archi do I need to run coArchi2?
 5.6.0 or later.
 
+### Are there any bugs in coArchi2?
+Most likely. Currently we know that merge has problems.
+
 ### Does coArchi2 have all the features of coArchi 1?
 Yes and no. coArchi2 is a complete re-write of coArchi 1. Some features that are present in coArchi 1 are not yet implemented in coArchi2. Conversely, there are many new features in coArchi2 that are not present in coArchi 1. Merge conflict handling is the main feature not yet implemented.
 
