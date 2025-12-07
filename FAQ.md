@@ -15,11 +15,11 @@ For the background, please read [Why coArchi2?](Why-coArchi2)
 ### Are there any bugs/issues in coArchi2?
 Yes. Currently we know that merge and compare have problems. Do not use coArchi2 in production!
 
-### How do I get started?
-Please read [Getting Started](Getting-Started-‐-Setup) and the [Quick Start](Quick-Start).
-
 ### Where do I download the plug-in?
 coArchi2 is a work in progress so we haven't made it generally available just yet. If you'd like to test it you need to be aware that merge and conflict handling are not working so if you can help with this that would be helpful.
+
+### How do I get started?
+Please read [Getting Started](Getting-Started-‐-Setup) and the [Quick Start](Quick-Start).
 
 ### What version of Archi do I need to run coArchi2?
 5.6.0 or later.
