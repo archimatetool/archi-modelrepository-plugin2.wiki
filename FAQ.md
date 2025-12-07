@@ -12,17 +12,17 @@
 
 For the background, please read [Why coArchi2?](Why-coArchi2)
 
+### Are there any bugs in coArchi2?
+Yes. Currently we know that merge and compare have problems. Do not use coArchi2 in production!
+
 ### How do I get started?
 Please read [Getting Started](Getting-Started-‐-Setup) and the [Quick Start](Quick-Start).
 
 ### Where do I download the plug-in?
-At [Patreon](https://www.patreon.com/architool).
+We're in the testing phase. If you'd like to test it, please contact us.
 
 ### What version of Archi do I need to run coArchi2?
 5.6.0 or later.
-
-### Are there any bugs in coArchi2?
-Yes. Currently we know that merge and compare have problems.
 
 ### Does coArchi2 have all the features of coArchi 1?
 Yes and no. coArchi2 is a complete re-write of coArchi 1. Some features that are present in coArchi 1 are not yet implemented in coArchi2. Conversely, there are many new features in coArchi2 that are not present in coArchi 1. Merge conflict handling is the main feature not yet implemented.
