@@ -12,7 +12,7 @@
 
 For the background, please read [Why coArchi2?](Why-coArchi2)
 
-### Are there any bugs in coArchi2?
+### Are there any bugs/issues in coArchi2?
 Yes. Currently we know that merge and compare have problems. Do not use coArchi2 in production!
 
 ### How do I get started?
