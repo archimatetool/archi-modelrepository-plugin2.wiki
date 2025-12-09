@@ -1,3 +1,19 @@
+### Version 1.3.0 - Coming soon
+- Fix duplicate model features added to model when merging (use identifiers for features when matching in EMF Compare)
+- Add identifiers to features, properties and bendpoints when creating an EMF Compare
+- Add progress dialogs to Commit, Merge and Compare operations
+- Log diagnostic errors and warnings when creating a model comparison
+- Comparison dialog - group changes into Folders, Elements, Relations, and Views sub-folders
+- Comparison dialog - optimise tree loading
+- Comparison dialog - Property and Feature types are not shown as child nodes of Folder changes
+- Comparison dialog - set all columns to equal width
+- Ask to save model and commit changes before pushing
+- Reset to HEAD if any exception occurs when merging
+- Add option to not discard changes when choosing "No" when checking if a commit is needed before Publish
+- Update Authentication property section controls when tab is selected
+- Optimise use of JGit repository calls
+- Internal fixes and improvements
+
 ### Version 1.2.5 - September 17 2025
 - [ACLI] Add progress to console output on Clone and Push
 - [ACLI] Log prefixes are more user friendly
