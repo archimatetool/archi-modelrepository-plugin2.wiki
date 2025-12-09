@@ -1,5 +1,5 @@
 ### Version 1.3.0 - Coming soon
-- Fix duplicate model features added to model when merging (use identifiers for features when matching in EMF Compare)
+- Fix duplicate model features added to model when merging
 - Add identifiers to features, properties and bendpoints when creating an EMF Compare
 - Add progress dialogs to Commit, Merge and Compare operations
 - Log diagnostic errors and warnings when creating a model comparison
