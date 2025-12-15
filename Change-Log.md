@@ -1,9 +1,10 @@
-### Version 1.3.0 - Coming soon
+### Version 1.3.0 - December 15 2025
 - Fix duplicate model features added to model when merging
 - Add identifiers to features, properties and bendpoints when creating an EMF Compare
 - Add progress dialogs to Commit, Merge and Compare operations
 - Log diagnostic errors and warnings when creating a model comparison
 - Comparison dialog - group changes into Folders, Elements, Relations, and Views sub-folders
+- Comparison dialog - don't show Bounds ADD diffs for new objects
 - Comparison dialog - optimise tree loading
 - Comparison dialog - Property and Feature types are not shown as child nodes of Folder changes
 - Comparison dialog - set all columns to equal width
