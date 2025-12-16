@@ -125,7 +125,10 @@ This error can occur when performing coArchi operations like Import Remote Model
 
 ## Error - "REJECTED_NONFASTFORWARD"
 
-The `REJECTED_NONFASTFORWARD` error can occur when a Publish (Git "Push") operation is rejected by the remote repository because there are changes on the remote server that need to be fetched before publishing. Make sure you do a "Refresh" first before "Publish".
+The `REJECTED_NONFASTFORWARD` error can occur when a Publish (Git "Push") operation is rejected by the remote repository because there are changes on the remote server that need to be fetched before publishing, or because you are performing an "Add Model to Workspace" and pressing "Publish" and the online remote repository is not empty.
+
+- If you are performing "Publish" action to an existing online repository then make sure you do a "Refresh" first.
+- If you are performing a an "Add Model to Workspace" and pressing "Publish" make sure the online repository is empty. See [Add Model to Workspace](Add-Model-to-Workspace) for more details.
 
 ## Error - "REJECTED_OTHER_REASON"
 
