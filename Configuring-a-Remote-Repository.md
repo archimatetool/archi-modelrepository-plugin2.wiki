@@ -5,18 +5,25 @@ An Archi model that has been added to the Collaboration Workspace also needs to 
 The following example uses GitHub.
 
 1. Login to your GitHub account
-2. Select "Repositories" and then "New Repository"
-3. Configure the repository as required but with no additional files or commits. It doesn't need a license, a README file or a .gitignore file. It should probably be private.
-4. Ensure that the default branch is named "main"
-5. Copy the URL of the repository. It can be HTTPS or SSH. For example:
+1. Select "Repositories" and then "New Repository"
+1. Configure the repository as required but with no additional files or commits. It doesn't need a license, a README file or a .gitignore file. It should probably be private.
+1. Ensure that the default branch is named "main"
+1. Copy the URL of the repository. It can be HTTPS or SSH. For example:
 
 ```
 HTTPS - https://github.com/YourAccount/repo.git
 SSH -   git@github.com:YourAccount/repo.git
 ```
-6. Select the repository in the Collaboration Workspace and ensure the Properties panel is open.
-7. Add the URL to the URL field of the "Repository" tab in the Properties panel
-8. Ensure that the correct authentication details are set in the "Authentication" tab in the Properties panel
+
+## Using the Remote Repository
+
+Once configured the remote repository location can be used when adding an existing model to the workspace and publishing it. See  [Add Model to Workspace](Add-Model-to-Workspace) for more details.
+
+Or it can be added to a model's configuration that has already been added to the workspace but has not had an online repository set. To do this:
+
+1. Select the repository in the Collaboration Workspace and ensure the Properties panel is open.
+1. Add the URL to the URL field of the "Repository" tab in the Properties panel
+1. Ensure that the correct authentication details are set in the "Authentication" tab in the Properties panel
 
 See [Repository Properties](Repository-Properties) for more details on setting these properties.
 
