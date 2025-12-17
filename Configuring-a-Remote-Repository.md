@@ -6,7 +6,7 @@ The following example uses GitHub.
 
 1. Login to your GitHub account
 1. Select "Repositories" and then "New Repository"
-1. Configure the repository as required but with no additional files or commits. It doesn't need a license, a README file or a .gitignore file. It should probably be private.
+1. Configure the repository as required but with no additional files or commits. Don't add a README file or a .gitignore file. The repository needs to be completely bare otherwise an error publishing will occur
 1. Ensure that the default branch is named "main"
 1. Copy the URL of the repository. It can be HTTPS or SSH. For example:
 
