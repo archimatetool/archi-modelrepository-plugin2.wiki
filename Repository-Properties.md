@@ -21,7 +21,7 @@ Information related to the online repository.
 **URL** - Location of the remote repository. This can be added if it wasn't set when initially adding the model to the Collaboration Workspace. If the URL of the remote repository is changed you will need to re-synchronise your model by using the Refresh and Publish actions.
 
 > [!warning]
-When adding a remote repository URL make sure it matches the local model. A model that you created and added to the Collaboration Workspace should be set to a blank remote repository, not a remote repository containing a different model. If they don't match you can end up with [orphaned branches](Troubleshooting#error---base-model-was-null-this-is-probably-due-to-an-orphaned-branch-you-can-reset-to-the-remote-commit-to-solve-this-problem-but-you-will-lose-local-changes).
+When adding a remote repository URL make sure it matches the local model. A model that you created and added to the Collaboration Workspace should be set to a blank remote repository, not a remote repository containing a different model. If they don't match you can end up with [orphaned branches](Troubleshooting##error---the-current-branch-is-orphaned).
 
 **Current Branch** - Displays the current branch (read only)
 
