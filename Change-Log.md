@@ -1,3 +1,9 @@
+### Version 1.3.1 - TBD
+- Detect if a repo has multiple roots. If it does, write a warning to the log and show in status bar when selected in Collaboration Workspace
+- Check the remote repository is empty before publishing model in "Add Model to Workspace"
+- Fix Cancel ignored in user name/password dialog 
+- Reset to HEAD if any (more) exceptions occurs when merging
+
 ### Version 1.3.0 - December 15 2025
 - Fix duplicate model features added to model when merging
 - Add identifiers to features, properties and bendpoints when creating an EMF Compare/Merge
@@ -9,7 +15,7 @@
 - Comparison dialog - Property and Feature types are not shown as child nodes of Folder changes
 - Comparison dialog - set all columns to equal width
 - Ask to save model and commit changes before pushing
-- Reset to HEAD if any exception occurs when merging
+- Reset to HEAD if an exception occurs when merging
 - Add option to not discard changes when choosing "No" when checking if a commit is needed before Publish
 - Update Authentication property section controls when tab is selected
 - Optimise use of JGit repository calls
