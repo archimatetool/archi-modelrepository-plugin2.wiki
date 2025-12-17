@@ -5,10 +5,12 @@ An Archi model that has been added to the Collaboration Workspace also needs to 
 The following example uses GitHub.
 
 1. Login to your GitHub account
-1. Select "Repositories" and then "New Repository"
-1. Configure the repository as required but with no additional files or commits. Don't add a README file or a .gitignore file. The repository needs to be completely bare otherwise an error publishing will occur
-1. Ensure that the default branch is named "main"
-1. Copy the URL of the repository. It can be HTTPS or SSH. For example:
+2. Select "Repositories" and then "New Repository"
+3. Configure the repository as required but with no additional files or commits. Don't add a README file, a .gitignore file, a licence file or similar.
+> [!Important]
+The repository needs to be completely bare otherwise an error publishing will occur.
+4. Ensure that the default branch is named "main"
+5. Copy the URL of the repository. It can be HTTPS or SSH. For example:
 
 ```
 HTTPS - https://github.com/YourAccount/repo.git
