@@ -14,7 +14,7 @@
 - Comparison dialog - optimise tree loading
 - Comparison dialog - Property and Feature types are not shown as child nodes of Folder changes
 - Comparison dialog - set all columns to equal width
-- Ask to save model and commit changes before pushing
+- Ask to save model and commit changes before Publishing
 - Reset to HEAD if an exception occurs when merging
 - Add option to not discard changes when choosing "No" when checking if a commit is needed before Publish
 - Update Authentication property section controls when tab is selected
