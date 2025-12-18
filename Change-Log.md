@@ -5,7 +5,7 @@
 - Reset to HEAD if any (more) exceptions occurs when merging
 
 ### Version 1.3.0 - December 15 2025
-- Fix duplicate model features added to model when merging
+- Fix duplicate model Features added to model when merging
 - Add identifiers to features, properties and bendpoints when creating an EMF Compare/Merge
 - Add progress dialogs to Commit, Merge and Compare operations
 - Log diagnostic errors and warnings when creating a model comparison
