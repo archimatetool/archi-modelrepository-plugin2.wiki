@@ -1,6 +1,6 @@
 ### Version 1.3.1 - December 22 2025
 - Check the remote repository is empty when selecting "Add and Publish" in "Add Model to Workspace"
-- Detect if a repo has multiple roots. If it does, write a warning to the log and show in status bar when selected in Collaboration Workspace
+- Detect if a repository has multiple roots. If it does, write a warning to the log and show in status bar when selected in Collaboration Workspace
 - Fix Cancel ignored in user name/password dialog 
 - Reset to HEAD if any (more) exceptions occurs when merging
 - Fix exception if there is no `~/.ssh` folder present and the option "Scan .ssh folder for identity files" is active
