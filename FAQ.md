@@ -16,7 +16,7 @@ For the background, please read [Why coArchi2?](Why-coArchi2)
 Yes. Currently we know that merge and compare have problems. Do not use coArchi2 in production!
 
 ### Where do I download the plug-in?
-coArchi2 is a work in progress so we haven't made it generally available just yet. If you'd like to test it you need to be aware that merge and conflict handling are not working so if you can help with this that would be helpful.
+coArchi2 is a work in progress so we haven't made it generally available just yet except for some friends and [Patreons](https://www.patreon.com/architool). If you'd like to test it you need to be aware that merge and conflict handling are not working so if you can help with this that would be helpful.
 
 ### How do I get started?
 Please read [Getting Started](Getting-Started-‐-Setup) and the [Quick Start](Quick-Start).
