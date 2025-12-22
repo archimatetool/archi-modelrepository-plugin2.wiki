@@ -30,7 +30,7 @@ One other possible state you might see in the status bar is:
 
 Under normal conditions this state should not be present. But it can happen if the following happens:
 
-1. You add an existing model to the workspace and set the model repository's URL to that of a different model or you set the repository's URL later to a different model repository
+1. You add an existing model to the workspace and set the model repository's URL to that of a different model or you set the repository's URL later to that which contains a different model
 1. You then Publish or Refresh
 1. Git will create two time-lines for the two different repositories and this is known as "multiple roots"
 
