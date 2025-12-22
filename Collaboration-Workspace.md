@@ -25,6 +25,15 @@ The state is also shown as text in the status bar when a model is selected. Poss
 - There are new commits on the remote
 - Up to date
 
+One other possible state you might see in the status bar is:
+- Warning: multiple roots found
+
+Under normal conditions this state should not be present. But it can happen if the following happens:
+
+1. You add an existing model to the workspace and set the model repository's URL to that of a different model or you set the repository's URL later to a different model repository
+1. You then Publish or Refresh
+1. Git will create two time-lines for the two different repositories and this is known as "multiple roots"
+
 ## Actions
 
 ### Import Remote Model to Workspace
