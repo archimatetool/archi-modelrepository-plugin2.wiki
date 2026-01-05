@@ -1,8 +1,10 @@
-### Version 1.3.2 - January XX 2026
+### Version 1.3.2 - January 5 2026
 - Change History:  don't set input asynchronously and use correct method to select first row
 - Add progress dialogs and busy indicators to some actions
 - Merge: don't fail when restoring missing images because of an unsupported image format
 - "Update Status of all Repositories" action continues fetching if an exception occurs for a repository
+- Update Collaboration Workspace status of selected repository when adding/deleting tags
+- Add more 2x PNG images
 
 ### Version 1.3.1 - December 22 2025
 - Check the remote repository is empty when selecting "Add and Publish" in "Add Model to Workspace"
