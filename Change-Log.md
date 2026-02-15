@@ -1,3 +1,6 @@
+### Version 1.3.3 - TBD
+- Handle repository paths containing ".."
+
 ### Version 1.3.2 - January 5 2026
 - Change History:  don't set input asynchronously and use correct method to select first row
 - Add progress dialogs and busy indicators to some actions
