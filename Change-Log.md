@@ -1,4 +1,5 @@
 ### Version 1.3.3 - TBD
+- Fix Workspace state not loading if Collaboration Workspace not open
 - Handle repository paths containing ".."
 
 ### Version 1.3.2 - January 5 2026
