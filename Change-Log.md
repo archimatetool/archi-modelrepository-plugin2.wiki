@@ -1,3 +1,7 @@
+### Version 1.3.4 - June 15 2026
+- Fix user repository folder location change not taking effect if the folder did not exist
+- Fix exception if Collaboration Workspace is closed, re-opened and then modified
+
 ### Version 1.3.3 - April 11 2026
 - Fix Workspace state not loading if Collaboration Workspace not open
 - Handle repository paths containing ".."
