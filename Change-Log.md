@@ -1,3 +1,8 @@
+### Version 1.3.5 - November 6 2026
+- Check for .git/HEAD file when checking if it's an Archi Git repository
+- Comparison dialog - show property key and full feature
+- Comparison dialog - sort tree elements for both ArchiMate 3 and 4 categories
+
 ### Version 1.3.4 - June 15 2026
 - Fix user repository folder location change not taking effect if the folder did not exist
 - Fix exception if Collaboration Workspace is closed, re-opened and then modified
